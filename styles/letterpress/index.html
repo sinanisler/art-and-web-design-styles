@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letterpress web design example</title>
+<meta name="description" content="Wood type, good ink and a bite you can feel in the paper.">
+<style>
+@font-face{font-family:"Newsreader";src:url(../../assets/fonts/newsreader-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"League Gothic";src:url(../../assets/fonts/league-gothic-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Ultra";src:url(../../assets/fonts/ultra-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alfa Slab One";src:url(../../assets/fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Letterpress */
+body{background:#cfd4cd;color:#24493d;font:400 20px/1.6 "Newsreader",serif;padding:4vh 14px 100px}
+.c{max-width:900px;margin:0 auto 34px;background:#f2efe8;padding:clamp(26px,6vw,70px);box-shadow:0 1px 0 #fff,0 3px 0 #d9d4c7,0 6px 0 #c7c2b4,0 18px 30px #24302a44;position:relative}
+.c::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .8 0 0 0 0 .78 0 0 0 0 .72 0 0 0 .5 -.1'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1 svg{display:block;width:100%;overflow:visible;filter:drop-shadow(0 1.6px 0 #fff) drop-shadow(0 -1px 0 #0b1f1855)}
+.t{text-shadow:0 1px 0 #fff}
+.g{max-width:900px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}.g .c{margin:0;padding:28px;text-align:center}.g h2{font:400 44px/1 "League Gothic",sans-serif;color:#c4481f;text-shadow:0 1px 0 #fff}
+a{color:#a83a15}
+@media(max-width:760px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><article class="c"><h1 aria-label="Ink and pressure, open day"><svg viewBox="0 0 800 560" aria-hidden="true"><defs><filter id="k" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".6 .4" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 5.1"/><feComposite in="SourceGraphic" operator="in"/></filter></defs><g style="mix-blend-mode:multiply" filter="url(#k)" fill="#e8663c"><text x="0" y="208" font-family="Ultra" font-size="250" textLength="800" lengthAdjust="spacingAndGlyphs">INK</text><circle cx="640" cy="440" r="112"/></g><g style="mix-blend-mode:multiply" filter="url(#k)" fill="#24493d"><text x="0" y="350" font-family="League Gothic" font-size="190" textLength="800" lengthAdjust="spacingAndGlyphs">AND PRESSURE</text><text x="0" y="516" font-family="Alfa Slab One" font-size="150" textLength="700" lengthAdjust="spacingAndGlyphs">OPEN DAY</text><path d="M0 540h800v10H0z"/></g></svg></h1><p class="t" style="margin-top:30px;max-width:34em">On Saturday we unlock the drawers. There are forty thousand letters in this room, some older than the railway, and you may pick any of them up. Choose a word, lock it in, pull the handle. It will be the heaviest word you have ever written. <a href="#">Reserve an hour at the press.</a></p></article><section class="g"><div class="c t"><h2>9 to 5</h2><p>Aprons are on the hook</p></div><div class="c t"><h2>12 Mill Row</h2><p>Follow the thumping</p></div><div class="c t"><h2>Free</h2><p>Paper too, within reason</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

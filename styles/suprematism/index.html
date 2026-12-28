@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suprematism web design example</title>
+<meta name="description" content="A few tilted rectangles floating in white, and nothing to hold on to.">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(../../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Suprematism */
+body{background:#f6f5f1;color:#131313;font:500 17px/1.5 "Hanken Grotesk",sans-serif;overflow-x:clip}
+.h{position:relative;height:max(100vh,660px);overflow:hidden}.h svg{position:absolute;inset:0;width:100%;height:100%}.h g{transition:transform 1.6s cubic-bezier(.1,.7,.2,1)}
+h1{position:absolute;left:5vw;bottom:14vh;font-weight:600;font-size:clamp(28px,3vw,44px);line-height:1.1;letter-spacing:-.02em;max-width:9em}
+.a{position:absolute;right:5vw;top:5vh;max-width:230px}
+.g{padding:24vh 5vw 26vh;display:grid;grid-template-columns:repeat(12,1fr);row-gap:20vh;position:relative}.g p{font-size:21px}.g p:nth-of-type(1){grid-column:2/6}.g p:nth-of-type(2){grid-column:7/11}.g p:nth-of-type(3){grid-column:4/8}.g svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+@media(max-width:760px){.g p{grid-column:2/12!important}.g{row-gap:14vh}.g svg{display:none}h1{bottom:3vh}.h svg{height:88%}}
+</style>
+</head>
+<body>
+<main><section class="h" id="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g data-k="10"><path d="M700 90l300 100-60 34L668 132z" fill="#e2ddd0"/></g><g data-k="26"><path d="M470 210l330 110-90 270-330-110z" fill="#131313"/></g><g data-k="40"><path d="M800 440l170 57-20 60-170-57z" fill="#d5281f"/><path d="M826 380l240 80-6 18-240-80z" fill="#131313"/></g><g data-k="58"><path d="M360 170l130 43-13 39-130-43z" fill="#f2bf1d"/><path d="M930 300l60 20-40 120-60-20z" fill="#1f3fa6"/><path d="M330 560l200 67-4 13-200-67z" fill="#d5281f"/></g><g data-k="84"><circle cx="1010" cy="620" r="34" fill="#131313"/><path d="M600 660l76 25-5 15-76-25zM1050 220l40 13-20 60-40-13z" fill="#131313"/><path d="M700 640l26 9-8 24-26-9z" fill="#1f3fa6"/><path d="M280 300l26 9-30 90-26-9z" fill="#131313"/></g><g data-k="110"><path d="M1090 520l70 23-3 9-70-23zM1118 502l9 3-23 70-9-3z" fill="#d5281f"/><path d="M430 110l12 4-4 12-12-4z" fill="#131313"/></g></svg><h1>Glider school, no engine, no hurry</h1><p class="a">Airfield North<br>April to October</p></section><section class="g"><svg viewBox="0 0 1200 900" preserveAspectRatio="none" aria-hidden="true"><path d="M760 120l260 90-10 30-260-90z" fill="#131313"/><path d="M140 480l130 44-40 118-130-44z" fill="#f2bf1d"/><path d="M930 640l120 40-6 20-120-40z" fill="#d5281f"/></svg><p>First you learn to listen. The wind changes its note when you fly too slowly.</p><p>Then you let go of the rope at four hundred metres. It is very quiet. People often laugh.</p><p>After thirty flights you may go alone. <a href="#">Come and sit in one</a></p></section></main>
+<script>h.onpointermove=e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;h.querySelectorAll('[data-k]').forEach(g=>g.style.transform=`translate(${-x*g.dataset.k}px,${-y*g.dataset.k}px) rotate(${x*g.dataset.k*.03}deg)`)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

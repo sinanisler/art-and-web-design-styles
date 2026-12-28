@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indie Sleaze web design example</title>
+<meta name="description" content="Direct flash, sticky floor, last photo before the camera broke.">
+<style>
+@font-face{font-family:"Archivo";src:url(../../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"VT323";src:url(../../assets/fonts/vt323-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Indie Sleaze */
+body{background:#1a1919;color:#f5f3ee;font:700 18px/1.35 "Archivo",sans-serif;overflow-x:clip}
+main{position:relative;max-width:1280px;margin:auto;min-height:1240px;padding-bottom:110px;overflow:hidden}
+.f{position:absolute;background:#f5f3ee;padding:9px;box-shadow:0 6px 20px #000}.f>div{position:relative;overflow:hidden}.f svg{display:block;width:100%}.f>div::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 44%,#fffde030,#0000 34%,#0a0808d9 92%);mix-blend-mode:multiply}
+.f>div::before{content:attr(data-d);position:absolute;right:12px;bottom:8px;z-index:2;color:#ff9a2e;font:400 21px "VT323",monospace;text-shadow:0 0 5px #ff5a00}
+h1{position:absolute;left:1vw;top:300px;font-size:clamp(70px,16.4vw,226px);line-height:.72;letter-spacing:-.085em;font-weight:900;z-index:5;mix-blend-mode:difference;color:#f5f3ee}
+.tp{position:absolute;background:#e7f03a;color:#1a1919;padding:7px 40px;z-index:6}.w{position:absolute;background:#ff2fa0;color:#1a1919;padding:9px 60px 9px 20px;z-index:6;border-radius:3px;font-weight:900}
+.t{position:absolute;z-index:6;max-width:300px}.t a{color:#e7f03a}
+@media(max-width:760px){main{min-height:1420px}.t{left:6vw!important;max-width:86vw!important;top:1000px!important}.t+.t{top:1150px!important}}
+</style>
+</head>
+<body>
+<main><div class="f" style="left:3%;top:30px;width:min(430px,78vw);rotate:-5deg"><div data-d="11 02 '08"><svg viewBox="0 0 400 300" role="img" aria-label="Disco ball in flash light"><path d="M0 0h400v300H0z" fill="#33283a"/><path d="M0 220l400-30v110H0z" fill="#5a2438"/><path d="M198 0h4v60h-4z" fill="#ddd"/><g id="db"></g><g fill="#fff" opacity=".7"><circle cx="50" cy="70" r="6"/><circle cx="340" cy="90" r="8"/><circle cx="90" cy="190" r="5"/><circle cx="310" cy="230" r="6"/><circle cx="30" cy="250" r="7"/></g></svg></div></div><div class="f" style="left:min(41%,48vw);top:10px;width:min(330px,56vw);rotate:7deg"><div data-d="11 02 '08"><svg viewBox="0 0 300 360" role="img" aria-label="A dog in sunglasses"><path d="M0 0h300v360H0z" fill="#6d7f56"/><path d="M0 0h300v120H0z" fill="#8b9a6f"/><path d="M80 360q-10-110 30-150h90q40 50 30 150z" fill="#c99a62"/><path d="M84 160q0-90 70-90t72 90-70 100-72-100z" fill="#e2b87c"/><path d="M90 110Q50 70 40 120t30 90 34-50zM218 110q40-40 50 10t-30 90-34-50z" fill="#a8743f"/><path d="M80 138h150v12l-10 36q-32 12-54-10l-6-20h-8l-6 20q-24 20-54 8l-12-34z" fill="#141313"/><path d="M96 146h34l-20 32zM182 146h34l-20 32z" fill="#fff" opacity=".35"/><ellipse cx="154" cy="214" rx="20" ry="13" fill="#141313"/><path d="M146 236q10 30 24 0z" fill="#ff7c96"/></svg></div></div><div class="f" style="right:3%;top:240px;width:min(400px,64vw);rotate:-3deg"><div data-d="11 03 '08"><svg viewBox="0 0 400 300" role="img" aria-label="Worn sneakers on a sticky floor"><path d="M0 0h400v300H0z" fill="#8c8478"/><path d="M0 90h400M0 190h400M130 0v300M270 0v300" stroke="#6f685e" stroke-width="5"/><g transform="rotate(-10 130 160)"><path d="M50 190q-10-90 30-100l40 20q10 40 80 50 30 10 26 36z" fill="#3d4f6e"/><path d="M44 190h184v20H44z" fill="#f5f3ee"/><path d="M110 114l22-10M122 128l24-10M138 140l22-12" stroke="#fff" stroke-width="7"/></g><g transform="rotate(14 280 190) translate(150 40)"><path d="M50 190q-10-90 30-100l40 20q10 40 80 50 30 10 26 36z" fill="#3d4f6e"/><path d="M44 190h184v20H44z" fill="#f5f3ee"/><path d="M110 114l22-10M122 128l24-10M138 140l22-12" stroke="#fff" stroke-width="7"/></g><path d="M20 260l50-14 6 20-50 14z" fill="#ff2fa0"/></svg></div></div><div class="f" style="left:6%;top:640px;width:min(370px,70vw);rotate:4deg"><div data-d="11 03 '08"><svg viewBox="0 0 400 300" role="img" aria-label="A kebab at four in the morning"><path d="M0 0h400v300H0z" fill="#b0483a"/><path d="M0 230h400v70H0z" fill="#e9e4da"/><path d="M90 240q-20-120 110-130 130 10 110 130z" fill="#e8c287"/><path d="M110 150q90-70 180 0l-14 26q-80-30-152 0z" fill="#7a4326"/><path d="M116 150q20-24 40-6t40-12 40 12 44 6l-10 16q-70-24-146 0z" fill="#7fb04a"/><circle cx="170" cy="136" r="13" fill="#e0422e"/><circle cx="226" cy="134" r="13" fill="#e0422e"/><path d="M130 162q20 14 30 0t34 0 34 0 34 0" stroke="#fff" stroke-width="8" fill="none"/></svg></div></div><h1>dirty<br>lemon</h1><span class="tp" style="left:24%;top:262px;rotate:-8deg">every thursday, sorry</span><span class="w" style="right:4%;top:590px;rotate:9deg">ENTRY 5, BEFORE 11 FREE</span><p class="t" style="left:min(52%,56vw);top:760px;max-width:min(420px,40vw)">ok so the smoke machine broke again and set off the alarm and everyone just kept dancing to the alarm. somebody lost a shoe. somebody else found two.</p><p class="t" style="left:min(52%,56vw);top:980px;max-width:min(420px,40vw)">next week: Gloria Static (dj), Teeth (band), my cousin (door). below the bike shop, ring the wrong bell. <a href="#">get on the list</a></p></main>
+<script>let s='<circle cx="200" cy="136" r="84" fill="#20202a"/>';for(let j=-7;j<=7;j++){const y=j*11.4,r=Math.sqrt(Math.max(0,84*84-y*y));for(let i=-7;i<=7;i++){const a=i/7.6*1.45,x=Math.sin(a)*r,w=Math.cos(a)*r*.17;const v=(i*i*7+j*13+i*5)%9;s+=`<rect x="${200+x-w/2}" y="${136+y-4.8}" width="${Math.max(1,w)}" height="9.6" fill="${['#fff','#cfd3e6','#8a8fa8','#5b5f78','#f3b6d8','#3a3c50','#fff','#a5b6e0','#717690'][(v+9)%9]}"/>`}}db.innerHTML=s+'<circle cx="172" cy="108" r="17" fill="#fff" opacity=".95"/>'</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

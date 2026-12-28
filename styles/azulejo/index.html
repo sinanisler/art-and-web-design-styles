@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azulejo web design example</title>
+<meta name="description" content="Stories painted in blue across a wall of white tiles.">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(../../assets/fonts/cormorant-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"IM Fell English SC";src:url(../../assets/fonts/im-fell-english-sc-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Azulejo */
+body{background:#f4f7f7;color:#12306b;font:500 20px/1.55 "Cormorant Garamond",serif;font-weight:600;overflow-x:clip}
+.p{position:relative}.p>svg{display:block;width:100%;min-height:600px}
+.ti{position:absolute;inset:0;pointer-events:none;background:linear-gradient(#c3cbd0 2px,#fff 2px 4px,#0000 4px) 0 0/100% 8.333vw,linear-gradient(90deg,#c3cbd0 2px,#fff 2px 4px,#0000 4px) 0 0/8.333vw 100%}
+h1{font-size:0}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0 0 100px}.g div{border:3px solid #1d4a9c;outline:3px solid #d9a336;outline-offset:-12px;margin:14px;padding:44px 36px;text-align:center}.g h2{font:400 33px/1 "IM Fell English SC",serif;color:#1d4a9c;margin-bottom:8px}.g a{color:#1d4a9c;font-weight:700}
+@media(max-width:800px){.g{grid-template-columns:1fr}.p{overflow:hidden}.p>svg{width:auto;height:600px;max-width:none;margin-left:calc(50vw - 480px)}.ti{background-size:100% 75px,75px 100%}}
+</style>
+</head>
+<body>
+<main><section class="p"><h1 aria-label="Casa da Baleia, fish restaurant"></h1><svg viewBox="0 0 1200 750" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Blue tile painting of boats, a hill town and a sea monster"><defs><filter id="b" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".02 .05" numOctaves="3" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.7 0 -.05"/><feComposite in="d" operator="in"/></filter><g id="cu"><path d="M0 0q70-10 80 40t-40 50-40-36 28-20 10 24M0 0Q-10 70 40 80" /><path d="M96 20q60-30 110 6t100-6"/></g></defs><path d="M0 0h1200v750H0z" fill="#f4f7f7"/><g filter="url(#b)"><g fill="#9db9e0"><path d="M150 180q120-60 260-30t300-20 340 40v100q-240 40-450 20T150 330z" opacity=".6"/><path d="M130 420q200-40 420-10t520-20v250q-250 30-480 10T130 640z" opacity=".75"/><path d="M700 400q20-90 120-120t240 40v90z"/></g><g fill="#1d4a9c"><path d="M130 470q60-24 120 0t120 0 120 0 120 0 120 0 120 0 120 0 100 0v16q-60 22-120 0t-120 0-120 0-120 0-120 0-120 0-120 0-60 0zM130 560q60-24 120 0t120 0 120 0 120 0 120 0 120 0 120 0 100 0v14q-60 22-120 0t-120 0-120 0-120 0-120 0-120 0-120 0-60 0z"/></g><g fill="#f4f7f7" stroke="#12306b" stroke-width="4" stroke-linejoin="round"><path d="M760 400v-60h50v-40h44v40h40v-80l22-30 22 30v80h50v-40h46v100z"/><path d="M752 342l33-26 33 26M846 300l-14-20-14 20M960 300l23-20 23 20" fill="#1d4a9c"/><path d="M200 470q90 40 210-6l-24 60q-80 26-160 2z" fill="#1d4a9c"/><path d="M300 470V280M300 290q90 60 80 160h-80zM290 310q-60 60-60 130h60z"/><path d="M300 280l40-10-40-10z" fill="#d9a336"/><path d="M540 440q44 20 110-4l-12 32q-44 14-84 2z" fill="#1d4a9c"/><path d="M590 440V340q50 40 46 94z"/></g><g stroke="#12306b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M480 640q10-110 120-116 90 0 120 60 40 40 90 10 10-40-20-60 50-10 60 30 40-20 50 20-30 0-50 20-20 80-120 70-60 40-150 20-60 14-100-54z" fill="#1d4a9c"/><path d="M480 640q60 30 130-10" fill="none" stroke="#f4f7f7"/><circle cx="556" cy="580" r="14" fill="#f4f7f7"/><circle cx="558" cy="582" r="6" fill="#12306b"/><path d="M590 520q-10-40-40-50M590 520q0-50 20-64M590 520q20-40 50-40" fill="none" stroke="#1d4a9c" stroke-width="7"/><path d="M640 540q8 20-6 40M676 552q8 20-6 40M706 574q4 16-10 30" fill="none" stroke="#9db9e0"/></g><g fill="none" stroke="#12306b" stroke-width="4"><path d="M420 230q14-16 28 0 14-16 28 0M520 200q12-12 24 0 12-12 24 0M660 240q10-10 20 0 10-10 20 0"/></g><g fill="none" stroke="#1d4a9c" stroke-width="13" stroke-linecap="round"><path d="M120 130h960M120 660h960M116 150v490M1084 150v490" stroke-width="8"/><use href="#cu" transform="translate(70 80)"/><use href="#cu" transform="translate(1130 80) scale(-1 1)"/><use href="#cu" transform="translate(70 710) scale(1 -1)"/><use href="#cu" transform="translate(1130 710) scale(-1 -1)"/></g><g fill="#d9a336" stroke="#12306b" stroke-width="4"><path d="M550 720q-10-56 50-66 60 10 50 66z"/><path d="M600 720v-60M580 720l-12-52M620 720l12-52" fill="none"/></g><path d="M380 60q220-36 440 0l-14 96q-210-30-412 0z" fill="#f4f7f7" stroke="#1d4a9c" stroke-width="8"/></g><text x="600" y="128" text-anchor="middle" font-family="IM Fell English SC" font-size="66" fill="#12306b" textLength="370">Casa da Baleia</text><g><path d="M900 600h100v100H900z" fill="#f4f7f7"/><path d="M900 600h100v100H900z" fill="#e9d9a6"/><path d="M950 604l44 46-44 46-44-46z" fill="#1d4a9c"/><circle cx="950" cy="650" r="17" fill="#e9d9a6"/><path d="M900 600l22 0-22 22zM1000 600v22l-22-22zM900 700v-22l22 22zM1000 700h-22l22-22z" fill="#1d4a9c"/><path d="M300 700l34 0 10-16 16 6-6-22 20-14-18-10-22 14-34-4z" fill="#c9a58a"/></g></svg><div class="ti"></div></section><section class="g"><div><h2>Today</h2><p>Whatever Rui brought in at six. If the board is empty, so was the sea.</p></div><div><h2>The wall</h2><p>Painted in 1742. The odd tile came from a bakery in Évora and has settled in well.</p></div><div><h2>Tables</h2><p>Eleven, and a bench for waiting with a glass of something cold. <a href="#">Keep one for us at eight</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

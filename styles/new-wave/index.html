@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Wave Typography web design example</title>
+<meta name="description" content="The Swiss grid went to the beach and came back with stairs, dots and gaps.">
+<style>
+@font-face{font-family:"Inter";src:url(../../assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* New Wave Typography */
+body{background:#dfe3e6;color:#17181a;font:500 16px/1.4 "Inter",sans-serif;overflow-x:clip}
+.h{position:relative;min-height:max(100vh,720px);overflow:hidden}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:5vw;top:11vh;font-size:clamp(50px,9.4vw,148px);line-height:.95;font-weight:800;letter-spacing:-.05em}h1 span{display:block}h1 span:nth-child(1){letter-spacing:.32em;font-weight:300}h1 span:nth-child(2){margin-left:1.15em}h1 span:nth-child(3){margin-left:2.3em;font-weight:300;letter-spacing:.12em}h1 b{font-weight:900}
+.s{position:absolute;display:grid}.s1{right:4vw;top:5vh;text-align:right}.s1 span{background:#17181a;color:#fff;padding:5px 10px;margin-left:calc(var(--i)*26px)}
+.s2{left:5vw;bottom:90px;max-width:280px;background:#ffe45c;padding:18px}.s2 a{font-weight:800}
+.g{background:#17181a;color:#fff;padding:50px 5vw 130px;display:grid;grid-template-columns:repeat(4,1fr);gap:0 18px}.g div{border-top:14px solid var(--c);padding:12px 0;margin-top:calc(var(--i)*44px)}.g h2{font-size:25px;letter-spacing:.14em;font-weight:300}.g h2 b{letter-spacing:-.05em;font-weight:900}
+@media(max-width:800px){.g{grid-template-columns:1fr 1fr}.g div{margin-top:calc(var(--i)*16px)}h1{font-size:12.4vw;top:20vh}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="8" cy="8" r="5"/></pattern><pattern id="d2" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="8" cy="8" r="2.6"/></pattern><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#17181a" stroke-width="1"/></pattern></defs><path d="M560 0h640v420H560z" fill="#6fd3b8"/><path d="M700 100h400v400H700z" fill="url(#gr)"/><path d="M760 180l440-120v520L700 720z" fill="#ff6b57"/><path d="M640 520l80-50 60 24 90-110 70 60 80-90 90 70 90-40v230H620z" fill="#fff"/><path d="M640 540l80-50 60 24 90-110 70 60 80-90 90 70 90-40v230H620z" fill="url(#d)"/><path d="M560 640l700-190v350H560z" fill="#6a5acd"/><path d="M560 700l700-190v120L560 820z" fill="url(#d2)"/><circle cx="960" cy="230" r="92" fill="#ffe45c"/><circle cx="984" cy="244" r="92" fill="url(#d2)"/><g fill="#17181a"><path d="M420 560h200v20H420zM460 590h200v12H460zM500 612h200v6H500zM0 330h240v8H0z"/><path d="M1000 640h40v-40h40v-40h40v-40h40v-40h50v300h-210z"/></g></svg><h1><span>LIS<b>T</b></span><span>EN <b>TO</b></span><span>S<b>PACE</b></span></h1><div class="s s1"><span style="--i:0">Three days in May</span><span style="--i:1">School of Sound</span><span style="--i:2">Hall C and the stairs</span></div><div class="s s2"><p>Rooms have a voice. Architects, organ builders and one bat researcher explain how to hear it. <a href="#">Sign up for a chair</a></p></div></section><section class="g"><div style="--c:#ff6b57;--i:0"><h2>MO<b>NDAY</b></h2><p>Echo. Bring something to clap with.</p></div><div style="--c:#6fd3b8;--i:1"><h2>TU<b>ESDAY</b></h2><p>Silence, and who pays for it.</p></div><div style="--c:#ffe45c;--i:2"><h2>WE<b>DNESDAY</b></h2><p>We play the stairwell as an instrument.</p></div><div style="--c:#6a5acd;--i:3"><h2>LA<b>TER</b></h2><p>Your ears will not switch off again.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

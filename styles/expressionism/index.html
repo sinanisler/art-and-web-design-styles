@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Expressionism web design example</title>
+<meta name="description" content="The street leans because the person in it is afraid.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Pirata One";src:url(../../assets/fonts/pirata-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url(../../assets/fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Expressionism */
+body{background:#0e0c10;color:#efe6cf;font:500 19px/1.5 "Work Sans",sans-serif;overflow-x:clip}
+.h{position:relative;min-height:max(100vh,680px);overflow:hidden}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:3vw;bottom:8vh;width:min(720px,94vw);font-size:0}h1 svg{width:100%;overflow:visible}
+.t{position:absolute;right:4vw;top:8vh;background:#efe6cf;color:#0e0c10;padding:26px 30px;max-width:300px;clip-path:polygon(4% 0,100% 7%,93% 100%,0 91%)}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:30px 4vw 130px}.g div{padding:44px 34px;color:#0e0c10}.g div:nth-child(1){background:#e6c829;clip-path:polygon(0 5%,96% 0,100% 88%,7% 100%)}.g div:nth-child(2){background:#d8421f;clip-path:polygon(5% 0,100% 10%,92% 100%,0 92%)}.g div:nth-child(3){background:#7da67f;clip-path:polygon(0 0,94% 8%,100% 100%,6% 90%)}.g h2{font:400 34px/1 "Pirata One",serif;font-size:38px;margin-bottom:6px}.g a{color:inherit;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.t{right:3vw;top:3vh;max-width:250px;padding:18px 24px;font-size:16px}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Leaning street at night with a long shadow"><defs><filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="2"/><feDisplacementMap in="SourceGraphic" scale="12"/></filter></defs><g filter="url(#r)"><path d="M0 0h1200v800H0z" fill="#23402e"/><path d="M0 0l1200 0-300 210-160 120-120-10L300 160z" fill="#4e7a52"/><path d="M620 60l40 90 90-30-60 70 60 60-90-20-30 90-20-90-90 20 60-66-60-60 84 20z" fill="#e6c829"/><path d="M-20-20l330 60-50 150 90 60-60 130 80 60-90 380H-20z" fill="#0e0c10"/><path d="M1220-20L880 70l50 120-100 70 70 120-90 70 130 380h300z" fill="#0e0c10"/><path d="M330 200l110 30-30 90 70 40-40 130-60 90-70 0z" fill="#1a1620"/><path d="M860 210l-90 60 40 80-60 50 30 130 70 60z" fill="#1a1620"/><g fill="#e6c829"><path d="M90 110l80 20-14 100-80-26zM210 170l60 24-20 80-50-20zM60 300l90 40-20 100-86-30zM200 350l66 30-24 90-60-24z"/><path d="M1010 130l90-34 20 100-86 30zM940 300l60-40 24 90-60 30zM1070 280l90-30 6 110-80 24z" fill="#d8421f"/><path d="M380 280l34 12-12 50-34-14zM800 300l34-20 10 56-30 14z"/></g><g stroke="#0e0c10" stroke-width="9"><path d="M130 116l-14 104M80 160l84 26M236 182l-18 80M100 316l-14 96M230 364l-22 90M1056 110l22 102M970 280l24 90M1116 262l6 110"/></g><path d="M470 560l260-10 330 270H60z" fill="#e6c829"/><path d="M560 556l60 0L150 820H-60z" fill="#0e0c10"/><path d="M576 566l10-110-22-20 10-60 16-26 30-4 14 28 2 66-20 26 12 100-18-60z" fill="#0e0c10"/><path d="M568 350l54-8 8-34-46 4z" fill="#0e0c10"/><path d="M820 560l-10-260-40-20 46-20 40 14-24 26 14 260z" fill="#0e0c10"/><path d="M770 284l70-14-70 200-160 90z" fill="#e6c829" opacity=".45"/></g></svg><p class="t">A film without a single straight wall. Our own cinema, live piano, and the exit on the left. We think it is on the left.</p><h1 aria-label="The Crooked Hour"><svg viewBox="0 0 720 270" aria-hidden="true"><g font-family="Anton" fill="#efe6cf" stroke="#0e0c10" stroke-width="14" paint-order="stroke" stroke-linejoin="miter"><text x="10" y="80" font-size="74" transform="skewX(-16) rotate(-3)">THE</text><text x="20" y="176" font-size="128" transform="skewX(14) rotate(-4)" fill="#e6c829" textLength="560" lengthAdjust="spacingAndGlyphs">CROOKED</text><text x="250" y="258" font-size="100" transform="skewX(-18) rotate(2)">HOUR</text></g></svg></h1></section><section class="g"><div><h2>Friday at nine</h2><p>The piano starts five minutes early to unsettle you.</p></div><div><h2>Saturday at eleven</h2><p>Late show. Walk home in pairs.</p></div><div><h2>Seats</h2><p>Eighty-eight, like the piano. <a href="#">Take one near the aisle</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

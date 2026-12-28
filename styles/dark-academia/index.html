@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Academia web design example</title>
+<meta name="description" content="Old libraries, candle ends and one book too many.">
+<style>
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"IM Fell English";src:url(../../assets/fonts/im-fell-english-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IM Fell English";src:url(../../assets/fonts/im-fell-english-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Homemade Apple";src:url(../../assets/fonts/homemade-apple-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Dark Academia */
+body{background:#2b1d16;color:#2a1c14;font:400 19px/1.55 "EB Garamond",serif;overflow-x:clip}
+.r{position:relative;min-height:100vh;padding:19vh 14px 120px;background:radial-gradient(ellipse at 50% 34%,#b48a4a70,#0000 55%)}
+.sv{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.lp{position:absolute;left:50%;top:0;width:300px;transform:translateX(-50%)}
+.b{position:relative;max-width:1060px;margin:auto;display:grid;grid-template-columns:1fr 1fr;background:#e9dcc0;box-shadow:0 0 0 9px #5a1f1c,0 0 0 11px #2b1d16,0 24px 50px #000c}
+.b::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:90px;margin-left:-45px;background:linear-gradient(90deg,#0000,#6b4a2a80 48%,#3a241460 50%,#6b4a2a70 52%,#0000);pointer-events:none}
+.p{padding:46px clamp(22px,5vw,64px) 56px;position:relative}
+h1{font:400 clamp(38px,4.8vw,62px)/1 "IM Fell English",serif}.k{font-style:italic;margin:8px 0 20px}.p p+p{text-indent:1.3em}
+.m{font:400 24px/1.05 "Homemade Apple",cursive;font-size:16px;line-height:1.5;color:#5b6a86;rotate:-3deg;margin:16px 0}
+h2{font:400 27px/1.1 "IM Fell English";margin:18px 0 6px}
+details{border-top:1px solid #2a1c1480;margin-top:18px;padding-top:8px;font-size:17px}summary{cursor:pointer}sup{color:#8a2a22;font-size:.75em}
+.p svg{display:block;margin:6px auto 14px;width:200px}.p a{color:#7a231d;font-weight:600}.n{position:absolute;bottom:18px;left:0;right:0;text-align:center}
+@media(max-width:800px){.b{grid-template-columns:1fr}.b::before{display:none}}
+</style>
+</head>
+<body>
+<main class="r"><svg class="sv" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1400 900" aria-hidden="true"><g id="s"></g></svg><svg class="lp" viewBox="0 0 300 170" aria-hidden="true"><path d="M147 0h6v60h-6z" fill="#b48a4a"/><path d="M40 120q10-66 110-66t110 66z" fill="#2f6b4c"/><path d="M60 110q14-42 70-48" stroke="#8fd0a8" stroke-width="5" fill="none" opacity=".6"/><path d="M40 120h220v9H40z" fill="#b48a4a"/><path d="M70 129h160l-14 12H84z" fill="#ffe9b0"/></svg><article class="b"><div class="p"><h1>The Night Seminar</h1><p class="k">being an account of eleven evenings, seven students and one missing book</p><p>We meet in the room behind the maps, after the porter has gone to bed. There are seven chairs. There have always been seven chairs, and once there were eight people, which nobody likes to discuss.<sup>1</sup></p><p>We read one page a night, very slowly, until it gives in. Tea is brought at midnight by whoever was late.</p><p class="m">ask E. about the eighth chair</p><h2>What we read</h2><p>Lucretius on dust. Two letters by a beekeeper. A crime novel, for structure.<sup>2</sup></p><span class="n">12</span></div><div class="p"><svg viewBox="0 0 240 170" role="img" aria-label="Engraving of a moth"><defs><pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0v4" stroke="#2a1c14" stroke-width="1.3"/></pattern><pattern id="h2" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><path d="M0 0v4" stroke="#2a1c14" stroke-width="1.3"/></pattern></defs><g stroke="#2a1c14" stroke-width="2" fill="#e9dcc0"><path d="M112 60Q60 6 8 22q4 44 36 62 34 14 68-4zM128 60q52-54 104-38-4 44-36 62-34 14-68-4z"/><path d="M112 82q-46 8-60 40 10 32 34 28 26-10 28-50zM128 82q46 8 60 40-10 32-34 28-26-10-28-50z"/></g><path d="M112 60Q60 6 8 22q20 30 104 50zM112 82q-46 8-60 40 30-20 60-22z" fill="url(#h)"/><path d="M128 60q52-54 104-38-20 30-104 50zM128 82q46 8 60 40-30-20-60-22z" fill="url(#h2)"/><g fill="#e9dcc0" stroke="#2a1c14" stroke-width="2"><circle cx="64" cy="52" r="10"/><circle cx="176" cy="52" r="10"/><circle cx="84" cy="118" r="8"/><circle cx="156" cy="118" r="8"/></g><g fill="#2a1c14"><circle cx="64" cy="52" r="4"/><circle cx="176" cy="52" r="4"/><ellipse cx="120" cy="84" rx="9" ry="42"/></g><path d="M116 46q-10-26-30-30M124 46q10-26 30-30" stroke="#2a1c14" stroke-width="3" fill="none"/></svg><h2 style="margin-top:0">To be admitted</h2><p>Write one page about something you were wrong about. Do not make it charming. Leave it inside the third volume of any encyclopedia on the ground floor.</p><p>We will find it. If you prefer, there is also <a href="#">a form</a>.</p><details><summary>1. On the eighth person</summary>She transferred to chemistry. She is fine. We still set out a cup.</details><details><summary>2. On crime novels</summary>The butler is innocent in all of them until proven tired.</details><span class="n">13</span></div></article></main>
+<script>let z=5;const R=n=>(z=z*16807%2147483647)%n,C=['#5a1f1c','#26382f','#3b2a4a','#6b4523','#7a5a2c','#1f2c3f','#8a3a24','#46402c'];let o='<path d="M0 0h1400v900H0z" fill="#1c120d"/>';for(let r=0;r<6;r++){let x=0;const b=140+r*152;while(x<1400){const w=16+R(30),h=88+R(42),c=C[R(8)];o+=`<path d="M${x} ${b-h}h${w}v${h}h${-w}z" fill="${c}"/><path d="M${x+2} ${b-h+14}h${w-4}M${x+2} ${b-h+20}h${w-4}M${x+2} ${b-16}h${w-4}" stroke="#b48a4a" stroke-width="2" opacity=".7"/>`;x+=w+1;if(R(17)==0)x+=26}o+=`<path d="M0 ${b}h1400v14H0z" fill="#4a3020"/>`}s.innerHTML=o+'<path d="M0 0h1400v900H0z" fill="#1c120d" opacity=".45"/>'</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

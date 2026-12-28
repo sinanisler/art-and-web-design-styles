@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC-98 web design example</title>
+<meta name="description" content="Sixteen careful colours, sharp pixels and dithered evening light.">
+<style>
+@font-face{font-family:"VT323";src:url(../../assets/fonts/vt323-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Silkscreen";src:url(../../assets/fonts/silkscreen-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Silkscreen";src:url(../../assets/fonts/silkscreen-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* PC-98 */
+body{background:#111133;color:#eeeedd;font:400 21px/1.35 "VT323",monospace;padding:14px 10px 90px}
+main{max-width:1000px;margin:auto;border:4px solid #cc6688;outline:4px solid #553377;outline-offset:4px;padding:12px;margin-top:10px;background:conic-gradient(#553377 25%,#111133 0 50%,#553377 0 75%,#111133 0) 0 0/4px 4px}
+.t{display:grid;grid-template-columns:1fr 200px;gap:12px}
+canvas{display:block;width:100%;image-rendering:pixelated;border:4px solid #ffbb77;background:#111133}
+.m,.x{background:#111133;border:4px solid #228899;padding:12px}.m button{display:block;width:100%;text-align:left;background:none;border:0;color:#eeeedd;padding:5px 8px;font-size:23px;cursor:pointer}.m button:hover,.m button:focus-visible{background:#cc6688;color:#111133;outline:0}
+h1{font:400 23px/1.3 "Silkscreen",monospace;color:#ffbb77;margin-bottom:12px}
+.x{margin-top:12px;min-height:128px;font-size:26px}.x b{color:#ffbb77;font-weight:400}
+@media(max-width:700px){.t{grid-template-columns:1fr}.m{display:grid;grid-template-columns:1fr 1fr}h1{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<main><div class="t"><canvas id="c" width="384" height="216" aria-label="A train platform at sunset in sixteen colours"></canvas><div class="m"><h1>Last Train to Mizuhama</h1><button>Look</button><button>Talk</button><button>Wait</button><button>Buy ticket</button></div></div><div class="x" aria-live="polite" id="x"><b>Station</b><br>The last train left at 18:42. It is 18:44. You have a suitcase, a pear and nowhere to be.</div></main>
+<script>const T={Look:['You','The vending machine hums. Somebody has written a name on the bench and then crossed it out.'],Talk:['Old man','I am waiting too, he says. He has been waiting since the spring.'],Wait:['Station','The light turns from orange to violet. A second train is on the board. It has no number.'],'Buy ticket':['Clerk','One adventure, five hours long, for the price of a lunch box. It comes on two disks or by mail.']};document.querySelectorAll('.m button').forEach(b=>b.onclick=()=>{const[n,t]=T[b.textContent];x.innerHTML='<b></b><br><span></span>';x.firstChild.textContent=n;x.lastChild.textContent=t});
+const g=c.getContext('2d'),P={n:'#111133',d:'#332255',v:'#553377',m:'#884477',r:'#cc6688',o:'#ee8866',a:'#ffbb77',y:'#ffeeaa',t:'#228899',k:'#0a0a1a',b:'#eeeedd',s:'#665577',e:'#114455'},R=(k,X,Y,w,h)=>{g.fillStyle=P[k];g.fillRect(X,Y,w,h)},M=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5],G=(l,X,Y,w,h)=>{for(let j=0;j<h;j++){const f=j/h*(l.length-1),i=f|0;for(let q=0;q<w;q++){const hi=(f-i)*16>M[(j&3)*4+(q&3)];g.fillStyle=P[l[Math.min(l.length-1,i+(hi?1:0))]];g.fillRect(X+q,Y+j,1,1)}}};
+G('ndvmroay',0,0,384,138);for(let j=-26;j<=26;j++){const w=Math.sqrt(676-j*j)|0;for(let q=-w;q<w;q++)if(j<4||(j+q&1)||j%4)R(j>8?'a':'y',250+q,112+j,1,1)}
+[[20,40,90],[60,46,60],[210,34,80],[300,58,70]].forEach(([X,Y,w])=>{for(let j=0;j<5;j++)for(let q=0;q<w;q++)if((q+j)%2||j==2)R('r',X+q+j*3,Y+j,1,1)});
+for(let q=0;q<384;q++){const h=18+10*Math.sin(q/38)+7*Math.sin(q/17+2)|0;for(let j=0;j<h;j++)R((j<4&&(q+j)%2)?'m':'v',q,138-h+j,1,1)}for(let q=0;q<384;q+=1){const h=6+((q*7%23)>12?5:0)+((q>>4)*5%9);R('d',q,138-h,1,h)}
+G('tea'.replace('a','n'),0,138,384,20);for(let i=0;i<70;i++)R(i%3?'a':'y',215+((i*i*13+i*29)%74),139+i%19,3+i%6,1);
+G('svd',0,158,384,58);R('b',0,158,384,2);R('a',0,164,384,3);for(let i=0;i<48;i++)R('d',i*8,164,1,3);
+R('k',28,40,6,120);R('k',330,40,6,120);R('n',0,30,384,12);R('d',0,42,384,3);for(let i=0;i<24;i++)R('v',i*16+4,33,10,2);
+R('e',340,96,34,64);R('t',342,98,30,60);R('b',345,102,24,26);for(let i=0;i<8;i++)R('roat'[i%4],347+i%4*6,105+(i>>2)*12,3,8);R('y',345,132,24,3);R('k',350,142,16,8);
+R('k',90,144,86,4);R('s',90,140,86,4);R('k',96,148,4,18);R('k',166,148,4,18);R('s',90,124,86,3);
+R('k',124,112,12,8);R('r',122,109,16,4);R('b',125,116,9,8);R('d',120,124,20,24);R('v',122,126,6,20);R('k',122,148,6,16);R('k',132,148,6,16);R('k',119,164,10,3);R('k',131,164,10,3);R('o',150,150,18,14);R('a',150,150,18,2);R('k',156,147,6,3);
+R('k',66,60,44,20);R('b',68,62,40,16);R('t',68,72,40,3);for(let i=0;i<6;i++)R('k',72+i*6,65,4,4);R('k',87,42,2,18)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Illuminated Manuscript web design example</title>
+<meta name="description" content="One huge golden letter, and snails fighting knights in the margin.">
+<style>
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Uncial Antiqua";src:url(../../assets/fonts/uncial-antiqua-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Illuminated Manuscript */
+body{background:#5b2a22;color:#2b1d14;font:400 21px/34px "EB Garamond",serif;padding:3vh 10px 100px}
+main{max-width:940px;margin:auto;background:#f3e9d0;position:relative;padding:70px clamp(20px,11vw,130px) 80px;box-shadow:0 0 0 1px #c9b68c,6px 8px 0 #e3d5b2,12px 16px 0 #cdbb91}
+.v{position:absolute;inset:0;width:100%;height:100%}
+.x{position:relative;background:repeating-linear-gradient(#0000 0 33px,#b9553f38 33px 34px)}
+h1{font:400 clamp(40px,6.6vw,68px)/68px "Uncial Antiqua",serif;color:#c8341f}h2{font:400 30px/34px "Uncial Antiqua",serif;color:#1f3f94;margin-top:34px}
+.i{float:left;width:min(272px,52%);height:auto;margin:0 20px 0 0;display:block}
+.r{color:#b32d19}p i{display:inline-block;height:15px;width:110px;background:repeating-linear-gradient(90deg,#c8341f 0 15px,#d9a520 15px 30px,#1f3f94 30px 45px);vertical-align:middle;margin-left:8px;border-radius:3px}
+a{color:#1f3f94;font-weight:700}
+@media(max-width:700px){main{padding:60px 24px 60px}.v{display:none}}
+</style>
+</head>
+<body>
+<main><svg class="v" viewBox="0 0 940 1240" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><g fill="none" stroke="#3f7a4a" stroke-width="7"><path d="M66 60C30 200 100 280 62 420s40 220 0 380 40 240 4 420"/><path d="M66 60Q300 20 480 44t420-10"/><path d="M62 420q50 0 40-40t-40-10M58 640q-46 0-38-40t40-10M70 900q46 6 36-40t-40-6M300 34q0 34 34 28t10-34M640 44q0-34 34-24t6 30"/></g><g fill="#d9a520" stroke="#2b1d14" stroke-width="2"><circle cx="102" cy="376" r="9"/><circle cx="22" cy="596" r="9"/><circle cx="104" cy="856" r="9"/><circle cx="336" cy="60" r="8"/><circle cx="676" cy="18" r="8"/></g><g fill="#c8341f"><path d="M60 180q-40-30-50 0 14 30 50 0zM76 260q36-30 48 0-14 28-48 0zM60 520q-40-30-50 0 14 30 50 0zM74 740q36-30 48 0-14 28-48 0z"/></g><g transform="translate(0 -190)"><g stroke="#2b1d14" stroke-width="3" stroke-linejoin="round"><path d="M30 1080q60 10 90-4 0-24-14-30l6-22" fill="#d8c08c"/><circle cx="62" cy="1050" r="30" fill="#1f3f94"/><path d="M62 1050q0-10 10-8t6 18-24 8-10-30 30-14" fill="none" stroke="#d9a520" stroke-width="4"/><path d="M96 1046L20 960l80 78" fill="#8a5a2b"/><path d="M130 980q-20-6-22 18l-4 30h36l4-24q0-20-14-24z" fill="#fff"/><path d="M116 984q-14-40-6-54 14 14 16 48M130 980q-4-40 8-50 8 20 2 52" fill="#fff"/><path d="M96 1010l28 8 26-10v26l-26 10-28-8z" fill="#c8341f"/></g><g fill="#2b1d14"><circle cx="114" cy="1040" r="3"/><circle cx="122" cy="998" r="3"/></g></g></svg><article class="x"><h1>The Snail Brewery</h1><svg class="i" viewBox="0 0 272 272" role="img" aria-label="A decorated letter B"><path d="M0 0h272v272H0z" fill="#d9a520"/><path d="M8 8h256v256H8z" fill="#1f3f94"/><g fill="none" stroke-linejoin="round"><g stroke="#f3e9d0" stroke-width="3" id="kn"></g><path d="M80 34v204M80 44h66q56 0 56 44t-56 44H80M80 132h76q62 0 62 52t-62 50H80" stroke="#2b1d14" stroke-width="38"/><path d="M80 34v204M80 44h66q56 0 56 44t-56 44H80M80 132h76q62 0 62 52t-62 50H80" stroke="#c8341f" stroke-width="31"/><path d="M80 34v204M80 44h66q56 0 56 44t-56 44H80M80 132h76q62 0 62 52t-62 50H80" stroke="#d9a520" stroke-width="7" stroke-dasharray="14 8"/></g><g stroke="#2b1d14" stroke-width="2.5"><path d="M112 212v-34h42v34z" fill="#a9713a"/><path d="M154 184h12v20h-12" fill="none"/><path d="M108 178q8-14 24-10 16-6 24 10z" fill="#fff"/><circle cx="132" cy="90" r="16" fill="#e8c7a0"/><path d="M114 88q4-24 36-4" fill="#8a5a2b"/><path d="M126 94q6 6 12 0" fill="none"/></g></svg><p><span class="r">Brewed by hand,</span> and slowly, since the year when the abbot lost the recipe and found a better one behind the stove. We are four brothers and one sister, and she is in charge.</p><p>The barley is ours. The water comes from the hill. The yeast is older than the roof and has been given a name, which we do not say aloud. <i></i></p><h2>Of the dark ale</h2><p>It tastes of bread, plum and a long winter. Drink it by the fire, or in place of one. <i style="width:60px"></i></p><h2>Of the snail</h2><p>He came to the first barrel and could not be persuaded to leave. He appears on every bottle, armed. <i style="width:150px"></i></p><h2>Of the visit</h2><p>Ring twice. If a rabbit opens, you are at the wrong door. <a href="#">Send word before you travel.</a></p></article></main>
+<script>let s='';for(let i=0;i<6;i++)for(let j=0;j<6;j++){const x=30+i*43,y=30+j*43;s+=`<path d="M${x-22} ${y}q11-18 22 0t22 0M${x} ${y-22}q-18 11 0 22t0 22"/>`}kn.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

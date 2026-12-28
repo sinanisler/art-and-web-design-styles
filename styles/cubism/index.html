@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cubism web design example</title>
+<meta name="description" content="One object seen from every side at once, folded flat.">
+<style>
+@font-face{font-family:"Libre Franklin";src:url(../../assets/fonts/libre-franklin-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Abril Fatface";src:url(../../assets/fonts/abril-fatface-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Cubism */
+body{background:#ece4d2;color:#1f1a16;font:500 18px/1.5 "Libre Franklin",sans-serif;overflow-x:clip}
+.h{position:relative;min-height:max(100vh,680px);overflow:hidden;background:#8d8468}.h svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:4vw;top:5vh;font:400 clamp(60px,11vw,170px)/.8 "Abril Fatface",serif;color:#1f1a16}h1 span{display:block}h1 span:nth-child(2){margin-left:.9em;color:#ece4d2}
+.n{position:absolute;left:5vw;bottom:90px;background:#ece4d2;padding:24px 30px;max-width:330px;clip-path:polygon(0 6%,94% 0,100% 90%,8% 100%)}
+.g{display:grid;grid-template-columns:repeat(3,1fr);background:#5a4632;padding-bottom:90px}.g div{padding:46px 4vw 60px;min-height:240px}.g div:nth-child(1){background:#c79a5b;clip-path:polygon(0 0,100% 0,90% 100%,0 100%)}.g div:nth-child(2){background:#ece4d2;clip-path:polygon(0 8%,100% 0,96% 94%,6% 100%);margin:0 -4%}.g div:nth-child(3){color:#ece4d2}.g h2{font:400 32px/1 "Abril Fatface";margin-bottom:8px}.g a{color:inherit;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g div{clip-path:none!important;margin:0!important;min-height:0}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Guitar, bottle and newspaper broken into facets"><defs><linearGradient id="a" x2="1"><stop stop-color="#1f1a16" stop-opacity=".55"/><stop offset=".5" stop-color="#1f1a16" stop-opacity="0"/></linearGradient><linearGradient id="b" x1="1" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient><pattern id="w" width="60" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(80)"><path d="M0 4q15-6 30 0t30 0M0 11q20 4 60 0" stroke="#5a4632" stroke-width="2" fill="none"/></pattern><pattern id="t" width="90" height="9" patternUnits="userSpaceOnUse"><path d="M0 4h22M28 4h30M64 4h20" stroke="#1f1a16" stroke-width="2.5"/></pattern></defs><g id="f"></g><g stroke="#1f1a16" stroke-width="4" fill="none"><path d="M590 260q90-70 150 10 20 60-10 90 70 60 50 160-40 110-170 90-90-20-90-110" /><path d="M700 200l250-190M716 220L960 40M728 240l240-170"/><circle cx="672" cy="430" r="46"/><path d="M640 400a46 46 0 0 1 70 60"/><path d="M560 560l330-420M572 572l330-420M584 584l330-420M596 596l330-420"/><path d="M980 430V300q0-20 20-30v-80h40v80q20 10 20 30v240H980"/><path d="M1000 190h40M976 460h90"/></g><g font-family="Abril Fatface" fill="#1f1a16"><text x="520" y="700" font-size="100" transform="rotate(-8 520 700)">JOURN</text><text x="880" y="560" font-size="52" transform="rotate(12 880 560)">VIN</text></g></svg><h1><span>Bar</span><span>Oblique</span></h1><p class="n">You see the guitarist from the front, the bill from above and yourself from the side, in the mirror. Open from six.</p></section><section class="g"><div><h2>Play</h2><p>Trio every night, usually with four people.</p></div><div><h2>Drink</h2><p>Red, white, and one that depends on how you hold the glass.</p></div><div><h2>Sit</h2><p>The tables have several corners. <a href="#">Reserve one of them</a></p></div></section></main>
+<script>let z=17;const R=()=>(z=z*16807%2147483647)/2147483647,K=['#c79a5b','#a67f4a','#6d7a7a','#8d9a96','#7f8156','#ece4d2','#d6c39c','#5a4632','#3d332a'];let o='';for(let i=0;i<64;i++){const x=440+R()*760,y=R()*820,r=80+R()*150,a=R()*6.3,n=3+(R()*2.4|0),p=[...Array(n)].map((_,k)=>{const b=a+k/n*6.283+(R()-.5)*.7,q=r*(.6+R()*.7);return(x+q*Math.cos(b)).toFixed()+' '+(y+q*Math.sin(b)).toFixed()}).join('L'),d=`M${p}z`;o+=`<path d="${d}" fill="${K[R()*9|0]}" stroke="#1f1a16" stroke-width="1.6"/><path d="${d}" fill="url(#${R()<.5?'a':'b'})"/>`;if(i%7==3)o+=`<path d="${d}" fill="url(#${i%2?'w':'t'})" opacity=".8"/>`}f.innerHTML=o+'<path d="M600 250l130-30 30 120-60 40 90 90-60 160-170 20-60-120 60-110-40-70z" fill="#c98f45" opacity=".85"/><path d="M660 220l90 30 0 110-50 30 80 110-80 130-40-10z" fill="#5a4632" opacity=".6"/><path d="M640 390l70 10 0 80-76-10z" fill="#1f1a16" opacity=".8"/>'</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

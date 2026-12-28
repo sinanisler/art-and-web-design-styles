@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vienna Secession web design example</title>
+<meta name="description" content="Small squares, tall frames and letters packed tight like tiles.">
+<style>
+@font-face{font-family:"Josefin Sans";src:url(../../assets/fonts/josefin-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Josefin Sans";src:url(../../assets/fonts/josefin-sans-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Federo";src:url(../../assets/fonts/federo-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Vienna Secession */
+body{background:#f4efe2;color:#151310;font:500 18px/1.5 "Josefin Sans",sans-serif;font-weight:400}
+.ck{height:24px;background:conic-gradient(#151310 25%,#f4efe2 0 50%,#151310 0 75%,#f4efe2 0) 0 0/24px 24px;border-block:3px solid #151310}
+main{display:grid;grid-template-columns:1fr minmax(280px,440px) 1fr;min-height:calc(100vh - 30px)}
+main>*{padding:40px 3vw}.m{padding:0;border-inline:3px solid #151310}.m svg{display:block;width:100%;height:100%;min-height:620px}
+.l{display:flex;flex-direction:column;justify-content:space-between}.l svg{width:100%;max-width:330px}
+.r{display:flex;flex-direction:column;justify-content:flex-end;gap:26px}.r h2{font-weight:600;font-size:23px;border-bottom:3px solid;padding-bottom:4px;margin-bottom:8px}
+.b{display:inline-grid;grid-template-columns:52px auto;align-items:center;text-decoration:none;font-weight:600;gap:16px}.b i{width:52px;height:52px;background:#cf4527;box-shadow:inset 0 0 0 6px #f4efe2,inset 0 0 0 9px #cf4527,0 0 0 3px #151310}.b:hover i{background:#151310}
+footer{height:90px}
+@media(max-width:860px){main{grid-template-columns:1fr}.m{border:0;border-block:3px solid}.l{gap:26px}}
+</style>
+</head>
+<body>
+<div class="ck"></div><main><section class="l"><h1 aria-label="Winter concert in the glass hall" style="font-size:0"><svg viewBox="0 0 300 300" aria-hidden="true"><g font-family="Federo" fill="#151310"><text y="62" textLength="300" lengthAdjust="spacingAndGlyphs" font-size="80">WINTER</text><text y="128" textLength="300" lengthAdjust="spacingAndGlyphs" font-size="80">CONCERT</text><text y="194" textLength="190" lengthAdjust="spacingAndGlyphs" font-size="80">IN THE</text><text y="292" textLength="300" lengthAdjust="spacingAndGlyphs" font-size="116">GLASS</text></g><g fill="#c49a3a"><path d="M206 138h24v24h-24zM254 138h24v24h-24zM230 162h24v24h-24zM278 162h22v24h-22z"/></g></svg></h1><p>Strings, a harp and one very old piano, in the hall that Josef the glazier finished in 1903 and never heard played.</p></section><div class="m"><svg viewBox="0 0 440 720" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tree with a golden spiral crown"><path d="M0 0h440v720H0z" fill="#e7dfc8"/><path d="M0 600h440v120H0z" fill="#56693f"/><g id="fl"></g><path d="M206 620V360h28v260z" fill="#151310"/><circle cx="220" cy="240" r="190" fill="#c49a3a" stroke="#151310" stroke-width="6"/><g id="sp" fill="none" stroke="#151310" stroke-width="5"></g><g id="ti"></g><path d="M0 0h440v26H0zM0 694h440v26H0z" fill="#151310"/></svg></div><section class="r"><div><h2>Programme</h2><p>Six pieces, all of them slower than you remember.</p></div><div><h2>Evenings</h2><p>14, 15 and 16 January at half past seven.</p></div><div><h2>Coats</h2><p>Keep them on. Glass is beautiful and does nothing against frost.</p></div><a class="b" href="#"><i></i>Take a seat near the harp</a></section></main><div class="ck"></div><footer></footer>
+<script>let s='',t='',f='';const S=(x,y,r,d)=>{let p='';for(let a=0;a<15;a+=.3){const q=r*a/15;p+=(a?'L':'M')+(x+Math.cos(a*d)*q).toFixed(1)+' '+(y+Math.sin(a*d)*q).toFixed(1)}return`<path d="${p}"/>`};[[220,160,56,1],[130,210,48,-1],[310,210,48,1],[165,315,46,1],[275,315,46,-1],[220,240,30,1],[90,290,30,1],[350,290,30,-1],[130,120,34,1],[310,120,34,-1],[220,385,26,1]].forEach(a=>s+=S(...a));sp.innerHTML=s;let z=3;const R=n=>(z=z*16807%2147483647)%n;for(let i=0;i<90;i++){const a=R(628)/100,q=176*Math.sqrt(R(1000)/1000),k=6+R(8);t+=`<rect x="${220+q*Math.cos(a)}" y="${240+q*Math.sin(a)}" width="${k}" height="${k}" fill="${['#cf4527','#f4efe2','#151310','#56693f'][R(4)]}"/>`}ti.innerHTML=t;for(let i=0;i<60;i++)f+=`<circle cx="${R(440)}" cy="${608+R(86)}" r="${4+R(5)}" fill="${['#f4efe2','#cf4527','#c49a3a'][R(3)]}"/>`;fl.innerHTML=f</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

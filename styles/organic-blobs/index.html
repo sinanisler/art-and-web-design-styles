@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organic Blobs web design example</title>
+<meta name="description" content="No straight edges: shapes swell, touch and melt into one another.">
+<style>
+@font-face{font-family:"Fredoka";src:url(../../assets/fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Organic Blobs */
+body{background:#fbe9dc;color:#43122b;font:500 19px/1.5 "Fredoka",sans-serif;font-weight:400;overflow-x:clip}
+.h{position:relative;height:max(100vh,640px);overflow:hidden}.h svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:7vw;top:16vh;font-weight:600;font-size:clamp(54px,9.4vw,150px);line-height:.86;letter-spacing:-.04em;color:#fbe9dc}
+.h p{position:absolute;right:8vw;bottom:15vh;max-width:270px;font-size:21px}
+.b{background:#a51c4d;color:#fbe9dc;border-radius:58% 42% 0 0/90px 60px 0 0;padding:110px 6vw 150px}
+.b>div{max-width:820px;margin:auto}.sh{float:left;width:270px;height:270px;shape-outside:circle(50%);background:#c9d36b;border-radius:47% 53% 60% 40%/52% 44% 56% 48%;margin:0 34px 12px 0;display:grid;place-items:center;color:#43122b;font-weight:600;font-size:66px}
+.b h2{font-weight:600;font-size:42px;line-height:1;margin-bottom:12px}.b a{display:inline-block;margin-top:26px;background:#ff9e7a;color:#43122b;font-weight:600;padding:20px 38px;text-decoration:none;border-radius:60% 40% 52% 48%/55% 60% 40% 45%}
+@media(max-width:600px){.sh{width:170px;height:170px;font-size:44px}.h p{right:auto;left:8vw;bottom:9vh}h1{top:25vh}}
+</style>
+</head>
+<body>
+<main><section class="h" id="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><filter id="f" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="24"/><feComponentTransfer><feFuncA type="linear" slope="24" intercept="-11"/></feComponentTransfer></filter><g filter="url(#f)" id="a" fill="#a51c4d"></g><g filter="url(#f)" id="b" fill="#ff9e7a"></g><g filter="url(#f)" id="k" fill="#c9d36b"></g></svg><h1>Alive<br>in the jar</h1><p>Vegetables, salt and three quiet weeks in our cellar. The bubbles are supposed to be there.</p></section><section class="b"><div><div class="sh">21</div><h2>Days until it bites back</h2><p>On day one it is only cabbage. By day four it hisses when you open the lid, which means that everything is going well. Around day twelve it smells like something your grandmother would defend. On day twenty-one we taste it, argue about it, and put it in the fridge. It keeps for a year, but nobody has ever managed to keep it that long.</p><a href="#">Send me a live jar</a></div></section></main>
+<script>const N='http://www.w3.org/2000/svg',D=[[a,[[250,250,230],[480,330,210],[330,440,170],[640,200,120]]],[b,[[900,560,190],[1040,430,120],[780,690,130]]],[k,[[1010,170,110],[1110,250,70],[90,720,120]]]].flatMap(([g,l])=>l.map(([x,y,r],i)=>{const c=document.createElementNS(N,'circle');c.setAttribute('r',r);g.append(c);return{c,x,y,i:i+x}}));const m=document.createElementNS(N,'circle');m.setAttribute('r',64);m.setAttribute('cx',700);m.setAttribute('cy',610);b.append(m);h.onpointermove=e=>{const r=h.getBoundingClientRect(),q=Math.max(r.width/1200,r.height/800);m.setAttribute('cx',600+(e.clientX-r.width/2)/q);m.setAttribute('cy',400+(e.clientY-r.top-r.height/2)/q)};const F=t=>{D.forEach(o=>{o.c.setAttribute('cx',o.x+Math.sin(t/2600+o.i)*42);o.c.setAttribute('cy',o.y+Math.cos(t/3100+o.i*2)*36)});if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(F)};F(0)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

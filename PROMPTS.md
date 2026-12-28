@@ -2,6 +2,39 @@
 
 One prompt per style. Replace the text in square brackets, then paste it into your AI tool.
 
+# Dithering and 1-Bit: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Dithering and 1-Bit** style (1970s printers and screens, revived since 2022).
+
+## Art direction
+Limit the page to two colours, pale paper and one deep blue. All pictures are rendered live and reduced to pure on or off pixels with an ordered matrix, so the shades become woven patterns. The hero is a slowly lit sphere above a rippling sea. Pixels are large, equal and aligned to a grid. Panels use fixed fill patterns instead of tints. Type is clean and small next to them, always on solid colour.
+
+## Must be visible at first glance
+- Images made of two colours and ordered dots
+- Visible square pixels at one size
+- Patterns instead of grey
+- Sharp small type beside grainy pictures
+
+## Colour
+- Paper: `#e9edf0`
+- Ultramarine: `#1a1aa6`
+
+## Type
+Space Grotesk, Pixelify Sans (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Dither as a faint overlay
+- Mixing dot sizes
+- Dither behind text
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Terminal and ASCII: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Terminal and ASCII** style (1970s screens, revived in the 2020s).
@@ -217,6 +250,42 @@ Open Sans (open licence, self-hosted). If you swap a font, keep its character.
 
 ---
 
+# Low Poly: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Low Poly** style (About 2012 to 2016, from early 3D games).
+
+## Art direction
+Fold the scene from triangles. A mountain, its snow and the lake below are one mesh of flat faces, and every face gets its tone from a single low sun at the left. Keep the number of faces small enough that the eye can count them. The colours come from one early morning: peach sky, blue-grey rock, dark pine and one clay-red tent. Leave the sky calm for the headline. Text panels are plain, with one cut corner.
+
+## Must be visible at first glance
+- Surfaces broken into flat triangles
+- One light direction, one tone per face
+- No outlines and no smooth shading
+- Simple objects with few faces
+
+## Colour
+- Dawn: `#f7c59f`
+- Ridge: `#5b7f95`
+- Pine: `#1f4d45`
+- Snow: `#f4f7f5`
+- Clay: `#c8553d`
+
+## Type
+Outfit (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Triangle wallpaper behind text
+- Random colours per triangle
+- Smooth gradients inside faces
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Material Design: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Material Design** style (2014 to now).
@@ -315,6 +384,78 @@ Outfit (open licence, self-hosted). If you swap a font, keep its character.
 - Mixing perspective objects into the scene
 - Light from different sides
 - Generic server stacks
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Fluent Design: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Fluent Design** style (2017 to now).
+
+## Art direction
+Design a calm desktop workspace. The window base is tinted by the wallpaper behind it, like thin mica, and content sits on a lighter layer above. Corners are small, borders are one pixel and shadows are short. When the pointer comes near, a soft light runs along the borders of nearby items, which is the one special effect. Commands live in a bar at the top and places in a rail at the side. Show believable work in progress.
+
+## Must be visible at first glance
+- Tinted translucent base that picks up the wallpaper
+- Light that follows the pointer along borders
+- Layered panes with small radii
+- Command bar and side navigation
+
+## Colour
+- Mist: `#e8eef7`
+- Layer: `#fbfcfe`
+- Accent: `#0f5fb8`
+- Bloom: `#b9a5e6`
+- Ink: `#1b1b1f`
+
+## Type
+Open Sans (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Strong blur on every surface
+- Large rounded cards
+- Decorative motion
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Organic Blobs: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Organic Blobs** style (2018 to now).
+
+## Art direction
+Make the page behave like something alive in a jar. Large uneven shapes in beet red, peach and pale green swell slowly, touch and melt together at the edges. Section borders are curves, never lines. Text sits inside the shapes and follows their outline, so columns get wider and narrower. Avoid gradients and shadows: flat colour makes the outlines matter. The pointer is one more drop that joins the others.
+
+## Must be visible at first glance
+- Irregular rounded shapes that change slowly
+- Shapes that merge like drops
+- Curved section borders
+- Text following soft outlines
+
+## Colour
+- Dough: `#fbe9dc`
+- Beet: `#a51c4d`
+- Peach: `#ff9e7a`
+- Kraut: `#c9d36b`
+- Plum: `#43122b`
+
+## Type
+Fredoka (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- A blob behind a stock photo
+- Purple gradients inside
+- Hard rectangular cards beside them
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -577,6 +718,42 @@ Bricolage Grotesque (open licence, self-hosted). If you swap a font, keep its ch
 
 ---
 
+# Spatial UI: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Spatial UI** style (2023 to now).
+
+## Art direction
+Imagine the page through a headset in a living room at dusk. A main panel floats at eye level, and two side panels are turned inward so that they form a shallow curve around the person. Pieces of content rise from the panel and throw a soft shadow on it. A small control bar hangs below the window, separate from it. The whole scene answers head movement, here the pointer, by a few degrees. The room must feel warm and real.
+
+## Must be visible at first glance
+- Panels floating in a real place
+- Slight perspective and curved arrangement
+- Parts lift off their panel in depth
+- Controls outside the window edge
+
+## Colour
+- Evening wall: `#6d5a52`
+- Lamp: `#ffcf8f`
+- Panel: `#f4eee9`
+- Shade: `#2b2321`
+- Leaf: `#7c9a72`
+
+## Type
+Figtree (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Flat page with a blurred photo behind
+- Heavy tilt that hurts reading
+- Small click targets
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Liquid Glass: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Liquid Glass** style (2025 to now).
@@ -604,6 +781,41 @@ Figtree (open licence, self-hosted). If you swap a font, keep its character.
 - Glass behind long text
 - Stacked glass on glass
 - Forgetting a solid fallback for reduced transparency
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Newspaper: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Newspaper** style (17th century to now).
+
+## Art direction
+Lay out a real front page. The nameplate spans the top between rules, with date and price beside it. One lead story takes most columns, and its size alone says that it is the most important. Smaller stories, a weather box and classified notices pack in around it, separated by hairlines, with text justified and hyphenated. Pictures are fine line engravings. Use black on cool newsprint, and one spot colour at most. Write true headlines with verbs.
+
+## Must be visible at first glance
+- Narrow justified columns with thin rules
+- Blackletter or serif nameplate
+- Headline sizes that rank the news
+- Dense page with tiny notices
+
+## Colour
+- Newsprint: `#f1f0ec`
+- Ink: `#141414`
+- Rule: `#8b8a86`
+- Spot: `#9c1c1c`
+
+## Type
+Old Standard TT, UnifrakturCook (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Yellowed paper texture
+- Every story at the same size
+- Columns that force readers up and down on phones
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -707,6 +919,42 @@ Unbounded (open licence, self-hosted). If you swap a font, keep its character.
 - Everything moving at once
 - Motion that never rests
 - Ignoring reduced-motion settings
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Scrollytelling: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Scrollytelling** style (2012 to now).
+
+## Art direction
+Tie one continuous picture to the scroll. The visitor sinks from the surface of the sea to the bottom. The picture stays fixed, the water darkens, a depth meter counts, and different creatures pass at their true depth. Text comes in short steps of one or two sentences on solid plates. Never change the scroll speed, and let people go back up just as easily. With reduced motion, the scenes simply switch.
+
+## Must be visible at first glance
+- A picture that stays while the text moves
+- Each step changes one thing
+- Progress you can feel
+- One short thought per step
+
+## Colour
+- Surface: `#9fdbe6`
+- Twilight: `#1c5d8c`
+- Midnight: `#071a33`
+- Abyss: `#02060f`
+- Glow: `#ffe27a`
+
+## Type
+Bricolage Grotesque (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Taking over the scroll speed
+- Animation that explains nothing
+- Long paragraphs over the picture
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -820,6 +1068,41 @@ Archivo (open licence, self-hosted). If you swap a font, keep its character.
 
 ---
 
+# Receipt: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Receipt** style (1970s tills, a web look since 2020).
+
+## Art direction
+Print the page. A narrow strip of thermal paper comes out of a slot at the top of the screen and rolls down line by line. Everything is set in one monospaced face, with dotted leaders to the prices, rules made from characters and a bar code that carries the call to action. The print is slightly uneven, and one rubber stamp breaks the order. The items are the content: what the person did, bought or achieved. The total is the punch line.
+
+## Must be visible at first glance
+- One long narrow paper strip
+- Monospaced lines with dots to the price
+- Torn zigzag edge and faded print
+- Totals, codes and thank-you lines
+
+## Colour
+- Counter: `#3f6f5f`
+- Thermal: `#fdfdfb`
+- Print: `#26262b`
+- Stamp: `#c2304a`
+
+## Type
+Cutive Mono, Courier Prime (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Tiny grey text
+- Paper on a wooden table photo
+- Forgetting the total
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Pixel Art and 8-Bit: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Pixel Art and 8-Bit** style (1980s consoles, ongoing).
@@ -847,6 +1130,116 @@ VT323, Press Start 2P (open licence, self-hosted). If you swap a font, keep its 
 - Mixed pixel sizes
 - Smooth shadows and curves
 - Long text in tiny pixel fonts
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# PC-98: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **PC-98** style (1982 to 1997, Japan).
+
+## Art direction
+Compose the screen of a Japanese computer adventure from around 1990. A framed scene window shows a quiet place, a train platform at sunset, drawn in sixteen colours with fine checker dithering between them. A wide text box sits below and a small menu of commands beside it. Choosing a command changes the text. The mood is melancholy, detailed and still. Pixels are small and crisp, and the frame is decorated like a jewellery box.
+
+## Must be visible at first glance
+- High-resolution pixels in only sixteen colours
+- Checker dithering for light and skies
+- Ornate frame around a scene window
+- Text box with a command menu
+
+## Colour
+- Night: `#111133`
+- Violet: `#553377`
+- Rose: `#cc6688`
+- Amber: `#ffbb77`
+- Teal: `#228899`
+- Bone: `#eeeedd`
+
+## Type
+VT323, Silkscreen (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Chunky 8-bit pixels
+- Smooth gradients
+- Copying characters from real games
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Utopian Scholastic: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Utopian Scholastic** style (1990s).
+
+## Art direction
+Recreate the wonder of a 1994 encyclopedia on disk. On clean white, carefully shaded objects from unrelated subjects float together: a planet, a frog, a column, a nautilus shell, a gear. Each has a soft shadow and a thin leader line to a small caption. A round window with clouds and a parchment band hold the page together. Titles are in a bookish serif. Clicking an object explains it. The belief behind everything: knowledge makes the world better.
+
+## Must be visible at first glance
+- Cut-out objects floating on white with soft shadows
+- Unrelated subjects collaged together
+- Sky and globe shapes in frames
+- Bookish serif titles with small captions
+
+## Colour
+- White: `#ffffff`
+- Sky: `#6fb1e0`
+- Parchment: `#ecd9a8`
+- Fern: `#4f7d3a`
+- Terracotta: `#b5573a`
+- Plum: `#3d2b56`
+
+## Type
+EB Garamond, Cinzel (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Flat icons
+- Irony without curiosity
+- Cluttered text
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Global Village Coffeehouse: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Global Village Coffeehouse** style (Late 1980s to early 2000s).
+
+## Art direction
+Bring back the wall mural of a 1995 coffee shop. Cut everything as if with a knife in wood: a sun with a sleepy face, a moon, a huge cup and steam that curls into spirals. Black shapes sit on uneven patches of terracotta, mustard and olive that never match the drawing. Edges wobble, and lines get thicker and thinner. Lettering is hand-cut and dances on its line. Use suns, moons, plants and cups, and leave out motifs taken from living cultures.
+
+## Must be visible at first glance
+- Rough woodcut shapes with wobbly edges
+- Suns, moons, stars and steam swirls
+- Terracotta, mustard, olive and purple brown
+- Uneven colour blocks behind the drawings
+
+## Colour
+- Terracotta: `#b4532a`
+- Mustard: `#d99a2b`
+- Olive: `#6b7034`
+- Aubergine: `#3b2130`
+- Oat: `#ecd9b0`
+
+## Type
+Kalam, Mystery Quest (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Borrowed tribal or sacred symbols
+- Clean vector edges
+- Neon colours
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -928,6 +1321,42 @@ Recreate a hobby homepage from 1997, made with love by one person. Centre everyt
 
 ---
 
+# Gen X Soft Club: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Gen X Soft Club** style (Late 1990s to early 2000s).
+
+## Art direction
+Photograph the feeling of the last night bus in 1999, without a camera. Long soft streaks of light slide past a window, in milky green, slate and a little warm skin tone. A blurred figure stands still. Type is very small, lowercase and exactly placed near the edges, with thin crosses and numbers that belong to a real timetable. One small orange signal is the only sharp colour. Everything is quiet, slightly out of focus and a bit lonely in a good way.
+
+## Must be visible at first glance
+- Blurred city light and long exposure streaks
+- Cool green, grey and dusty blue
+- Small lowercase grotesque type
+- Wide empty areas with thin technical marks
+
+## Colour
+- Haze: `#c8d3cd`
+- Glass green: `#7fa39a`
+- Night bus: `#2c4148`
+- Skin light: `#e8c9ae`
+- Signal: `#e2653a`
+
+## Type
+Hanken Grotesk (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Chrome and candy colours, which is Y2K
+- Hard contrast
+- Loud headlines
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Y2K and Chrome: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Y2K and Chrome** style (1997 to 2003, revived since 2019).
@@ -955,6 +1384,114 @@ Exo 2, Michroma, Chango (open licence, self-hosted). If you swap a font, keep it
 - Mixing in vaporwave statues
 - Matte flat surfaces
 - Neon grids
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Metalheart: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Metalheart** style (About 1998 to 2004).
+
+## Art direction
+Make the render that everyone had as a wallpaper in 2001. In the centre a tangle of sharp metal shards bursts outward, shaded in cold steel with a little rust. Behind it lies grey-blue haze made of layered rectangles, scan lines and ghosted type. Thin lines, brackets and tiny labels surround it like the notes of a mad engineer. Navigation is a strip of small numbered boxes. Type is wide, square and small. It must look heavy, precise and slightly dangerous.
+
+## Must be visible at first glance
+- Abstract spiky metal form in the centre
+- Grey-blue haze with scan lines and tiny labels
+- Thin technical lines and brackets
+- Compressed wide techno type
+
+## Colour
+- Steel fog: `#8e9aa3`
+- Gunmetal: `#2c343b`
+- Ice: `#dde6ea`
+- Rust: `#a4512b`
+- Black: `#0d1114`
+
+## Type
+Chakra Petch, Michroma (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Clean chrome bubbles, which is Y2K
+- Bright colours
+- Empty backgrounds
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Cybercore: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Cybercore** style (About 1999 to 2005, revived since 2020).
+
+## Art direction
+Build the desktop of a gentle robot. The page is almost white, washed with pale electric blue, and carries rounded panels with thin double outlines and small notches. A wireframe globe turns behind the main panel, a pulse line beats, and little status windows speak in a kind machine voice. Type is wide and square, always light. Add one orange dot as a sign of life. It should feel clean, cold and strangely comforting.
+
+## Must be visible at first glance
+- White, silver and pale electric blue
+- Rounded tech panels with thin outlines
+- Wireframe globes, grids and pulse lines
+- Status windows with friendly machine text
+
+## Colour
+- Milk: `#f6faff`
+- Ice blue: `#a9d2ff`
+- Signal blue: `#2a6bff`
+- Silver: `#c4ceda`
+- Orange dot: `#ff8a2a`
+
+## Type
+Exo 2, Michroma (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Dark dystopia, which is cyberpunk
+- Warm colours
+- Heavy chrome
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# McBling: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **McBling** style (About 2003 to 2008).
+
+## Art direction
+Turn it all the way up to a 2005 shopping centre. The name is written in rhinestones that catch the light one by one, on hot pink velour with a tone-on-tone pattern of crowns and hearts. Add leopard trim, gold scrolls and wings. Buttons are fat, glossy and jewelled. The voice is spoiled, funny and generous. The product should be small and slightly ridiculous, because the joke is how seriously it is taken.
+
+## Must be visible at first glance
+- Lettering set with rhinestones
+- Hot pink with gold, white and leopard
+- Crowns, hearts, wings and sparkles
+- Glitter patterns and ornate scrolls
+
+## Colour
+- Hot pink: `#f0168c`
+- Bubblegum: `#ffb3dc`
+- Gold: `#e2ad3b`
+- Diamond: `#ffffff`
+- Cocoa: `#3a1420`
+
+## Type
+Nunito, Pacifico (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Cool minimal Y2K tech
+- Muted pink
+- Real brand logos
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1107,6 +1644,42 @@ Old Standard TT, Rye, League Gothic, Sancreek, Ultra, Alfa Slab One (open licenc
 
 ---
 
+# Arts and Crafts: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Arts and Crafts** style (About 1880 to 1920).
+
+## Art direction
+Treat the page like a printed cloth and a well-made book. A dense repeating pattern of thick curling stems, large leaves, berries and mirrored birds grows on deep indigo and fills the frame without a gap. In the middle sits a calm linen panel with sturdy old-style type, a decorated initial and wide inner margins. Plants overlap in two layers, light on dark. Colours look like vegetable dye. The words respect work, material and the person who made it.
+
+## Must be visible at first glance
+- Interlaced plant pattern filling the borders
+- Mirrored birds and fruit
+- Deep indigo, madder red and leaf green
+- Sturdy old-style type in a frame
+
+## Colour
+- Indigo: `#22334f`
+- Leaf: `#5f7f5a`
+- Madder: `#a8402f`
+- Linen: `#ecdfc4`
+- Straw: `#d3a24c`
+
+## Type
+IM Fell English, IM Fell English SC (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Thin Art Nouveau whiplash lines
+- Empty white
+- Copying a famous wallpaper
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Art Nouveau: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Art Nouveau** style (1890 to 1910).
@@ -1134,6 +1707,151 @@ Cormorant Garamond, Federo (open licence, self-hosted). If you swap a font, keep
 - Straight boxes with a flower stuck on
 - Pure black and white
 - Mixing in Art Deco symmetry of steel
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Vienna Secession: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Vienna Secession** style (1897 to 1910s).
+
+## Art direction
+Arrange the page as three tall panels like a Viennese exhibition poster of 1903. The middle one holds a severe standing tree whose round crown is filled with gold spirals and small coloured tiles. Checkerboard bands of tiny squares mark every edge. Lettering is packed into exact blocks, with the letter widths adjusted so that each line is full. Large areas stay empty cream. Gold is flat, almost like paper, and one vermilion square marks the way in.
+
+## Must be visible at first glance
+- Rows of small black and white squares
+- Tall narrow panels
+- Gold with black, cream and one strong colour
+- Blocky lettering that fills its box
+
+## Colour
+- Cream: `#f4efe2`
+- Black: `#151310`
+- Gold: `#c49a3a`
+- Moss: `#56693f`
+- Vermilion: `#cf4527`
+
+## Type
+Josefin Sans, Federo (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Loose floral curves everywhere
+- Shiny gold gradients
+- Copying a famous golden painting
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Cubism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Cubism** style (1907 to 1920s).
+
+## Art direction
+Break a guitar on a cafe table into flat facets and show it from the front, the side and above at the same time. Planes overlap like sheets of cut paper, each shaded from one edge only. Bring in fragments of the real world: a strip of wood grain, a piece of newspaper, half a word. Colours stay earthy, ochre, slate, olive and umber. The layout follows the same logic, with text blocks set on tilted planes that remain easy to read.
+
+## Must be visible at first glance
+- Overlapping facets with shaded edges
+- Several viewpoints in one picture
+- Ochre, grey-brown and dull green
+- Letters and pasted paper inside the picture
+
+## Colour
+- Ochre: `#c79a5b`
+- Umber: `#5a4632`
+- Slate: `#6d7a7a`
+- Olive: `#7f8156`
+- Chalk: `#ece4d2`
+- Ink: `#1f1a16`
+
+## Type
+Libre Franklin, Abril Fatface (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Random triangles
+- Bright primary colours
+- Copying a known painting
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Futurism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Futurism** style (1909 to 1920s, Italy).
+
+## Art direction
+Catch a racing cyclist in ten positions at once. Wheels multiply into fans of arcs, and force lines shoot from the front of the bicycle and split the background into slanted colour planes. Words act as sounds: they grow, tilt, repeat and race along the lines. Mix type sizes and weights freely, but keep one clear direction from left to right. Hot orange and brass push against electric blue. Take the energy of the movement and leave its politics out.
+
+## Must be visible at first glance
+- One moving object repeated in many phases
+- Rays and force lines cutting the space
+- Words arranged as sound
+- Hot colours against electric blue
+
+## Colour
+- Smoke: `#ebe5da`
+- Black: `#14110f`
+- Fire: `#e2401b`
+- Electric blue: `#1d4fb8`
+- Brass: `#e0a21f`
+
+## Type
+Archivo (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Slogans or symbols of the politics around it
+- Static centred layouts
+- Smooth motion blur
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Suprematism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Suprematism** style (1915 to 1920s).
+
+## Art direction
+Let shapes fly. On a warm white without borders, a handful of plain rectangles, a circle and a thin cross drift along one invisible diagonal. Large and small shapes together create depth, because nothing else does: no shadows, outlines or horizon. Black leads, with red, yellow and blue as smaller notes. The text stays small, level and still, so that the flight is felt more strongly. Shapes answer the pointer very slowly, each at its own distance.
+
+## Must be visible at first glance
+- Plain geometric shapes floating at angles
+- Endless white space
+- A sense of flying without gravity
+- Few colours with black dominant
+
+## Colour
+- White: `#f6f5f1`
+- Black: `#131313`
+- Red: `#d5281f`
+- Yellow: `#f2bf1d`
+- Blue: `#1f3fa6`
+
+## Type
+Hanken Grotesk (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Constructivist slogans and beams
+- Grids
+- Outlines around the shapes
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1179,6 +1897,41 @@ Archivo, Rubik Mono One (open licence, self-hosted). If you swap a font, keep it
 
 ---
 
+# Dada: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Dada** style (1916 to 1924).
+
+## Art direction
+Set the page like a print shop on strike. Letters from different cases stand upright, sideways and upside down. Pointing hands point at nothing, bars separate things that belong together, and numbers appear without a reason. Old catalogue engravings are joined into impossible objects, such as a fish wearing a top hat on bicycle wheels. Red and black on dull card. Behind the nonsense, one line states clearly what happens, when and where. The humour is dry.
+
+## Must be visible at first glance
+- Mismatched type in every size and direction
+- Catalogue engravings in absurd combinations
+- Printer's hands, bars and numbers used wrongly
+- Rules that are set and then ignored
+
+## Colour
+- Card: `#e3d6bd`
+- Black: `#161412`
+- Oxide red: `#b8392b`
+- Washed blue: `#7f9aa0`
+
+## Type
+Old Standard TT, Ultra, UnifrakturCook, Anton, Bodoni Moda, Alfa Slab One, Special Elite (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Plain punk collage
+- Random mess with no joke
+- Hiding the important information
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Bauhaus: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Bauhaus** style (1919 to 1933, Germany).
@@ -1206,6 +1959,42 @@ Jost (open licence, self-hosted). If you swap a font, keep its character.
 - Random confetti shapes
 - Capital letters
 - Ornament without a job
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Expressionism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Expressionism** style (1905 to 1930s, Germany).
+
+## Art direction
+Show how the night feels, not how it looks. A street of houses leans inward, windows are bent, and lamplight falls in sharp wedges of sour yellow. A thin figure throws a shadow that is far too long. Shapes are cut roughly as if with a gouge in black wood. There are no right angles, not in the picture, the letters or the text panels. Use black with yellow, sick green and one flame orange. Keep the reading text straight and calm.
+
+## Must be visible at first glance
+- Leaning, jagged shapes with no right angles
+- Rough black cuts
+- Sour colours against black
+- Hand-cut angular lettering
+
+## Colour
+- Black: `#0e0c10`
+- Bile yellow: `#e6c829`
+- Sick green: `#4e7a52`
+- Flame: `#d8421f`
+- Bone: `#efe6cf`
+
+## Type
+Work Sans, Pirata One, Anton (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Neat outlines
+- Horror clichés such as blood
+- Calm symmetry
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1284,6 +2073,78 @@ Josefin Sans, Limelight (open licence, self-hosted). If you swap a font, keep it
 
 ---
 
+# Surrealism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Surrealism** style (1924 to 1950s).
+
+## Art direction
+Paint a dream with a steady hand. On a wide empty plain under a clear evening sky stands a door with nothing behind it, but through the keyhole and the open gap you can see the sea. A staircase climbs to a cloud, and a fish swims past in the air, throwing a long shadow. Everything is lit from one low sun and painted without any irony. The typography is polite, small and centred, as if nothing were unusual. The visitor can open the door.
+
+## Must be visible at first glance
+- Ordinary objects in impossible places
+- Wide empty plain with long shadows
+- Doors, eyes, clouds and eggs
+- Quiet polite typography
+
+## Colour
+- Evening: `#f0c9a0`
+- Sky: `#5e93b8`
+- Sand: `#d99e62`
+- Shadow: `#3b2c3f`
+- Cream: `#fbf3e4`
+
+## Type
+Cormorant Garamond, Marcellus (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Loud random effects
+- Copying a famous melting clock or bowler hat
+- Explaining the joke
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Streamline Moderne: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Streamline Moderne** style (1930s and 1940s).
+
+## Art direction
+Design for speed, even if the thing never moves. Take a roadside diner seen from the side: a long low body with rounded ends, three chrome bands running its full length, portholes and a neon sign on a fin. The page uses the same lines, so triple bands run from edge to edge and every panel ends in a big half circle. Colours are enamel tones, seafoam, cream and oxblood. Lettering is wide with horizontal speed lines through it.
+
+## Must be visible at first glance
+- Long horizontal bands in threes
+- Rounded corners like a ship or a train
+- Porthole windows and glass brick
+- Pastel enamel with chrome trim
+
+## Colour
+- Seafoam: `#a9d5c8`
+- Cream: `#f7efdc`
+- Oxblood: `#7c1f26`
+- Chrome: `#c9d0d3`
+- Night: `#17323a`
+
+## Type
+Jost, Monoton, Righteous (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Vertical Art Deco sunbursts
+- Sharp corners
+- Gold
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Mid-Century Modern: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Mid-Century Modern** style (1945 to 1969).
@@ -1320,6 +2181,42 @@ Jost, Righteous (open licence, self-hosted). If you swap a font, keep its charac
 
 ---
 
+# American Kitsch: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **American Kitsch** style (1950s, United States).
+
+## Art direction
+Put up a roadside sign that can be read at sixty miles an hour. Stack odd shapes on two poles, a boomerang, a starburst, an arrow with chasing bulbs and a lozenge, each with its own colour and its own lettering, one script, one fat, one narrow. A waffle with a face and white gloves waves below it. Colours are turquoise, cherry and lemon with thick dark outlines. The copy talks like a proud owner who never worked with an agency.
+
+## Must be visible at first glance
+- Crooked arrows, stars and bulbs
+- Several clashing lettering styles on one sign
+- Smiling food characters
+- Turquoise, cherry red and lemon
+
+## Colour
+- Turquoise: `#2fb5b0`
+- Cherry: `#e0363c`
+- Lemon: `#ffd84a`
+- Cream: `#fff4dc`
+- Coal: `#2b2529`
+
+## Type
+Jost, Pacifico, Bangers, Chango, League Gothic (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Greasy distressed texture
+- Pin-up figures
+- One font everywhere
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Pop Art: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Pop Art** style (1955 to 1970).
@@ -1347,6 +2244,42 @@ Work Sans, Bangers (open licence, self-hosted). If you swap a font, keep its cha
 - Copying famous paintings
 - Dots as faint texture
 - Polite colour pairs
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Polish Poster School: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Polish Poster School** style (1950s to 1980s, Poland).
+
+## Art direction
+Paint one image that means two things. For a play about a jealous baker, his head is a tall loaf of bread and his mouth is a row of lit windows, with neighbours behind them and a bird in one. Use a wide brush: edges are ragged, colours are slightly muddy and the shapes are not quite closed. The title is painted by the same hand, crooked and confident, and it belongs to the picture. One raw pink shocks the ochre and black. Practical information goes in a small plain strip at the bottom.
+
+## Must be visible at first glance
+- A single surprising visual metaphor
+- Loose brush and torn paper shapes
+- Hand-painted lettering inside the picture
+- Muddy ground with one bright shock
+
+## Colour
+- Ochre ground: `#b99a52`
+- Ink: `#17130f`
+- Raw pink: `#e58a86`
+- Bone: `#f3ead3`
+- Moss: `#5d6a3c`
+
+## Type
+Work Sans, Permanent Marker (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Faces of actors and film stills
+- Neat fonts
+- Explaining the metaphor
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1459,6 +2392,43 @@ Special Elite, Permanent Marker, Anton, Alfa Slab One, Old Standard TT, Rubik Mo
 
 ---
 
+# New Wave Typography: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **New Wave Typography** style (1970s and 1980s, Basel and California).
+
+## Art direction
+Start with a strict Swiss grid, then disturb it with care. Words are pulled apart letter by letter, weights change mid-word, and lines climb like stairs. Black bars, reversed strips and tiny grids set a rhythm. Layers of halftone dots, a torn landscape and flat pastel blocks overlap in several depths. Diagonals cross the page at one fixed angle. The result feels like jazz played by someone who knows the scales, so the information is still easy to follow.
+
+## Must be visible at first glance
+- Stepped blocks and diagonal type
+- Letter spacing that changes inside a word
+- Halftone, grids and torn photo shapes in layers
+- Bars and rules as rhythm
+
+## Colour
+- Fog: `#dfe3e6`
+- Black: `#17181a`
+- Coral: `#ff6b57`
+- Mint: `#6fd3b8`
+- Lemon: `#ffe45c`
+- Violet: `#6a5acd`
+
+## Type
+Inter (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Memphis squiggles
+- Perfectly regular grids
+- Losing the reading order
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Memphis: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Memphis** style (1981 to 1988, Milan).
@@ -1495,6 +2465,41 @@ Outfit (open licence, self-hosted). If you swap a font, keep its character.
 
 ---
 
+# Deconstructivism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Deconstructivism** style (1980s to 2000s).
+
+## Art direction
+Cut the structure open and leave it standing. The headline is sliced along two diagonals and the pieces have slipped, but the word can still be read. Fragments of a floor plan, a section line and empty frames collide at angles of three, eleven and nineteen degrees. Construction marks such as coordinates and cut lines stay visible and are true. Columns of text lean slightly and get in each other's way without covering a word. Clean surfaces, no dirt.
+
+## Must be visible at first glance
+- Lines of text sliced and shifted
+- Layers of plans, rules and voids
+- Text blocks at slightly wrong angles
+- Exposed construction marks
+
+## Colour
+- Plaster: `#ececea`
+- Graphite: `#1b1c1f`
+- Site orange: `#ff5a1f`
+- Steel: `#9aa3ab`
+
+## Type
+Archivo (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Grunge dirt
+- Random rotation
+- Unreadable body text
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Grunge: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Grunge** style (1989 to 1999).
@@ -1522,6 +2527,80 @@ Courier Prime, Anton, Special Elite, Old Standard TT (open licence, self-hosted)
 - One noise filter over a clean layout
 - Unreadable main information
 - Bright happy colours
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Superflat: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Superflat** style (2000 to now, Japan).
+
+## Art direction
+Fill the whole surface with a crowd. Invent one simple motif, here a cheerful mushroom with many eyes, and repeat it in all sizes and candy colours, edge to edge, with crisp dark outlines and no perspective, shadow or gradient. Every one is slightly different. At second glance something is odd: one is crying, one has teeth. Text sits in flat white bubbles. The shop behind it is perfectly serious about its business.
+
+## Must be visible at first glance
+- Everything on one plane with no perspective
+- Dense crowd of repeated smiling motifs
+- Candy colours with crisp outlines
+- Sweet at first, a little strange at second glance
+
+## Colour
+- Sky mint: `#9be8e0`
+- Candy: `#ff7eb6`
+- Sun: `#ffd93b`
+- Grape: `#8a5cf0`
+- Ink: `#1c1636`
+- White: `#ffffff`
+
+## Type
+Rubik, Bagel Fat One (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Copying the well-known smiling flowers
+- Shadows and gradients
+- Empty backgrounds
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Atompunk: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Atompunk** style (Imagining 1945 to 1965).
+
+## Art direction
+Draw a double-page advert from a 1958 magazine about life in the year 2000. A finned rocket family car stands in front of a glass-domed bungalow on a pink planet, with an atom sign turning above the garage. Shapes are clean and slightly cartoonish with a thin dark line and offset colour. The text promises an effortless future with total confidence and a small footnote that spoils it. No weapons and no ruins, only breakfast at light speed.
+
+## Must be visible at first glance
+- Rockets with fins and bubble domes
+- Orbiting electron rings
+- Optimistic advert layout with a smiling promise
+- Mint, tomato, cream and sky
+
+## Colour
+- Sky: `#8fd0dc`
+- Mint: `#b9e3c6`
+- Tomato: `#e4502e`
+- Cream: `#fdf3d9`
+- Navy: `#1c2f4a`
+- Mustard: `#eeb033`
+
+## Type
+Josefin Sans, Righteous (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Cold War weapons as decoration
+- Dark rusty ruins
+- Neon
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1629,6 +2708,151 @@ Chakra Petch, Big Shoulders Display (open licence, self-hosted). If you swap a f
 - Purple neon city by default
 - Glitching text people must read
 - Green code rain
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Steampunk: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Steampunk** style (1980s to now, imagining the 1880s).
+
+## Art direction
+Build the page as the control wall of a steam engine that really works. Large gears mesh correctly and turn at the right speeds, a gauge follows the lever that the visitor moves, and steam escapes when the pressure rises. Plates are riveted and engraved, pipes connect one section to the next. Use boiler green as the ground instead of brown, with brass and copper on top. Lettering is Victorian but clear. Every wheel has a job.
+
+## Must be visible at first glance
+- Working gears and pressure gauges
+- Brass, copper, leather and dark green
+- Rivets and engraved plates
+- Victorian lettering on machine parts
+
+## Colour
+- Boiler green: `#1f3a33`
+- Brass: `#c08f3c`
+- Copper: `#a9562f`
+- Ivory: `#efe3c4`
+- Soot: `#1a1512`
+
+## Type
+Old Standard TT, Rye (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Gears glued on without a function
+- Brown fog over everything
+- Goggles on a top hat
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Afrofuturism: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Afrofuturism** style (Music since the 1950s, named in 1993).
+
+## Art direction
+Put a calm Black astronaut queen at the centre of her own galaxy. Her tall braided crown becomes a star map, rings orbit her shoulders and a gold halo turns slowly. The page borders are woven bands of bold geometry that light up like circuits, designed fresh for this project and not copied from a particular people's sacred cloth. Gold, violet and ember glow on deep space. Type is confident and wide. The future shown is joyful, musical and already under way.
+
+## Must be visible at first glance
+- Cosmic settings with Black figures at the centre
+- Bold woven geometry as technology
+- Gold, violet and deep space tones
+- Halos, orbits and star maps
+
+## Colour
+- Deep space: `#160b2e`
+- Violet: `#6b2fb3`
+- Gold: `#f2b632`
+- Ember: `#f2603a`
+- Teal: `#17b3a3`
+- Skin: `#6b3a23`
+
+## Type
+Outfit, Syne (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Vague tribal clip art
+- Real sacred symbols used as decoration
+- A bleak future
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Dieselpunk: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Dieselpunk** style (Named in 2001, imagining 1920 to 1945).
+
+## Art direction
+Look up at a cargo airship as wide as the street, sliding between towers at night. Searchlights cut through diesel fog, rain hits steel, and the only warmth comes from amber windows and engine glow. Shapes are heavy, symmetrical and simplified like a 1930s travel poster. Panels look like riveted plates with stencilled numbers that mean something. Letters are tall, condensed and stamped. The story is about freight, coffee and work. Leave uniforms and war out of it.
+
+## Must be visible at first glance
+- Massive machines seen from below
+- Searchlight beams in smoky air
+- Riveted steel with oil and amber light
+- Condensed heavy capitals
+
+## Colour
+- Oil: `#14161a`
+- Steel: `#4b5660`
+- Fog: `#8b948f`
+- Amber: `#f0a02c`
+- Rust: `#8a3b1e`
+
+## Type
+Barlow Condensed, League Gothic, Stardos Stencil (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Uniforms and war symbols
+- Brass gears, which is steampunk
+- Clean surfaces
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Seapunk: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Seapunk** style (2011 to 2013).
+
+## Art direction
+Make a page that a 2011 blog would have reposted a thousand times. Water caustics ripple as a tiled background, a chrome-blue dolphin jumps through a floating ring, and checker spheres, pyramids and shells hover without any reason. Everything is turquoise, aqua and mint with one coral accent. Small stickers repeat in rows like a sidebar of animated pictures. The text is written by someone who takes being a mermaid very seriously, online, at three in the morning.
+
+## Must be visible at first glance
+- Turquoise, aqua and mint everywhere
+- Dolphins, shells and tiled water
+- Early 3D shapes floating in the air
+- Tiny pictures repeated like stickers
+
+## Colour
+- Aqua: `#12d8c9`
+- Deep turquoise: `#067f8f`
+- Mint: `#b4ffe6`
+- Ultramarine: `#2b2bd6`
+- Hot coral: `#ff6f91`
+
+## Type
+Nunito, Unbounded (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Vaporwave malls and statues
+- Realistic ocean photos
+- Serious copy
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1781,6 +3005,223 @@ Space Grotesk, UnifrakturCook (open licence, self-hosted). If you swap a font, k
 
 ---
 
+# Illuminated Manuscript: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Illuminated Manuscript** style (6th to 15th century).
+
+## Art direction
+Copy the habits of a scribe, not a texture. The page is clean vellum with ruled lines that are still faintly visible. One enormous initial, built from interlaced ribbons in ultramarine and gold, holds a small scene. A vine climbs around the margin and carries absurd creatures: a snail with a lance, a rabbit reading, a fish in a hood. Headings are red, and small line fillers close every paragraph. The text speaks like a patient monk with a sense of humour.
+
+## Must be visible at first glance
+- Giant decorated initial with interlace
+- Text ruled in two inks
+- Gold, ultramarine and vermilion
+- Small odd creatures in the borders
+
+## Colour
+- Vellum: `#f3e9d0`
+- Ultramarine: `#1f3f94`
+- Vermilion: `#c8341f`
+- Gold: `#d9a520`
+- Leaf: `#3f7a4a`
+- Ink: `#2b1d14`
+
+## Type
+EB Garamond, Uncial Antiqua (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Fake burnt parchment
+- Blackletter for long text
+- Copying a holy page
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Letterpress: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Letterpress** style (1450s to now).
+
+## Art direction
+Show ink that has been pushed into thick cotton paper. Big wooden letters in three widths fill the sheet from edge to edge, in forest green and persimmon that turn dark where they overlap. Every letter has a tiny highlight on its lower edge and a shade on the upper one, so it looks sunk into the sheet. The ink is a little uneven in the largest letters. Leave plenty of blank paper, and set small text in one good serif. It should make people want to touch the screen.
+
+## Must be visible at first glance
+- Letters pressed into thick soft paper
+- Mixed wood type filling the width
+- Two inks that overprint
+- Lots of paper around the print
+
+## Colour
+- Cotton: `#f2efe8`
+- Forest: `#24493d`
+- Persimmon: `#e8663c`
+- Overprint: `#3a2a1c`
+
+## Type
+Newsreader, League Gothic, Ultra, Alfa Slab One (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Heavy fake wear
+- Shiny gradients
+- Many small ornaments
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Cross-Stitch Sampler: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Cross-Stitch Sampler** style (16th century to now).
+
+## Art direction
+Stitch the whole hero. Work on a fixed grid of woven linen and build every letter, bird, house and flower from small X-shaped stitches, each with two threads, a lighter one on top. Keep to a handful of thread colours. Repeat a border all the way round, mirror the motifs left and right and put a saying in the centre that is politer in form than in content. The rest of the page looks like the pattern sheet, with a colour key and symbols.
+
+## Must be visible at first glance
+- Every shape built from small X stitches
+- Woven linen with visible holes
+- Borders, alphabets, houses and birds
+- A saying in the middle
+
+## Colour
+- Linen: `#e9dfca`
+- Cherry: `#b3263a`
+- Navy: `#26406e`
+- Moss: `#5b7a3a`
+- Gold: `#d09a2c`
+
+## Type
+Nunito, Pixelify Sans (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Smooth curves
+- Flat pixels without thread
+- Too small to see the stitches
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Botanical Plate: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Botanical Plate** style (17th to 19th century).
+
+## Art direction
+Lay the page out as an engraved plate from a flora. One poppy stands full height with its root, leaves, bud, open flower and seed head, drawn with fine lines and thin hand-laid colour. Beside it the parts are taken apart and enlarged, each with a figure letter that matches a real note. Choosing a letter points to the part. Names are in italic, the plate number sits in the corner and a fine plate mark frames the sheet. Precise, patient and beautiful without ornament.
+
+## Must be visible at first glance
+- A single specimen with root, flower and seed
+- Fine line engraving with hand colouring
+- Figure letters and Latin names
+- Wide clean margins and a plate mark
+
+## Colour
+- Plate paper: `#f6f4ec`
+- Ink: `#2d2f2b`
+- Leaf: `#5f7f4c`
+- Poppy: `#c9432e`
+- Seed: `#b69a5e`
+
+## Type
+EB Garamond (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Leaves as border decoration
+- Coffee-stained paper
+- Labels that explain nothing
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Watercolour: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Watercolour** style (18th century to now).
+
+## Art direction
+Paint a branch of lemons on rough white paper. Each wash is transparent, uneven and slightly darker at its dried edge, and neighbouring colours bleed into each other. Loose pencil lines sit under the paint and do not quite agree with it. The white of the paper does the work of light, so leave a lot of it. A few drops fall outside the picture. Text is quiet, with one handwritten line in the same pencil. Never use a splash as decoration behind a title.
+
+## Must be visible at first glance
+- Soft washes with a darker dried edge
+- Colours that bleed into each other
+- White paper left as light
+- Loose pencil lines under the paint
+
+## Colour
+- Paper: `#fdfcf8`
+- Lemon: `#f7cf3d`
+- Leaf: `#6a9a4a`
+- Wash blue: `#7fb6cf`
+- Blush: `#ef8f78`
+- Pencil: `#5b5a60`
+
+## Type
+Newsreader, Caveat (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- One blotch behind a logo
+- Hard vector shapes
+- Muddy mixing of many colours
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Chalkboard: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Chalkboard** style (1801 to now).
+
+## Art direction
+Letter a cafe board by hand. The surface is dark green slate with cloudy smudges, and you can still guess yesterday's soup under today's. Mix three kinds of lettering, a fat shaded one, a narrow one and a script, joined by a banner and simple rules. Lines are dusty and break up at the edges. Draw the food with a few quick strokes. White chalk does nearly everything, with yellow and pink only as accents. The visitor can draw on the board and wipe it.
+
+## Must be visible at first glance
+- Dusty white lines on dark green or black
+- Mixed hand lettering with banners
+- Smudges where old words were wiped
+- Little drawings of the food
+
+## Colour
+- Slate green: `#23352f`
+- Chalk: `#f1efe6`
+- Yellow chalk: `#f4d774`
+- Pink chalk: `#eea6a0`
+- Oak: `#9b6b3d`
+
+## Type
+Kalam, Chicle, Chango (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- White digital fonts on black with no dust
+- Too many flourishes
+- Coloured neon chalk
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Blueprint: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Blueprint** style (1842 process, used until the 1940s).
@@ -1807,6 +3248,40 @@ Space Mono (open licence, self-hosted). If you swap a font, keep its character.
 - Numbers that make no sense
 - Thick decorative lines
 - Handwriting that is hard to read
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Linocut: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Linocut** style (About 1905 to now).
+
+## Art direction
+Think in reverse: the block is black and you carve the light. Show a large hare in tall grass, built from solid black with short tapered cuts that follow the fur, the grass and the round of the moon. Leave rough gouge marks in the cleared areas around the picture, because they prove that a hand was there. A second block adds beet red, slightly out of place. Lettering is cut from the same block, thick and a little uneven. Text on paper stays simple.
+
+## Must be visible at first glance
+- White lines carved out of solid black
+- Visible gouge marks around the shapes
+- One or two flat inks
+- Bold simple shapes with slightly uneven edges
+
+## Colour
+- Ink: `#16201f`
+- Paper: `#f4f0e6`
+- Beet: `#b5263f`
+
+## Type
+Bricolage Grotesque, Alfa Slab One (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Thin grey lines
+- Perfect curves
+- Fake ink splatter
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -1843,6 +3318,77 @@ Courier Prime, Caveat (open licence, self-hosted). If you swap a font, keep its 
 - The same tape on every item
 - Neat equal spacing
 - Handwriting for long text
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Rubber Hose Cartoon: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Rubber Hose Cartoon** style (1920s and 1930s).
+
+## Art direction
+Invent a cartoon star of your own from an everyday object, here a coffee pot, and give it noodle arms, white gloves, big shoes and pie-cut eyes. It dances on the beat and so do the sun, the house and the title card. Everything is black, white and grey with soft grain and a round vignette, except for one red on the title. The opening looks like a title card from 1930 with ornamental lettering. Keep the bounce and the invention of the period and leave its ugly stereotypes behind.
+
+## Must be visible at first glance
+- Limbs like hoses without elbows
+- Pie-cut eyes and white gloves
+- Black, white and grey with film grain
+- Everything bounces to a beat
+
+## Colour
+- Film white: `#efece4`
+- Mid grey: `#a09d95`
+- Black: `#131211`
+- Title red: `#b8322a`
+
+## Type
+Josefin Sans, Spicy Rice (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Characters that look like famous mice or rabbits
+- Realistic shading
+- Racist old film tropes
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Stencil and Graffiti: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Stencil and Graffiti** style (1970s to now).
+
+## Art direction
+Spray it on a wall. The ground is pale concrete with ghosts of older posters and a painted-over patch that is not quite the right grey. The main picture is one two-layer stencil with bridges and soft overspray around the edges, and here and there the paint runs. The headline uses real stencil letters, a little crooked. One quick marker comment answers it. The picture needs an idea, such as a pigeon in a high-visibility vest directing traffic. Details are stencilled small and stay readable.
+
+## Must be visible at first glance
+- Stencil shapes with bridges and soft overspray
+- Concrete or brick wall with old layers
+- Drips, tags and tape marks
+- One picture with a point
+
+## Colour
+- Wall: `#b9b5ab`
+- Black: `#17171a`
+- Signal red: `#e0301e`
+- Safety blue: `#1f6fd6`
+- White: `#f4f2ec`
+
+## Type
+Work Sans, Black Ops One, Permanent Marker (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Clean vector stencils
+- Copying a famous street artist
+- Neon gradients
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
@@ -2030,6 +3576,79 @@ Shippori Mincho (open licence, self-hosted). If you swap a font, keep its charac
 
 ---
 
+# Western: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Western** style (1860s posters, revived often).
+
+## Art direction
+Set the horizon low and the letters high. A layered desert in flat sunset colours stretches across the page, with mesas, cactus and one small rider whose shadow is longer than his day. Wood-type lettering with spurs is as wide as the sky. A lasso rope draws itself around the main action. Below, notices are nailed to weathered boards. The voice is dry and slow, like someone who has already seen your problem. Keep it about land, weather, food and work.
+
+## Must be visible at first glance
+- Spurred wood-type lettering
+- Wide desert horizon at sunset
+- Rope, leather and star shapes
+- Notice-board layout
+
+## Colour
+- Sunset: `#e8743b`
+- Dust: `#f0c987`
+- Mesa: `#8c3b2a`
+- Night: `#2a1a22`
+- Sage: `#8b9a7b`
+
+## Type
+Old Standard TT, Rye, League Gothic (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Wanted posters by default
+- Clichés about Native people
+- Brown grunge
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Scandinavian: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Scandinavian** style (1950s to now).
+
+## Art direction
+Make a bright kitchen on a winter morning. Keep walls white, wood pale and furniture simple, and let one large printed textile carry the joy: big stylised leaves, berries and birds in fjord blue, lingon red and sun yellow, repeated with a steady hand. Shapes are soft but precise. The text is plain, practical and warm, and tells people what a thing is for. Nothing is there to impress. Everything can be washed.
+
+## Must be visible at first glance
+- Bright rooms with pale wood
+- Simple rounded shapes from nature
+- One bold printed pattern
+- Plain clear sans-serif text
+
+## Colour
+- Snow: `#fafaf6`
+- Birch: `#e3cfae`
+- Fjord: `#2f5d73`
+- Lingon: `#c8412f`
+- Moss: `#7a8f5a`
+- Sun: `#f0b83c`
+
+## Type
+Figtree (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Empty beige
+- Folk art overload
+- Cold perfection
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Maximalism: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Maximalism** style (A recurring answer to minimalism).
@@ -2138,6 +3757,332 @@ Nunito, Fredoka (open licence, self-hosted). If you swap a font, keep its charac
 
 ---
 
+# Biophilic: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Biophilic** style (1984 idea, on the web since about 2018).
+
+## Art direction
+Bring the feeling of being under trees, not a picture of them. Soft leaf shadows move slowly over a pale stone surface as if there were wind outside the window. A branching line grows down the page and leads from one section to the next, and content sits in its clearings. Greens are deep and slightly grey, joined by stone and bark. Give people refuge and a view: narrow quiet columns, then a wide opening. Movement is slow enough to breathe with.
+
+## Must be visible at first glance
+- Moving leaf shadows over calm surfaces
+- Growth patterns such as branches and rings
+- Greens with stone and bark
+- Layouts that open like clearings
+
+## Colour
+- Shade: `#1f3326`
+- Fern: `#5b7d4f`
+- Lichen: `#c5cfae`
+- Stone: `#e4e4da`
+- Bark: `#6b5644`
+
+## Type
+Hanken Grotesk (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- One plant photo
+- Bright eco green
+- Leaves as bullet points
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Whimsigothic: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Whimsigothic** style (Late 1980s to late 1990s, revived since 2020).
+
+## Art direction
+Open the door of a small shop in 1994 with a bell over it. Midnight velvet is scattered with gold stars and spirals, a sun and a moon share one face in the middle of a wrought-iron gate, and candles drip on both sides. Lines curl at the ends and get thicker and thinner. Jewel colours, plum, teal and garnet, lie in patches like a patchwork cushion. Lettering is spiky, playful and slightly crooked. The spells are practical, for lost keys and Monday mornings.
+
+## Must be visible at first glance
+- Suns, moons and stars with sleepy faces
+- Jewel tones on midnight
+- Curling wrought-iron lines
+- Spirals, cats and candles
+
+## Colour
+- Midnight: `#1d1440`
+- Plum: `#5b1f5e`
+- Teal: `#1f6f73`
+- Antique gold: `#d9a441`
+- Garnet: `#a3243b`
+- Moon: `#f3e3bd`
+
+## Type
+EB Garamond, Emilys Candy (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Horror
+- Clean minimal witch symbols
+- Pure black and white
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Indie Sleaze: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Indie Sleaze** style (About 2006 to 2012, named in 2021).
+
+## Art direction
+Post the photos from last night. Snapshots with hard direct flash lie on top of each other at bad angles, each with an orange date stamp: a disco ball, a pair of worn-out shoes, a kebab, a dog in sunglasses. Corners fall off to black and the blacks are a bit washed out. Type is a plain heavy sans-serif in lowercase, placed directly over the pictures and too close to the edges. Neon tape and a wristband hold things together. The text sounds like a blog written on the bus home.
+
+## Must be visible at first glance
+- Hard flash with dark corners
+- Date stamps and crooked snapshots
+- Plain bold type thrown on top
+- Washed blacks with neon tape
+
+## Colour
+- Flash white: `#f5f3ee`
+- Dirty black: `#1a1919`
+- Wristband: `#ff2fa0`
+- Tape yellow: `#e7f03a`
+- Denim: `#3d4f6e`
+
+## Type
+Archivo, VT323 (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Clean studio light
+- Drunk or undressed people as content
+- Neat photo grids
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Coquette: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Coquette** style (2010s internet style with older roots).
+
+## Art direction
+Compose the page like the inside of a pastry box from a very good shop. Edges are scalloped paper lace with real small holes, a satin ribbon runs through the layout and ends in one perfect bow, and cherries on stems sit where a full stop would be. Powder pink and cream do most of the work, and cherry red is the lipstick. Headings use a fine high-contrast serif with one line in script. The tone is grown-up, witty and a little dramatic about dessert.
+
+## Must be visible at first glance
+- Satin bows and lace edges
+- Powder pink, cream and cherry
+- Delicate script with thin serif type
+- Scalloped frames and tiny pearls
+
+## Colour
+- Powder: `#f7dfe0`
+- Cream: `#fffaf3`
+- Cherry: `#a3142f`
+- Rose: `#e3a3ab`
+- Mocha: `#5a3a36`
+
+## Type
+Cormorant Garamond, Bodoni Moda, Berkshire Swash (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Childish or suggestive imagery
+- Hot pink glitter, which is McBling
+- Bows on every element
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Dark Academia: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Dark Academia** style (2015 to now).
+
+## Art direction
+Sit down in a university library at eleven at night. Shelves full of leather spines rise on both sides, a green lamp throws a pool of light on an open book, and that book is the page: real two-page spread, margins with pencil notes, numbered footnotes that open. Engraved moths and a small bust act as bookmarks. Use walnut, oxblood and library green, with brass only for tiny details. Set text beautifully in an old-style serif. The story should hint at a secret society and mostly deliver homework.
+
+## Must be visible at first glance
+- Dark wood, leather and brass
+- Old-style serif with footnotes
+- Engraved objects such as busts, moths and keys
+- Low warm light on deep colour
+
+## Colour
+- Walnut: `#2b1d16`
+- Oxblood: `#5a1f1c`
+- Library green: `#26382f`
+- Brass: `#b48a4a`
+- Page: `#e9dcc0`
+
+## Type
+EB Garamond, IM Fell English, Homemade Apple (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Black with gold gradients
+- Fake Latin
+- Gothic blackletter
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Lo-fi: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Lo-fi** style (About 2015 to now).
+
+## Art direction
+Draw a small room at night in which nothing happens, beautifully. A desk by the window, a lamp, a cat asleep on the books, steam from a cup and rain running down the glass with city lights behind it. Everything is dusty purple, and only the lamp gives warm amber. Loops are tiny and slow, such as blinking, breathing or dripping. The interface is one small tape player and a timer. Text whispers. People should want to leave this tab open all day.
+
+## Must be visible at first glance
+- Quiet room scene with one warm light
+- Small loops such as rain and steam
+- Dusty purple and amber
+- Soft grain and little text
+
+## Colour
+- Dusk: `#2f2a4a`
+- Mauve: `#6d5a86`
+- Lamp: `#ffc27a`
+- Rose: `#d98a8f`
+- Milk: `#f6eadd`
+
+## Type
+Nunito (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Copying the well-known study girl
+- Bright interface panels
+- Fast animation
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Cottagecore: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Cottagecore** style (2018 to now).
+
+## Art direction
+Step into a garden in late June. A crooked cottage with a thatched roof stands among foxgloves, hollyhocks and beans, and a loaf cools on the sill. Blue gingham and a small flower print frame the sections like a tablecloth and an apron. Colours look washed and dried in the sun. Content comes as recipe cards and garden notes with practical detail. Show the work, such as mud, early mornings and jam that did not set, because the honesty makes it lovely.
+
+## Must be visible at first glance
+- Small flower prints and gingham
+- Cottage, garden and kitchen scenes
+- Butter, sage and faded rose
+- Handwritten recipe details
+
+## Colour
+- Butter: `#fbf0cf`
+- Sage: `#8fa77f`
+- Faded rose: `#d58f8c`
+- Cornflower: `#6d86bf`
+- Loam: `#4b3b2f`
+
+## Type
+Newsreader, Berkshire Swash, Caveat (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Perfection without work
+- Too many mushrooms
+- Old-paper backgrounds
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Kidcore: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Kidcore** style (1990s toys, an internet style since about 2019).
+
+## Art direction
+Tip out the toy box. The headline is a set of plastic fridge magnets in red, blue, yellow and green that can be pushed around. Behind them is a play mat with roads. Add bricks, a spinning top, beads on a string, a sticker sheet and a crayon drawing that somebody was very proud of. Colours are the strongest primaries, with shiny plastic highlights. Nothing lines up. The words sound like a clever seven-year-old who has been put in charge of the shop.
+
+## Must be visible at first glance
+- Primary colours at full strength
+- Building bricks, magnets, beads and stickers
+- Wobbly crayon drawings
+- Chunky mixed letters
+
+## Colour
+- Red: `#ec2027`
+- Blue: `#1557d6`
+- Yellow: `#ffd60a`
+- Green: `#17a34a`
+- White: `#ffffff`
+
+## Type
+Fredoka, Titan One (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Pastel kawaii
+- Real toy brands
+- Careful alignment
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Dopamine Design: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Dopamine Design** style (About 2021 to now).
+
+## Art direction
+Give the visitor a small rush of joy. Divide the page into big clean colour blocks, orange next to pink, blue next to yellow, with one huge simple shape in each: a flower, a smile, a bean, a spring. Everything reacts at once with a bounce when touched and changes colour. Type is heavy, round and enormous. Keep the structure strict and calm underneath, so the energy comes from colour and movement. Text says one happy thing at a time, like a friend with good news.
+
+## Must be visible at first glance
+- Many saturated colours in clean blocks
+- Big simple smiling shapes
+- Bouncy reactions to every touch
+- Short happy copy
+
+## Colour
+- Orange: `#ff5a1f`
+- Pink: `#ff8ad8`
+- Yellow: `#ffd400`
+- Green: `#00b86b`
+- Blue: `#2f6bff`
+- Purple: `#7a2cf5`
+
+## Type
+Rubik (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Sad grey text
+- Noise without order
+- Sugar-sweet baby talk
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Quiet Luxury: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Quiet Luxury** style (2010s to now).
@@ -2174,6 +4119,42 @@ Figtree, Marcellus (open licence, self-hosted). If you swap a font, keep its cha
 
 ---
 
+# Islamic Geometric: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Islamic Geometric** style (9th century to now).
+
+## Art direction
+Let one pattern lead the page and show how it is made. An eight-pointed star field, interlaced in fine ivory lines, covers the hero without beginning or end. The visitor can move a slider and watch the pattern open from simple squares into full stars, because all of it comes from one angle. Colours are teal, turquoise and sand with small saffron centres. Text rests in quiet arched panels that respect the symmetry. Be exact in every line and explain the craft with respect. Do not use script or prayer as ornament.
+
+## Must be visible at first glance
+- Interlaced star patterns built from circles
+- Exact symmetry without a centre or an end
+- Deep calm colours with fine pale lines
+- Arched frames and generous stillness
+
+## Colour
+- Night teal: `#0f3b46`
+- Turquoise: `#2a9d9b`
+- Sand: `#ead9b5`
+- Saffron: `#d98e2b`
+- Ivory: `#fbf6e9`
+
+## Type
+Marcellus (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Patterns cut off at random
+- Religious text as decoration
+- Mixing in cartoon desert scenes
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
 # Iznik Tile: web design prompt
 
 Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Iznik Tile** style (15th to 17th century, Ottoman Anatolia).
@@ -2201,6 +4182,42 @@ Cormorant Garamond, Marcellus (open licence, self-hosted). If you swap a font, k
 - Mixing motifs from unrelated cultures
 - Gold everywhere
 - Pattern behind text
+
+## Build rules
+- One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.
+- Write real copy for the product. No lorem ipsum.
+- Works from 360px to 1600px wide, with no sideways scrolling.
+- Body text has at least 4.5:1 contrast, keyboard focus is visible, and motion stops under `prefers-reduced-motion`.
+
+---
+
+# Azulejo: web design prompt
+
+Design and build a responsive landing page for **[YOUR PRODUCT: what it is, who it is for]** in the **Azulejo** style (15th century to now, Portugal and Spain).
+
+## Art direction
+Tell the story as one large picture painted across dozens of white tiles. Boats, a hill town and a sea monster are drawn in cobalt with a loose brush, dark lines first and thin washes after, and the grid of joints runs through everything. A baroque frame with shells and curls holds the scene, with a touch of ochre. One tile has been replaced with one from another wall, and one is chipped, because real walls have lives. Text is painted in a clear hand inside its own frame.
+
+## Must be visible at first glance
+- Cobalt blue painting on white glaze
+- Picture running over a visible tile grid
+- Curly baroque frame
+- A few tiles chipped or replaced
+
+## Colour
+- Glaze: `#f4f7f7`
+- Cobalt: `#1d4a9c`
+- Deep cobalt: `#12306b`
+- Wash: `#9db9e0`
+- Ochre: `#d9a336`
+
+## Type
+Cormorant Garamond, IM Fell English SC (open licence, self-hosted). If you swap a font, keep its character.
+
+## Avoid
+- Mixing with Iznik tulips
+- Gradients in digital blue
+- A perfect flawless wall
 
 ## Build rules
 - One HTML file with inline CSS. Draw the artwork in CSS or SVG, no stock photos.

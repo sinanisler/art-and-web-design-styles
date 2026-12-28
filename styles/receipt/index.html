@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Receipt web design example</title>
+<meta name="description" content="A whole website on a strip of thermal paper.">
+<style>
+@font-face{font-family:"Cutive Mono";src:url(../../assets/fonts/cutive-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../../assets/fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../../assets/fonts/courier-prime-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Receipt */
+body{background:#3f6f5f;color:#26262b;font:400 18px/1.4 "Cutive Mono",monospace;padding:0 10px 110px}
+.sl{height:34px;background:#1f3a31;margin:0 -10px;box-shadow:inset 0 -8px 0 #16291f}
+.r{max-width:430px;margin:-9px auto 0;background:#fdfdfb;padding:40px 26px 60px;position:relative;animation:p 2.4s steps(26) both;transform-origin:0 0;filter:drop-shadow(0 14px 14px #0004);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),97.5% 100%,95% calc(100% - 12px),92.5% 100%,90% calc(100% - 12px),87.5% 100%,85% calc(100% - 12px),82.5% 100%,80% calc(100% - 12px),77.5% 100%,75% calc(100% - 12px),72.5% 100%,70% calc(100% - 12px),67.5% 100%,65% calc(100% - 12px),62.5% 100%,60% calc(100% - 12px),57.5% 100%,55% calc(100% - 12px),52.5% 100%,50% calc(100% - 12px),47.5% 100%,45% calc(100% - 12px),42.5% 100%,40% calc(100% - 12px),37.5% 100%,35% calc(100% - 12px),32.5% 100%,30% calc(100% - 12px),27.5% 100%,25% calc(100% - 12px),22.5% 100%,20% calc(100% - 12px),17.5% 100%,15% calc(100% - 12px),12.5% 100%,10% calc(100% - 12px),7.5% 100%,5% calc(100% - 12px),2.5% 100%,0 calc(100% - 12px))}
+@keyframes p{from{clip-path:inset(0 0 100% 0)}99%{clip-path:inset(0)}}
+h1{font-size:44px;line-height:1;text-align:center;font-weight:400;transform:scaleY(1.7);margin:16px 0 34px}.c{text-align:center}
+hr{border:0;border-top:2px dashed #26262b;margin:18px 0}
+li{display:flex;align-items:baseline}li::after{content:attr(data-p)}li span{flex:1;overflow:hidden;white-space:nowrap}li span::after{content:" ..............................................."}
+.t{font-size:31px;display:flex;justify-content:space-between}
+.st{position:absolute;right:20px;top:47%;border:5px double #c2304a;color:#c2304a;font:700 25px/1 "Courier Prime",monospace;padding:12px;rotate:-14deg;opacity:.82;background:#fdfdfbcc}
+.bc{display:block;text-align:center;text-decoration:none}.bc svg{width:100%;height:76px;display:block;margin-bottom:6px}.bc:hover{background:#26262b;color:#fff}.bc:hover svg{filter:invert(1)}
+</style>
+</head>
+<body>
+<div class="sl"></div><main class="r"><h1>SAME AGAIN</h1><p class="c">Espresso bar and bicycle repair<br>Corner of Vine and Fifth<br>Served by: Tomasz, tired</p><hr><ul><li data-p="2.20"><span>1 Espresso</span></li><li data-p="2.20"><span>1 Espresso, to be sure</span></li><li data-p="9.00"><span>1 Inner tube, fitted</span></li><li data-p="0.00"><span>1 Opinion on your brakes</span></li><li data-p="3.40"><span>1 Bun, last one</span></li><li data-p="0.00"><span>4 Compliments to the dog</span></li></ul><hr><p class="t"><span>Total</span><span>16.80</span></p><p>Cash 20.00, change 3.20<br>You left it in the jar. Thank you.</p><hr><p>We open when Tomasz is awake, which is about seven. Bikes that come in before ten are ready by five.</p><br><p>No laptops at the window. The window is for looking.</p><hr><a class="bc" href="#"><svg viewBox="0 0 380 76" preserveAspectRatio="none" id="b"></svg>Keep my usual ready for tomorrow</a><br><p class="c">*** see you in the morning ***</p><div class="st">ASK ABOUT<br>THE BELL</div></main>
+<script>let s='',x=0,z=5;while(x<380){z=z*16807%2147483647;const w=2+z%4*2;s+=`<rect x="${x}" width="${w}" height="76"/>`;x+=w+2+z%3*2}b.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

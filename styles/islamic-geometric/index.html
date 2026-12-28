@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Islamic Geometric web design example</title>
+<meta name="description" content="Endless stars drawn with nothing but a compass and a ruler.">
+<style>
+@font-face{font-family:"Marcellus";src:url(../../assets/fonts/marcellus-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Islamic Geometric */
+body{background:#0f3b46;color:#fbf6e9;font:400 19px/1.6 "Marcellus",serif}
+.h{position:relative;min-height:max(100vh,700px);display:grid;place-items:center;padding:40px 16px 90px;overflow:hidden}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+.a{position:relative;width:min(540px,100%);filter:drop-shadow(0 0 0 #ead9b5)}
+.a>div{background:#fbf6e9;color:#0f3b46;border:9px solid #ead9b5;outline:3px solid #0f3b46;border-radius:270px 270px 0 0;padding:120px clamp(22px,6vw,58px) 40px;text-align:center}
+h1{font-weight:400;font-size:clamp(38px,5.4vw,62px);line-height:1.05;margin-bottom:12px}
+label{display:block;margin-top:24px}input{width:100%;accent-color:#b36c12;height:36px}
+.g{background:#ead9b5;color:#0f3b46;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:70px 6vw 140px;text-align:center}.g svg{width:150px;height:150px}.g h2{font-weight:400;font-size:28px}.g a{color:#7d4708}
+@media(max-width:760px){.g{grid-template-columns:1fr}.a>div{padding-top:96px}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg id="v" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="p" width="180" height="180" patternUnits="userSpaceOnUse"><g id="t"></g></pattern></defs><rect width="100%" height="100%" fill="url(#p)"/></svg><div class="a"><div><h1>One angle, a thousand stars</h1><p>A school for pattern in the old silk market. You need a compass, a ruler and patience.</p><label>Turn the angle<input type="range" id="r" min="18" max="66" value="45"></label></div></div></section><section class="g"><div><svg viewBox="0 0 150 150" fill="none" stroke="#0f3b46" stroke-width="2.5"><circle cx="75" cy="75" r="50"/><path d="M75 10v130M10 75h130"/><circle cx="75" cy="25" r="3" fill="#b36c12"/><circle cx="125" cy="75" r="3" fill="#b36c12"/><circle cx="75" cy="125" r="3" fill="#b36c12"/><circle cx="25" cy="75" r="3" fill="#b36c12"/></svg><h2>First the circle</h2><p>Everything starts from one point and one opening of the compass.</p></div><div><svg viewBox="0 0 150 150" fill="none" stroke="#0f3b46" stroke-width="2.5"><circle cx="75" cy="75" r="50" stroke-opacity=".35"/><path d="M40 40h70v70H40z"/><path d="M75 25.500l49.500 49.500L75 124.500 25.500 75z"/></svg><h2>Then two squares</h2><p>One of them turned by an eighth. There is your star.</p></div><div><svg viewBox="0 0 150 150"><rect width="150" height="150" fill="url(#p)"/></svg><h2>Then never stop</h2><p>The lines pass over and under each other until the wall ends. <a href="#">Join the spring course</a></p></div></section></main>
+<script>const X=(a,b,c,d)=>{const D=(a[0]-b[0])*(c[1]-d[1])-(a[1]-b[1])*(c[0]-d[0]);if(Math.abs(D)<1e-6)return null;const t=((a[0]-c[0])*(c[1]-d[1])-(a[1]-c[1])*(c[0]-d[0]))/D;return[a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])]},S=180,k=S/(2+Math.SQRT2)*1,f=v=>v.map(n=>n.toFixed(2)).join(' ');
+const H=(P,th)=>{const n=P.length,o=[];for(let i=0;i<n;i++){const A=P[i],B=P[(i+1)%n],C=P[(i+2)%n],m=[(A[0]+B[0])/2,(A[1]+B[1])/2],q=[(B[0]+C[0])/2,(B[1]+C[1])/2],e=Math.atan2(B[1]-A[1],B[0]-A[0]),g=Math.atan2(C[1]-B[1],C[0]-B[0]),u=[m[0]+Math.cos(e+th)*99,m[1]+Math.sin(e+th)*99],w=[q[0]+Math.cos(g+Math.PI-th)*99,q[1]+Math.sin(g+Math.PI-th)*99],x=X(m,u,q,w);o.push(m,x||m)}return o};
+const D=()=>{const th=r.value*Math.PI/180,s=S/(1+Math.SQRT2),c=s/Math.SQRT2,O=[[c,0],[c+s,0],[S,c],[S,c+s],[c+s,S],[c,S],[0,c+s],[0,c]],Q=[[0,-c],[c,0],[0,c],[-c,0]];const a=H(O,th),L=p=>'M'+p.map(f).join('L')+'z';let o=`<path d="M0 0h${S}v${S}H0z" fill="#0f3b46"/>`;const star=L(a);o+=`<path d="${star}" fill="#2a9d9b"/>`;let sq='';for(const[x,y]of[[0,0],[S,0],[0,S],[S,S]]){sq+=L(H(Q,th).map(p=>[p[0]+x,p[1]+y]))}o+=`<path d="${sq}" fill="#d98e2b"/>`;o+=`<path d="${star}${sq}" fill="none" stroke="#0a2a32" stroke-width="10" stroke-linejoin="round"/><path d="${star}${sq}" fill="none" stroke="#fbf6e9" stroke-width="5.500" stroke-linejoin="round"/><path d="${star}${sq}" fill="none" stroke="#ead9b5" stroke-width="1.500" stroke-linejoin="round"/>`;const z=[];for(let i=0;i<16;i++){const q=i*Math.PI/8+Math.PI/8,l=i%2?13:26;z.push([S/2+l*Math.cos(q),S/2+l*Math.sin(q)])}o+=`<path d="${L(z)}" fill="#d98e2b" stroke="#fbf6e9" stroke-width="3"/>`;t.innerHTML=o};r.oninput=D;D()</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

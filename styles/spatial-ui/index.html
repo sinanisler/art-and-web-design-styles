@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spatial UI web design example</title>
+<meta name="description" content="Windows that hang in your room and turn a little toward you.">
+<style>
+@font-face{font-family:"Figtree";src:url(../../assets/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Spatial UI */
+body{background:#6d5a52;color:#2b2321;font:400 17px/1.5 "Figtree",sans-serif;overflow-x:clip}
+.s{position:relative;min-height:max(100vh,700px);overflow:hidden;perspective:1300px;display:grid;place-items:center;padding:30px 0 120px}
+.bg{position:absolute;inset:0;width:100%;height:100%}
+.c{position:relative;transform-style:preserve-3d;transform:rotateX(var(--a,0deg)) rotateY(var(--b,0deg));transition:transform .3s ease-out;display:flex;align-items:center;gap:26px}
+.p{background:#f4eee9d9;backdrop-filter:blur(24px);border-radius:36px;box-shadow:0 30px 60px #1a100d70,inset 0 1px 0 #fff;transform-style:preserve-3d}
+.m{width:min(600px,58vw);padding:34px}.l,.r{width:230px;padding:24px;font-size:15px}.l{transform:translateZ(80px) rotateY(24deg);transform-origin:100% 50%}.r{transform:translateZ(80px) rotateY(-24deg);transform-origin:0 50%}
+h1{font-size:clamp(32px,3.7vw,50px);line-height:1.04;font-weight:700;letter-spacing:-.03em}
+.v{display:block;width:100%;margin:-10px 0 14px;transform:translateZ(60px);filter:drop-shadow(0 26px 18px #2b232160)}
+.o{position:absolute;left:50%;bottom:-74px;transform:translateX(-50%) translateZ(90px);display:flex;padding:7px;border-radius:50px}.o button{border:0;background:none;border-radius:40px;padding:12px 20px;font-weight:600;cursor:pointer;white-space:nowrap}.o button:hover,.o .on{background:#fff}
+.l li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #2b232122}h2{font-size:18px}
+.i{background:#2b2321;color:#f4eee9;padding:70px 6vw 130px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+@media(max-width:900px){.c{flex-direction:column}.m{width:88vw}.l,.r{width:88vw;transform:none}.o{position:static;transform:none;order:1}.r,.l{order:2}}
+</style>
+</head>
+<body>
+<main><section class="s" id="s"><svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g" cx=".82" cy=".35" r=".7"><stop stop-color="#ffcf8f"/><stop offset=".35" stop-color="#b98a68"/><stop offset="1" stop-color="#5a4943"/></radialGradient></defs><path d="M0 0h1200v600H0z" fill="url(#g)"/><path d="M0 600h1200v200H0z" fill="#3d2f2a"/><path d="M60 80h260v300H60z" fill="#34445e"/><path d="M60 260l80-60 60 40 120-80v220H60z" fill="#25324a"/><path d="M186 80h8v300h-8zM52 72h276v12H52zM52 376h276v14H52z" fill="#e8d9c9"/><path d="M980 230h90l26 90H954z" fill="#ffe3b3"/><path d="M1022 320h8v290h-8zM985 606h84v12h-84z" fill="#2b2321"/><path d="M30 640q-10-130 90-130h330q100 0 90 130z" fill="#7c4f3f"/><path d="M10 640h560v90H10z" fill="#6a4235"/><path d="M800 610q-14-120-70-160 70 0 84 100 0-120 60-170 0 100-50 230z" fill="#7c9a72"/><path d="M780 606h60l-8 70h-44z" fill="#e8d9c9"/></svg><div class="c" id="c"><aside class="p l"><h2>In your room</h2><ul><li>Fits the wall<b>Yes</b></li><li>Reaches the lamp<b>12 cm</b></li><li>Blocks the door<b>No</b></li></ul></aside><section class="p m"><svg class="v" viewBox="0 0 520 220" role="img" aria-label="A low wooden sideboard"><path d="M30 60l40-30h400l24 30z" fill="#c99a6b"/><path d="M30 60h464v110H30z" fill="#a87647"/><path d="M40 70h144v90H40zM190 70h144v90H190zM340 70h144v90H340z" fill="#bb8855"/><path d="M160 112h14M196 112h14M346 112h14" stroke="#2b2321" stroke-width="6" stroke-linecap="round"/><path d="M60 170l-8 40h12l10-40zM460 170l8 40h-12l-10-40z" fill="#2b2321"/></svg><h1>Try the sideboard before you carry it</h1><p>Put real furniture in your real room, at its real size, and walk around it.</p><div class="p o"><button class="on">Oak</button><button>Walnut</button><button>Turn</button></div></section><aside class="p r"><h2>Notes</h2><p>Pia thinks it is too long. Pia is standing in front of it.</p></aside></div></section><section class="i"><div><h2>Correct to the centimetre</h2><p>Every piece is measured by hand before it goes into the shop.</p></div><div><h2>Two people, one room</h2><p>You both see the same table, and you can both be wrong about it.</p></div></section></main>
+<script>s.onpointermove=e=>{c.style.setProperty('--b',(e.clientX/innerWidth-.5)*9+'deg');c.style.setProperty('--a',(.5-e.clientY/innerHeight)*6+'deg')}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

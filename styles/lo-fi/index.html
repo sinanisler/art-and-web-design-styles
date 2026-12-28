@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lo-fi web design example</title>
+<meta name="description" content="Rain on the window, a warm lamp and no reason to hurry.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Lo-fi */
+body{background:#2f2a4a;color:#f6eadd;font:500 17px/1.5 "Nunito",sans-serif}
+.s{position:relative;height:100vh;min-height:640px;overflow:hidden}.s>svg{position:absolute;inset:0;width:100%;height:100%}
+.gr{opacity:.2;mix-blend-mode:overlay;pointer-events:none}
+.rn path{animation:r 1.5s linear infinite}@keyframes r{from{transform:translateY(-60px)}to{transform:translateY(60px)}}
+.ct{animation:c 4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes c{50%{transform:scaleY(1.05)}}
+.st path{animation:t 5s ease-in-out infinite;opacity:0}.st path+path{animation-delay:2.4s}@keyframes t{40%{opacity:.7}100%{opacity:0;transform:translateY(-34px)}}
+.lm{animation:l 7s steps(1) infinite}@keyframes l{92%{opacity:.8}94%{opacity:1}96%{opacity:.85}97%{opacity:1}}
+.p{position:absolute;left:4vw;bottom:88px;background:#211d38e6;border-radius:18px;padding:18px 20px;width:min(330px,90vw)}h1{font-size:21px;font-weight:700}.p small{font-size:15px;color:#d7c6dd}
+.c{display:flex;gap:12px;align-items:center;margin-top:14px}.c button{border:0;background:#ffc27a;color:#2f2a4a;border-radius:50%;width:48px;height:48px;font-size:19px;cursor:pointer}.c b{font-size:29px;font-weight:600;font-variant-numeric:tabular-nums}
+.q{position:absolute;right:4vw;bottom:92px;max-width:250px;text-align:right}
+@media(max-width:760px){.q{bottom:auto;top:4vh}}
+</style>
+</head>
+<body>
+<main class="s"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A desk by a rainy window with a lamp and a sleeping cat"><defs><radialGradient id="g" cx=".72" cy=".5" r=".55"><stop stop-color="#ffc27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffc27a" stop-opacity="0"/></radialGradient><linearGradient id="n" x2="0" y2="1"><stop stop-color="#27304f"/><stop offset="1" stop-color="#7a5b80"/></linearGradient><clipPath id="w"><path d="M210 70h560v440H210z"/></clipPath><filter id="b"><feGaussianBlur stdDeviation="5"/></filter></defs><path d="M0 0h1200v800H0z" fill="#4a3f68"/><g clip-path="url(#w)"><path d="M210 70h560v440H210z" fill="url(#n)"/><g filter="url(#b)"><path d="M210 510V330h80v-60h70v90h60V240h90v110h70v-60h80v100h60V300h60v210z" fill="#352f52"/><g id="ci" fill="#ffd9a0"></g></g><g class="rn" stroke="#cfd6ee" stroke-width="2.4" stroke-linecap="round" opacity=".5" id="ra"></g></g><path d="M210 70h560v440H210zM490 70v440M210 290h560" fill="none" stroke="#2f2744" stroke-width="17"/><path d="M190 506h600v24H190z" fill="#2f2744"/><path d="M120 40q70 230 30 500h90q30-260-20-500zM860 40q-60 230-20 500h-80q-30-260 10-500z" fill="#8d5f78"/><path d="M150 40q50 240 30 500M190 40q50 240 30 500M830 40q-40 240-20 500" stroke="#6d4560" stroke-width="5" fill="none"/><path d="M880 150h230v14H880z" fill="#2f2744"/><path d="M896 60h24v90h-24zM924 74h20v76h-20zM948 54h28v96h-28zM980 80h16v70h-16z" fill="#d98a8f"/><path d="M924 74h20v76h-20zM980 80h16v70h-16z" fill="#6f8f8a"/><path d="M1040 150q-26-40-6-70 6 30 14 40-4-50 18-70 6 40 0 70 14-30 34-34-6 44-30 64z" fill="#6f8f7a"/><path d="M1030 126h54l-8 26h-38z" fill="#e2b98f"/><path d="M0 620h1200v180H0z" fill="#5b3f4f"/><path d="M0 620h1200v18H0z" fill="#7d5563"/><g class="lm"><path d="M0 0h1200v800H0z" fill="url(#g)"/></g><path d="M906 620h90v-14h-90z" fill="#2f2744"/><path d="M948 606L986 470l-70-90" fill="none" stroke="#2f2744" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><path d="M850 440l40-90 70 36-20 60z" fill="#d98a8f"/><path d="M850 440q50-20 90 6-44 20-90-6z" fill="#fff0c9"/><path d="M430 604h210v16H430zM440 586h190v18H440zM424 568h200v18H424z" fill="#6f8f8a"/><path d="M440 586h190v18H440z" fill="#e2b98f"/><path d="M424 568h200v18H424z" fill="#a95f6c"/><g class="ct"><path d="M430 568q-6-70 70-84 90-14 118 40 14 40-18 44z" fill="#2a2440"/><path d="M430 568q-26-10-20-40 6-24 26-28l-2-20 18 12q14-4 26 2l16-14 2 24q14 20 4 44-16 24-70 20z" fill="#352e4e"/><path d="M424 540q8 6 16 0M460 540q8 6 16 0" fill="none" stroke="#f6eadd" stroke-width="3" stroke-linecap="round"/><path d="M448 550l4 4 4-4z" fill="#d98a8f"/><path d="M612 556q40 6 46-26 20 10 0 34-20 14-60 4z" fill="#2a2440"/></g><path d="M720 566h64q0 54-22 54h-20q-22 0-22-54z" fill="#f6eadd"/><path d="M784 574q24 0 20 18t-28 14" fill="none" stroke="#f6eadd" stroke-width="7"/><g class="st" fill="none" stroke="#f6eadd" stroke-width="5" stroke-linecap="round"><path d="M740 552q-12-16 0-30t0-28"/><path d="M764 552q-12-16 0-30t0-28"/></g><path d="M250 612l150-10 14 14-150 14z" fill="#f6eadd"/><path d="M280 614l90-6M284 620l70-5" stroke="#6d5a86" stroke-width="2.5"/><path d="M380 596l60 18" stroke="#ffc27a" stroke-width="6" stroke-linecap="round"/></svg><svg class="gr" aria-hidden="true"><filter id="f"><feTurbulence baseFrequency=".85" numOctaves="2"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#f)"/></svg><p class="q">it will rain until about four.<br>you can stay.</p><section class="p"><h1>slow kettle radio</h1><small id="k">side b: windows, second floor</small><div class="c"><button id="b" aria-label="Start or pause the timer">▶</button><b id="t">25:00</b><small>then get up<br>and stretch</small></div></section></main>
+<script>let z=6;const R=n=>(z=z*16807%2147483647)%n;let s='',q='';for(let i=0;i<70;i++)s+=`<path d="M${216+R(550)} ${290+R(210)}h9v10h-9z" opacity="${.3+R(7)/10}"/>`;ci.innerHTML=s;for(let i=0;i<60;i++)q+=`<path style="animation-delay:-${R(15)/10}s" d="M${216+R(550)} ${40+R(470)}v${14+R(26)}"/>`;ra.innerHTML=q;let n=1500,h;b.onclick=()=>{if(h){clearInterval(h);h=0;b.textContent='▶';return}b.textContent='❚❚';h=setInterval(()=>{n=Math.max(0,n-1);t.textContent=String(n/60|0).padStart(2,0)+':'+String(n%60).padStart(2,0);if(!n){clearInterval(h);h=0;k.textContent='time to stretch'}},1000)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

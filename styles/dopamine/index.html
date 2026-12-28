@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dopamine Design web design example</title>
+<meta name="description" content="Colour as a mood lifter, turned up until you grin.">
+<style>
+@font-face{font-family:"Rubik";src:url(../../assets/fonts/rubik-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Dopamine Design */
+body{background:#ffd400;color:#1a0b2e;font:700 20px/1.35 "Rubik",sans-serif}
+.g{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:25vw}
+.g>*{position:relative;overflow:hidden;border:0;padding:0;cursor:pointer;background:var(--c);transition:background .15s}
+.g svg{width:100%;height:100%;display:block}.sh{transition:transform .6s cubic-bezier(.2,2.6,.4,1);transform-box:fill-box;transform-origin:center}
+button:hover .sh{transform:scale(1.12) rotate(14deg)}button:active .sh{transform:scale(.8) rotate(-20deg);transition-duration:.08s}
+.t{grid-column:span 2;grid-row:span 2;background:#ff5a1f!important;padding:3vw!important;cursor:auto!important;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-weight:900;font-size:clamp(56px,11.4vw,190px);line-height:.8;letter-spacing:-.065em}.t p{max-width:20ch;font-size:clamp(18px,2vw,30px);line-height:1.15}
+.w{grid-column:span 2;display:grid;place-items:center;text-align:center;padding:20px!important;font-size:clamp(24px,3.8vw,60px);line-height:.95;font-weight:900;letter-spacing:-.04em;text-decoration:none;color:#1a0b2e}
+footer{height:100px;background:#ff8ad8}
+@media(max-width:760px){.g{grid-template-columns:1fr 1fr;grid-auto-rows:50vw}h1{font-size:23vw}}
+</style>
+</head>
+<body>
+<main class="g"><section class="t"><h1>Yes!<br>Yes!<br>Yes!</h1><p>Zing is a fizzy drink with real fruit and no bad news.</p></section><button style="--c:#ff8ad8" aria-label="Flower"><svg viewBox="0 0 200 200"><g class="sh"><g fill="#ffd400"><circle cx="100" cy="52" r="34"/><circle cx="146" cy="84" r="34"/><circle cx="128" cy="138" r="34"/><circle cx="72" cy="138" r="34"/><circle cx="54" cy="84" r="34"/></g><circle cx="100" cy="100" r="30" fill="#ff5a1f"/><circle cx="90" cy="96" r="4"/><circle cx="110" cy="96" r="4"/><path d="M90 106q10 12 20 0" fill="none" stroke="#1a0b2e" stroke-width="4" stroke-linecap="round"/></g></svg></button><button style="--c:#2f6bff" aria-label="Smile"><svg viewBox="0 0 200 200"><g class="sh"><path d="M30 70a70 74 0 0 0 140 0z" fill="#fff"/><path d="M58 122q42-34 84 0-40 40-84 0z" fill="#ff8ad8"/></g></svg></button><button style="--c:#00b86b" aria-label="Spring"><svg viewBox="0 0 200 200"><g class="sh"><path d="M50 40h100L50 72h100L50 104h100L50 136h100L50 166h100" fill="none" stroke="#ffd400" stroke-width="19" stroke-linejoin="round" stroke-linecap="round"/></g></svg></button><button style="--c:#ffd400" aria-label="Strawberry"><svg viewBox="0 0 200 200"><g class="sh"><path d="M100 178C50 150 32 104 44 74q20-24 56-12 36-12 56 12c12 30-6 76-56 104z" fill="#ff5a1f"/><path d="M100 66L62 40l28 2 10-22 10 22 28-2z" fill="#00b86b"/><g fill="#fff"><ellipse cx="78" cy="92" rx="4" ry="7"/><ellipse cx="122" cy="92" rx="4" ry="7"/><ellipse cx="100" cy="112" rx="4" ry="7"/><ellipse cx="82" cy="130" rx="4" ry="7"/><ellipse cx="118" cy="130" rx="4" ry="7"/></g></g></svg></button><a class="w" style="--c:#c49bff" href="#">Get twelve cans of good mood</a><button style="--c:#ff5a1f" aria-label="Sun"><svg viewBox="0 0 200 200"><g class="sh"><path d="M100 14l16 34 34-16-4 38 38 4-22 30 22 30-38 4 4 38-34-16-16 34-16-34-34 16 4-38-38-4 22-30-22-30 38-4-4-38 34 16z" fill="#ffd400"/><circle cx="100" cy="104" r="36" fill="#ff8ad8"/></g></svg></button><button style="--c:#fff" aria-label="Bean"><svg viewBox="0 0 200 200"><g class="sh"><path d="M60 40q50-24 84 14t16 84-70 30-14-52-24-34 8-42z" fill="#7a2cf5"/><circle cx="104" cy="76" r="7" fill="#fff"/><circle cx="130" cy="86" r="7" fill="#fff"/><path d="M102 98q12 14 24 6" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g></svg></button></main><footer></footer>
+<script>const K=['#ff8ad8','#2f6bff','#00b86b','#ffd400','#ff5a1f','#ffffff','#c49bff'];document.querySelectorAll('button').forEach((b,i)=>{let n=i;b.onclick=()=>{n+=3;b.style.setProperty('--c',K[n%7])}})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

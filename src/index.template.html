@@ -15,6 +15,9 @@ h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}button,input
 header{padding:28px 24px 36px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:28px;align-items:end}
 h1{font-size:clamp(44px,8.3vw,142px);line-height:.88;letter-spacing:-.06em;font-weight:600}
 header p{font-size:18px;max-width:34ch}
+.you{display:grid;gap:6px;margin-top:20px;font-weight:600}.you input{border:2px solid #000;border-radius:0;background:#fff;padding:12px 14px;font-weight:400;font-size:17px;width:100%}.you small{font-weight:400;font-size:14.5px;color:#444}
+.chips{display:flex;gap:8px;padding:16px 24px 0;flex-wrap:wrap}.chips button{border:2px solid #000;background:#fff;padding:7px 13px;cursor:pointer;font-weight:500;white-space:nowrap;border-radius:0}.chips button:hover{background:#e8e8e8}.chips button[aria-pressed=true]{background:#000;color:#fff}.chips span{opacity:.65}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#000;color:#fff;padding:12px 20px;font-weight:600;z-index:9;opacity:0;pointer-events:none;transition:opacity .2s}.toast.on{opacity:1}
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-block:2px solid #000;display:flex;align-items:stretch;min-height:56px}
 .bar input{flex:1;min-width:0;border:0;padding:0 24px;font-size:20px;background:none;border-radius:0}.bar input::placeholder{color:#595959}.bar input:focus-visible{outline-offset:-5px}
 .bar select,.bar button{border:0;border-left:2px solid #000;background:#fff;padding:0 18px;cursor:pointer;border-radius:0;font-weight:500}.bar button:hover,.bar select:hover{background:#000;color:#fff}
@@ -24,11 +27,12 @@ nav>ul>li{margin-bottom:18px}nav>ul>li>a{font-weight:700}nav a{text-decoration:n
 main{padding:0 24px 90px}
 .fam{padding-top:40px}.fam h2{font-size:clamp(30px,3.4vw,52px);letter-spacing:-.045em;line-height:1;font-weight:600;margin-bottom:22px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:44px 22px}
-.card{display:grid;align-content:start;scroll-margin-top:90px}.card:target .shot{outline:4px solid #0a43ff}
+.card{position:relative;display:grid;align-content:start;scroll-margin-top:90px}.card:target .shot{outline:4px solid #0a43ff}
 .shot{display:block;border:1px solid #000;overflow:hidden;background:#eee}.shot img{display:block;width:100%;height:auto}
 .card h3{font-size:25px;letter-spacing:-.035em;line-height:1.1;font-weight:600;margin-top:13px}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline;text-underline-offset:4px}
 .era{color:#555;margin-bottom:7px}
-.sw{display:flex;height:16px;margin:13px 0}.sw i{flex:1;border:1px solid #0003;border-left-width:0}.sw i:first-child{border-left-width:1px}
+.sw{display:flex;height:26px;margin:13px 0}.sw button{flex:1;border:1px solid #0003;border-left-width:0;padding:0;cursor:pointer;border-radius:0}.sw button:first-child{border-left-width:1px}.sw button:hover{flex:1.5}
+.sv{position:absolute;right:0;top:0;width:48px;height:52px;border:0;background:none;cursor:pointer;padding:0}.sv svg{width:30px;height:38px;fill:#fff;stroke:#000;stroke-width:2}.sv:hover svg{fill:#cfd9ff}.sv[aria-pressed=true] svg{fill:#0a43ff}
 .act{display:grid;grid-template-columns:1fr 1fr;gap:8px}.act>*,.dlg button,.dlg .o{border:2px solid #000;background:#fff;padding:10px 12px;text-align:center;font-weight:600;text-decoration:none;cursor:pointer;border-radius:0}.act a,.dlg .c{background:#000!important;color:#fff}.act>*:hover,.dlg button:hover,.dlg .o:hover{background:#0a43ff!important;border-color:#0a43ff;color:#fff}
 .none{padding:60px 0;font-size:22px}
 .flat{display:none}
@@ -37,28 +41,43 @@ dialog{border:2px solid #000;padding:0;width:min(780px,calc(100vw - 20px));max-h
 .dlg pre{margin:0;padding:18px 20px;overflow:auto;white-space:pre-wrap;font:400 15px/1.55 "Instrument Sans",sans-serif;background:#f1f1f1;border-block:2px solid #000}
 .dlg div{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px}
 footer{border-top:2px solid #000;padding:26px 24px 60px;display:flex;flex-wrap:wrap;gap:10px 40px}
-@media(max-width:900px){header{grid-template-columns:1fr;padding:22px 16px 26px;gap:16px}.wrap{display:block}nav{display:none}main{padding:0 16px 60px}.bar input{padding:0 16px;font-size:17px}.bar{min-height:52px}.bar select{width:112px;padding:0 10px}.bar button{padding:0 12px}footer{padding-inline:16px}}
+@media(max-width:900px){header{grid-template-columns:1fr;padding:22px 16px 26px;gap:16px}.wrap{display:block}nav{display:none}main{padding:0 16px 60px}.bar input{padding:0 16px;font-size:17px}.bar{min-height:52px}.chips{flex-wrap:nowrap;overflow-x:auto;padding:14px 16px 4px;scrollbar-width:none}.bar select{width:104px;padding:0 8px}.bar button{padding:0 11px}footer{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><h1>Art and web design styles</h1><p>{{N}} styles, from 1140 to today. Each has a page built in that style and a prompt to make your own.</p></header>
-<div class="bar"><input id="q" type="search" placeholder="Search: playful, serif, 1920s" aria-label="Search styles"><select id="s" aria-label="Sort"><option value="f">By family</option><option value="y">By year</option><option value="a">A to Z</option></select><button id="r">Surprise me</button></div>
+<header><h1>Art and web design styles</h1><div><p>{{N}} styles, from 1140 to today. Each has a page built in that style and a prompt to make your own.</p><label class="you">Your project<input id="you" placeholder="a family bakery in Hamburg" autocomplete="off"><small>Fills in every prompt. Stays in your browser.</small></label></div></header>
+<div class="bar"><input id="q" type="search" placeholder="Search: retro, calm, kids, serif" aria-label="Search styles"><select id="s" aria-label="Sort"><option value="f">By family</option><option value="y">By year</option><option value="a">A to Z</option></select><button id="r">Surprise me</button></div>
+<div class="chips" role="group" aria-label="Filter"><button data-saved aria-pressed="false">Saved <span id="sn">0</span></button><!--CHIPS--></div>
 <div class="wrap"><nav aria-label="All styles"><ul><!--NAV--></ul></nav>
-<main id="m"><!--CARDS--><section class="fam flat" id="flat"><h2></h2><div class="grid"></div></section><p class="none" id="n" hidden>No style matches that. Try one word, such as dark, paper or retro.</p></main></div>
+<main id="m"><!--CARDS--><section class="fam flat" id="flat"><h2></h2><div class="grid"></div></section><p class="none" id="n" hidden>Nothing here yet.</p></main></div>
 <footer><a href="https://github.com/sinanisler/art-and-web-design-styles">Code on GitHub</a><a href="PROMPTS.md">All prompts in one file</a><a href="styles.json">Data as JSON</a></footer>
-<dialog id="d" aria-labelledby="dt"><div class="dlg" style="padding:0"><h2 id="dt"></h2><pre id="dp" tabindex="0"></pre><div><button class="c" id="dc">Copy prompt</button><a class="o" id="do">Open page</a><a class="o" id="dr">Background</a><button id="dx">Close</button></div></div></dialog>
+<dialog id="d" aria-labelledby="dt"><div class="dlg" style="padding:0"><h2 id="dt"></h2><pre id="dp" tabindex="0"></pre><div><button class="c" id="dc">Copy prompt</button><button id="ds">Copy short version</button><a class="o" id="do">Open page</a><a class="o" id="dr">Background</a><button id="dx">Close</button></div></div></dialog><div class="toast" id="to" role="status"></div>
 <script src="assets/styles.js"></script>
 <script>
 const $=i=>document.getElementById(i),cards=[...document.querySelectorAll('.card')],fams=[...document.querySelectorAll('.fam:not(.flat)')],home=new Map(cards.map(c=>[c,c.parentNode]));
+const LS={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let saved=new Set(LS.get('styles-saved',[])),fam='',only=false,cur;
+const fill=t=>{const v=$('you').value.trim();return v?t.replace('[YOUR PRODUCT: what it is, who it is for]',v):t};
+let tt;const toast=m=>{$('to').textContent=m;$('to').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('to').classList.remove('on'),1600)};
+async function copy(t,m){try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;($('d').open?$('d'):document.body).append(a);a.select();document.execCommand('copy');a.remove()}toast(m)}
+const marks=()=>{document.querySelectorAll('[data-save]').forEach(b=>b.setAttribute('aria-pressed',saved.has(b.dataset.save)));$('sn').textContent=saved.size};
 function draw(){const q=$('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean),k=$('s').value;let n=0;
-cards.forEach(c=>{const t=c.dataset.q+' '+c.dataset.family.toLowerCase()+' '+c.dataset.year+' '+STYLES[c.dataset.i].prompt.toLowerCase();c.hidden=!q.every(w=>t.includes(w));c.style.display=c.hidden?'none':'';n+=!c.hidden});
+cards.forEach(c=>{const t=c.dataset.q+' '+c.dataset.family.toLowerCase()+' '+c.dataset.year+' '+(p=>p.prompt+' '+p.fonts+' '+p.tags)(STYLES[c.dataset.i]).toLowerCase();c.hidden=!q.every(w=>t.includes(w))||(fam&&c.dataset.family!=fam)||(only&&!saved.has(c.id));c.style.display=c.hidden?'none':'';n+=!c.hidden});
 const flat=$('flat'),g=flat.lastElementChild;if(k=='f'){cards.forEach(c=>home.get(c).append(c));flat.style.display='none'}else{[...cards].sort((a,b)=>k=='y'?a.dataset.year-b.dataset.year:a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent)).forEach(c=>g.append(c));flat.style.display='block';flat.firstElementChild.textContent=k=='y'?'Oldest first':'A to Z'}
-fams.forEach(f=>f.style.display=k=='f'&&f.querySelector('.card:not([hidden])')?'':'none');if(!n)flat.style.display='none';$('n').hidden=n>0}
+fams.forEach(f=>f.style.display=k=='f'&&f.querySelector('.card:not([hidden])')?'':'none');if(!n)flat.style.display='none';$('n').hidden=n>0;$('n').textContent=only&&!saved.size?'Nothing saved yet. Press the bookmark on a style to keep it here.':'No style matches that. Try one word, such as dark, paper or retro.'}
 $('q').oninput=draw;$('s').onchange=draw;$('r').onclick=()=>location.href='styles/'+STYLES[Math.random()*STYLES.length|0].slug+'/index.html';
-document.addEventListener('click',e=>{const b=e.target.closest('[data-prompt]');if(!b)return;const s=STYLES.find(x=>x.slug==b.dataset.prompt);$('dt').textContent=s.name;$('dp').textContent=s.full;$('dp').scrollTop=0;$('do').href='styles/'+s.slug+'/index.html';$('dr').href=s.ref;$('dc').textContent='Copy prompt';$('d').showModal()});
+const show=()=>$('dp').textContent=fill(cur.full);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
+if(D.prompt){cur=STYLES.find(x=>x.slug==D.prompt);$('dt').textContent=cur.name;show();$('do').href='styles/'+cur.slug+'/index.html';$('dr').href=cur.ref;$('d').showModal();$('dp').scrollTop=0}
+if(D.hex)copy(D.hex,D.hex+' copied');
+if(D.save){saved.has(D.save)?saved.delete(D.save):saved.add(D.save);LS.set('styles-saved',[...saved]);marks();if(only)draw()}
+if('saved'in D){only=!only;b.setAttribute('aria-pressed',only);draw()}
+if(D.fam){fam=fam==D.fam?'':D.fam;document.querySelectorAll('[data-fam]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.fam==fam));draw()}});
+$('you').value=LS.get('styles-product','');$('you').oninput=()=>LS.set('styles-product',$('you').value);
+addEventListener('pageshow',()=>{saved=new Set(LS.get('styles-saved',[]));$('you').value=LS.get('styles-product','');marks();draw()});
 $('dx').onclick=()=>$('d').close();$('d').onclick=e=>{if(e.target==$('d'))$('d').close()};
-$('dc').onclick=async()=>{const t=$('dp').textContent;try{await navigator.clipboard.writeText(t)}catch{const r=document.createRange();r.selectNodeContents($('dp'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}$('dc').textContent='Copied'};
+$('dc').onclick=()=>copy(fill(cur.full),'Prompt copied');$('ds').onclick=()=>copy(fill(cur.short),'Short prompt copied');
 const links=new Map([...document.querySelectorAll('nav li li a')].map(a=>[a.hash.slice(1),a]));let on;
 const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;on&&on.classList.remove('on');on=links.get(e.target.id);if(!on)return;on.classList.add('on');const n=on.closest('nav'),y=on.offsetTop;if(y<n.scrollTop+40||y>n.scrollTop+n.clientHeight-60)n.scrollTop=y-n.clientHeight/2}),{rootMargin:'-20% 0px -70% 0px'});
 cards.forEach(c=>seen.observe(c));

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watercolour web design example</title>
+<meta name="description" content="Wet colour that ran where it wanted and stopped just in time.">
+<style>
+@font-face{font-family:"Newsreader";src:url(../../assets/fonts/newsreader-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Caveat";src:url(../../assets/fonts/caveat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Watercolour */
+body{background:#fdfcf8;color:#3f3e45;font:400 20px/1.65 "Newsreader",serif;overflow-x:clip}
+.pg{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.25' numOctaves='4'/%3E%3CfeDiffuseLighting lighting-color='%23fffefa' surfaceScale='.7'%3E%3CfeDistantLight azimuth='45' elevation='62'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.h{position:relative}.h svg{display:block;width:100%;min-height:560px}
+.t{position:absolute;left:6vw;bottom:9%;max-width:430px}h1{font:400 clamp(44px,6vw,86px)/1 "Newsreader",serif;letter-spacing:-.03em}.n{font:400 27px/1.2 "Caveat",cursive;color:#5b5a60;margin-top:12px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;padding:50px 6vw 140px}.g h2{font-weight:500;font-size:29px;line-height:1.2}.g svg{width:100%;height:20px}.g a{color:#46702b}
+@media(max-width:760px){.g{grid-template-columns:1fr}.h{overflow:hidden}.h svg{width:auto;height:560px;max-width:none;margin-left:-300px}.t{position:static;padding:0 6vw}}
+</style>
+</head>
+<body>
+<main class="pg"><section class="h"><svg viewBox="0 0 1200 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Watercolour lemons on a branch"><defs><filter id="w" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".014" numOctaves="4" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="38" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="1.1" result="s"/><feMorphology in="s" operator="erode" radius="3" result="er"/><feGaussianBlur in="er" stdDeviation="4" result="eb"/><feComposite in="s" in2="eb" operator="out" result="edge"/><feTurbulence type="fractalNoise" baseFrequency=".02 .03" numOctaves="4" seed="12" result="m"/><feColorMatrix in="m" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.6 0 0 -.55" result="mm"/><feComposite in="s" in2="mm" operator="in" result="body"/><feComponentTransfer in="s" result="base"><feFuncA type="linear" slope=".42"/></feComponentTransfer><feComponentTransfer in="edge" result="e2"><feFuncA type="linear" slope=".8"/></feComponentTransfer><feMerge><feMergeNode in="base"/><feMergeNode in="body"/><feMergeNode in="e2"/></feMerge></filter><filter id="p"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></defs><g style="mix-blend-mode:multiply" filter="url(#w)"><path d="M520-30q300 60 760-20v330q-120 60-260 10T760 200 520-30z" fill="#7fb6cf" opacity=".7"/></g><g style="mix-blend-mode:multiply" filter="url(#w)"><path d="M1240 60Q980 90 830 190T560 260q160-10 280-50t400-120z" fill="#8a6a48"/><path d="M800 200q-60-120-190-120 20 110 190 120zM930 130q20-110 130-130-10 100-130 130zM700 236q-90 30-120 120 100-10 120-120zM1040 100q90 40 100 150-90-30-100-150zM890 170q70 40 60 140-70-40-60-140z" fill="#6a9a4a"/><path d="M1100 80q60-50 120-40-30 60-120 40z" fill="#4f8a5e"/></g><g style="mix-blend-mode:multiply" filter="url(#w)"><path d="M770 260q80-30 130 40t20 160q-6 40-30 26-20 10-50 10-90-20-110-100t40-136z" fill="#f7cf3d"/><path d="M1000 220q80-10 110 60t-20 140q-10 30-30 12-80 10-110-70t50-142z" fill="#f7cf3d"/><path d="M640 330q60-10 80 50t-20 100q-14 22-26 6-60-4-70-66t36-90z" fill="#f3c22e"/></g><g style="mix-blend-mode:multiply" filter="url(#w)"><path d="M860 480q50-60 50-150 40 80-6 150zM1070 420q36-50 34-120 30 70-4 120z" fill="#ef9a48" opacity=".8"/><circle cx="430" cy="250" r="15" fill="#f7cf3d"/><circle cx="470" cy="206" r="7" fill="#f7cf3d"/><circle cx="1000" cy="540" r="12" fill="#6a9a4a"/></g><g filter="url(#p)" fill="none" stroke="#5b5a60" stroke-width="1.8" opacity=".75"><path d="M1230 70Q980 100 830 200T560 268M766 252q88-26 138 48t16 160q-6 40-32 28-20 12-50 8-94-18-114-104t42-140zM998 212q84-8 114 64t-22 146q-10 28-30 12-84 6-112-76t50-146zM800 200q-60-120-190-126 20 112 190 126zM800 200L630 90M930 130q20-112 134-134-10 104-134 134zM700 236q-92 30-124 124 104-10 124-124zM1040 100q92 40 104 154-92-32-104-154z"/></g></svg><div class="t"><h1>Lemons do not hurry</h1><p class="n">picked on Thursday, painted on Friday, eaten since</p></div></section><section class="g"><div><h2>Marmalade</h2><p>Thick peel, long cooking, one spoon of the honey next door.</p></div><div><h2>Oil</h2><p>The fruit goes into the mill together with the olives. That is the whole secret.</p></div><div><h2>A crate</h2><p>Five kilos, still with leaves. <a href="#">Send one to somebody who has a cold</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

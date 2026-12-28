@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>American Kitsch web design example</title>
+<meta name="description" content="Roadside signs, starry arrows and a very cheerful waffle.">
+<style>
+@font-face{font-family:"Jost";src:url(../../assets/fonts/jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Pacifico";src:url(../../assets/fonts/pacifico-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Bangers";src:url(../../assets/fonts/bangers-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Chango";src:url(../../assets/fonts/chango-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"League Gothic";src:url(../../assets/fonts/league-gothic-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* American Kitsch */
+body{background:#2fb5b0;color:#2b2529;font:500 19px/1.5 "Jost",sans-serif;overflow-x:clip}
+.h{background:radial-gradient(#fff 3px,#0000 4px) 0 0/130px 110px,radial-gradient(#fff 2px,#0000 3px) 60px 50px/90px 130px,linear-gradient(#17606b,#2fb5b0 75%);display:grid;grid-template-columns:1.25fr 1fr;align-items:end;padding:20px 4vw 0;min-height:92vh}
+.h svg{width:100%;overflow:visible;display:block}
+.bl{animation:b 1s steps(1) infinite}.bl:nth-child(even){animation-delay:.5s}@keyframes b{50%{fill:#b98a18}}
+.wv{animation:w .7s ease-in-out infinite alternate;transform-origin:300px 260px}@keyframes w{to{transform:rotate(-16deg)}}
+.r{background:#fff4dc;border-top:10px solid #e0363c;padding:50px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.r h2{font:400 34px/1 "Pacifico",cursive;color:#c2252b;margin-bottom:10px}.r a{display:inline-block;background:#e0363c;color:#fff;font:400 26px "Bangers",sans-serif;letter-spacing:.04em;padding:10px 24px;margin-top:12px;text-decoration:none;border:4px solid #2b2529;border-radius:50px}
+@media(max-width:760px){.h,.r{grid-template-columns:1fr}.h>svg:last-child{max-width:330px;margin:auto}}
+</style>
+</head>
+<body>
+<main><section class="h"><h1 aria-label="Waffle World, all day, all night" style="font-size:0"><svg viewBox="0 0 640 620" aria-hidden="true"><path d="M200 620V200h22v420zM420 620V200h22v420z" fill="#fff4dc" stroke="#2b2529" stroke-width="6"/><g stroke="#2b2529" stroke-width="7" stroke-linejoin="round"><path d="M320 10l22 54 54-26-26 54 58 22-58 22 26 54-54-26-22 54-22-54-54 26 26-54-58-22 58-22-26-54 54 26z" fill="#ffd84a"/><path d="M40 210q280-90 560 0l-30 130q-250-60-500 0z" fill="#e0363c"/><path d="M110 350h410v90H110z" fill="#fff4dc"/><path d="M130 460h300v-34l120 78-120 78v-34H130z" fill="#ffd84a"/></g><path id="cu" d="M84 308q236-62 472 0" fill="none"/><text font-family="Pacifico" font-size="98" fill="#fff"><textPath href="#cu" startOffset="50%" text-anchor="middle">Waffle</textPath></text><text x="315" y="422" text-anchor="middle" font-family="Chango" font-size="68" textLength="370" lengthAdjust="spacingAndGlyphs" fill="#17606b">WORLD</text><text x="290" y="519" text-anchor="middle" font-family="League Gothic" font-size="42" fill="#2b2529" textLength="280">ALL DAY AND ALL NIGHT</text><g fill="#fff" stroke="#2b2529" stroke-width="3" id="bu"></g></svg></h1><svg viewBox="0 0 420 460" role="img" aria-label="A smiling waffle waving"><g stroke="#2b2529" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"><path d="M170 350v90h-34M250 350v90h34" fill="none"/><path d="M116 440h60M244 440h60" stroke-width="20"/><g class="wv"><path d="M316 240q50-20 60-90" fill="none"/><path d="M356 150q-20-30 0-36 0-34 20-28 6-20 22-6 22-4 18 22 10 40-24 54-20 8-36-6z" fill="#fff"/></g><path d="M104 260q-50 30-30 80" fill="none"/><circle cx="76" cy="352" r="22" fill="#fff"/><rect x="100" y="130" width="220" height="226" rx="40" fill="#e9a93c"/><path d="M155 132v222M210 132v222M265 132v222M102 187h216M102 243h216M102 299h216" stroke="#b4741c" stroke-width="7"/><path d="M130 130q0-40 80-40t80 40l-20 14-14 34-20-30-20 20-26-24-22 10z" fill="#ffd84a"/><path d="M184 96l10-30h40l8 30z" fill="#fff4dc"/><circle cx="172" cy="224" r="24" fill="#fff"/><circle cx="248" cy="224" r="24" fill="#fff"/><path d="M150 280q60 60 120 0z" fill="#e0363c"/></g><circle cx="178" cy="228" r="11" fill="#2b2529"/><circle cx="242" cy="228" r="11" fill="#2b2529"/></svg></section><section class="r"><div><h2>Stack 'em high</h2><p>Three waffles, one egg, and syrup from a jug the size of a baby.</p></div><div><h2>Kids eat free</h2><p>If they can say “thank you, Walter” without laughing. Walter is the waffle.</p></div><div><h2>Exit 14</h2><p>Look for the arrow. If you see the lake, you have missed us.</p><a href="#">Show me the road!</a></div></section></main>
+<script>let s='';for(let i=0;i<14;i++)s+=`<circle class="bl" cx="${142+i*22}" cy="${473}" r="7" fill="#fff6c9"/>`;for(let i=0;i<14;i++)s+=`<circle class="bl" cx="${142+i*22}" cy="${535}" r="7" fill="#fff6c9"/>`;bu.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

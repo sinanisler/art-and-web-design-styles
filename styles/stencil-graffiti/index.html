@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stencil and Graffiti web design example</title>
+<meta name="description" content="Cut the card, hold it to the wall, spray, run.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Black Ops One";src:url(../../assets/fonts/black-ops-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Permanent Marker";src:url(../../assets/fonts/permanent-marker-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Stencil and Graffiti */
+body{background:#b9b5ab;color:#17171a;font:500 18px/1.5 "Work Sans",sans-serif;overflow-x:clip}
+main{position:relative;overflow:hidden;padding-bottom:120px}
+.bg{position:absolute;inset:0;width:100%;height:100%}
+.h{position:relative;min-height:max(94vh,660px)}.h svg{position:absolute;right:0;bottom:0;height:100%;width:62%}
+h1{position:absolute;left:4vw;top:9vh;font:400 clamp(66px,12.4vw,196px)/.84 "Black Ops One",sans-serif;filter:url(#o);rotate:-2deg}h1 span{display:block}h1 span:nth-child(3){color:#e0301e}
+.m{position:absolute;left:7vw;bottom:9vh;font:400 34px/1.1 "Permanent Marker",cursive;color:#1f6fd6;rotate:-5deg;max-width:9em}
+.g{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding:0 4vw}.g div{background:#f4f2ec;padding:26px;clip-path:polygon(0 2%,30% 0,62% 2%,100% 0,99% 60%,100% 98%,54% 100%,20% 98%,0 100%)}.g h2{font:400 26px/1 "Black Ops One";margin-bottom:8px}.g a{color:#b52013;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.h svg{width:100%;height:66%}.m{bottom:auto;top:33vh;left:4vw;font-size:26px}}
+</style>
+</head>
+<body>
+<main><svg class="bg" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="c"><feTurbulence type="fractalNoise" baseFrequency=".02 .03" numOctaves="6" seed="5"/><feDiffuseLighting lighting-color="#cfcbc0" surfaceScale="1.6"><feDistantLight azimuth="225" elevation="60"/></feDiffuseLighting></filter><filter id="o" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2" result="n"/><feGaussianBlur in="SourceGraphic" stdDeviation="9" result="b"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 4.6" result="g"/><feComposite in="b" in2="g" operator="in" result="sp"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 4.6" result="g2"/><feComposite in="SourceGraphic" in2="g2" operator="in" result="s"/><feMerge><feMergeNode in="sp"/><feMergeNode in="s"/></feMerge></filter></defs><rect width="100%" height="100%" filter="url(#c)"/><path d="M-10 330h420v210H-10z" fill="#a9a69d" opacity=".75"/></svg><section class="h"><svg viewBox="0 0 700 760" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Stencil of a pigeon in a safety vest directing traffic"><g filter="url(#o)"><path d="M280 180q10-70 84-70 70 4 80 80 6 50 40 90 60 70 60 170 0 90-60 150l30 90-60-40-20 60-30-70q-130 20-190-70-50-90 10-200 60-60 56-190z" fill="#17171a"/><path d="M300 300q60 40 160 0 80 80 60 220-120 50-260 0-20-140 40-220z" fill="#e0301e"/><path d="M322 316l-14 210M440 316l24 206M270 400q120 40 256 0l2 34q-130 40-260 0z" fill="none" stroke="#f4f2ec" stroke-width="20"/><circle cx="346" cy="170" r="17" fill="#f4f2ec"/><circle cx="343" cy="170" r="7" fill="#17171a"/><path d="M282 184l-66 22 66 16z" fill="#e0301e"/><path d="M286 120q10-50 80-50 66 0 80 56l-170 10z" fill="#1f6fd6"/><path d="M300 330Q180 330 120 230l-50 10 26-40-40-30 50 0 10-46 30 40q60 90 190 110z" fill="#17171a"/><path d="M340 690l-20 60h-40M420 690l10 60h46" stroke="#e0301e" stroke-width="15" fill="none"/><path d="M80 90h70v14H80zM60 60l50 26" stroke="#17171a" stroke-width="6"/></g><g stroke-width="6" stroke-linecap="round"><path d="M300 524v70M330 530v40M498 510v90" stroke="#e0301e"/><path d="M250 560v90M470 640v60" stroke="#17171a"/></g></svg><h1><span>GIVE</span><span>WAY TO</span><span>BIRDS</span></h1><p class="m">they were here first, ok?</p></section><section class="g"><div><h2>THE WALL</h2><p>Forty metres, legal, behind the market hall. The council gave us the wrong grey for free.</p></div><div><h2>THE DAY</h2><p>First Sunday of the month. Masks and gloves are in the crate. Card and knives too.</p></div><div><h2>THE RULE</h2><p>Paint over anything, except the pigeon. <a href="#">Take a metre of wall</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

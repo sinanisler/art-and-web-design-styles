@@ -1,6 +1,6 @@
 # Art and Web Design Styles
 
-{{N}} art and web design styles. Every style has a working example page and a prompt you can paste into an AI tool.
+{{N}} art and web design styles. They run from Gothic (1140) to Liquid Glass (2025). Every style has a working example page and a prompt you can paste into an AI tool.
 
 **[Open the catalog](https://prototype.sinan.im/art-and-web-design-styles/)**
 
@@ -8,7 +8,7 @@
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The catalog, with search, sorting and all prompts |
+| `index.html` | The catalog: search, filters, saved styles and all prompts |
 | `styles/<name>/index.html` | The example page: plain HTML, CSS and a little JavaScript |
 | `styles/<name>/prompt.md` | The prompt for that style |
 | `PROMPTS.md` | All prompts in one file |
@@ -18,8 +18,8 @@ Everything works offline. Download the repo and open `index.html`. The fonts are
 
 ## Use a prompt
 
-1. Open a style and press **Prompt**.
-2. Copy it and replace the text in square brackets with your product.
+1. In the catalog, write your project, for example "a family bakery in Hamburg". It goes into every prompt.
+2. Open a style and press **Prompt**. There is a full and a short version.
 3. Paste it into your AI tool. Add the example page as a reference if you want a closer match.
 
 ## Styles
@@ -28,15 +28,11 @@ Everything works offline. Download the repo and open `index.html`. The fonts are
 
 ## Add a style
 
-1. Add a block to one of the files in `src/`. The format is explained at the top of `build.py`.
+1. Add a block to one of the files in `src/`. The format is explained at the top of `build.py`. Add its name to the moods in `src/tags.json` so that search finds it.
 2. Run `python3 build.py`.
 3. Run `python3 tools/thumbs.py /path/to/chrome your-style` for the preview picture.
 
 Edit the files in `src/`, not the ones in `styles/`: the build overwrites those.
-
-## Styles for a next round
-
-These came up in the research and are not built yet: Afrofuturism, American Kitsch, Arts and Crafts, Atompunk, Azulejo, Biophilic, Botanical Plate, Chalkboard, Coquette, Cottagecore, Cross-Stitch, Cubism, Cybercore, Dada, Dark Academia, Deconstructivism, Dieselpunk, Dithering, Dopamine Design, Expressionism, Fluent Design, Futurism, Gen X Soft Club, Global Village Coffeehouse, Illuminated Manuscript, Indie Sleaze, Islamic Geometric, Kidcore, Letterpress, Linocut, Lo-fi, Low Poly, McBling, Metalheart, Newspaper, New Wave, Organic Blobs, PC-98, Polish Poster School, Receipt, Rubber Hose, Scandinavian, Scrollytelling, Seapunk, Steampunk, Stencil and Graffiti, Streamline Moderne, Superflat, Suprematism, Surrealism, Utopian Scholastic, Vienna Secession, Watercolour, Western, Whimsigothic.
 
 ## Sources
 

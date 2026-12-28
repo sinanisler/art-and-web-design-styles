@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gen X Soft Club web design example</title>
+<meta name="description" content="The cool, tired side of the millennium: motion blur, blue-green light and tiny type.">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(../../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Gen X Soft Club */
+body{background:#c8d3cd;color:#22343a;font:500 15px/1.45 "Hanken Grotesk",sans-serif;text-transform:lowercase}
+.h{position:relative;height:max(92vh,600px);overflow:hidden}.h svg{position:absolute;inset:0;width:100%;height:100%}
+.h>*:not(svg){position:absolute}h1{left:5vw;bottom:15vh;font-weight:500;font-size:27px;line-height:1.15;color:#fff;letter-spacing:-.02em}
+.a{left:5vw;top:30px;color:#fff}.b{right:5vw;top:30px;color:#fff;text-align:right}.c{right:5vw;bottom:15vh;color:#fff;max-width:210px}
+.o{width:11px;height:11px;border-radius:50%;background:#e2653a;right:24vw;top:46%}
+.s1{animation:m 16s linear infinite alternate}.s2{animation:m 11s linear infinite alternate-reverse}@keyframes m{from{transform:translateX(-90px)}to{transform:translateX(90px)}}
+.g{display:grid;grid-template-columns:repeat(12,1fr);padding:90px 5vw 150px;gap:0 20px}.g dl{grid-column:7/12;display:grid;grid-template-columns:70px 1fr 60px}.g dt,.g dd{padding:7px 0;border-bottom:1px solid #22343a40}.g p{grid-column:1/5;font-size:17px}.g a{color:#a63d18;font-weight:600}
+@media(max-width:760px){.g>*{grid-column:1/-1!important}.g dl{margin-top:40px}h1{bottom:22vh}.c{right:auto;left:5vw;bottom:9vh}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="a" x="-30%" width="160%"><feGaussianBlur stdDeviation="70 5"/></filter><filter id="b" x="-40%" width="180%"><feGaussianBlur stdDeviation="17 7"/></filter></defs><path d="M0 0h1200v700H0z" fill="#5f8583"/><g filter="url(#a)"><g class="s1"><path d="M-100 60h1400v90H-100z" fill="#2c4148"/><path d="M100 190h700v26H100z" fill="#dff0e4"/><path d="M500 250h800v60H500z" fill="#9fc2b6"/><path d="M-50 330h600v16H-50z" fill="#f4e3c4"/></g><g class="s2"><path d="M600 380h600v40H600z" fill="#e8c9ae"/><path d="M-100 440h900v70H-100z" fill="#3f5f63"/><path d="M700 480h500v12H700z" fill="#fff"/><path d="M-100 560h1400v190H-100z" fill="#243439"/></g></g><g filter="url(#b)"><path d="M640 700q-6-180 26-240 10-24 40-36-24-20-24-62 0-60 50-60t50 60q0 42-22 62 34 10 46 40 28 70 22 236z" fill="#1f2f35"/><path d="M702 350q0-44 32-40t28 50-32 50-28-60z" fill="#d9b69b"/></g><path d="M0 0h1200v700H0z" fill="#c8d3cd" opacity=".13"/><g stroke="#fff" stroke-width="1.2"><path d="M300 200h16M308 192v16M900 200h16M908 192v16M300 500h16M308 492v16M900 500h16M908 492v16"/></g></svg><p class="a">nightline 07</p><p class="b">window seat, left side<br>52 minutes</p><span class="o"></span><h1>nobody talks<br>after the bridge</h1><p class="c">a record in nine stops, made for headphones and tired eyes</p></section><section class="g"><p>recorded on the last bus between october and march. the engine is in b flat. <a href="#">take the album home</a></p><dl><dt>00:12</dt><dd>depot</dd><dd>4:10</dd><dt>00:19</dt><dd>closed cinema</dd><dd>5:32</dd><dt>00:27</dt><dd>bridge, southbound</dd><dd>7:04</dd><dt>00:41</dt><dd>your street, probably</dd><dd>6:18</dd><dt>00:52</dt><dd>end of the line</dd><dd>9:45</dd></dl></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

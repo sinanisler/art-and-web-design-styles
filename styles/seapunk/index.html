@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seapunk web design example</title>
+<meta name="description" content="Dolphins, turquoise dye and cheap 3D water, born as a joke on social media.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Unbounded";src:url(../../assets/fonts/unbounded-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Seapunk */
+body{background:#12d8c9;color:#06304a;font:600 18px/1.5 "Nunito",sans-serif;overflow-x:clip}
+.bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{max-width:1160px;margin:auto;padding:20px 16px 110px;text-align:center}
+.h svg{width:100%;overflow:visible;display:block}
+.j{transform-origin:600px 640px;animation:j 6s ease-in-out infinite alternate}@keyframes j{from{transform:rotate(-7deg)}to{transform:rotate(8deg)}}.fl{animation:f 5s ease-in-out infinite alternate}@keyframes f{to{transform:translateY(-22px)}}
+h1{font:400 clamp(50px,11vw,150px)/.9 "Unbounded",sans-serif;font-weight:900;letter-spacing:-.06em;color:#2b2bd6;-webkit-text-stroke:.05em #b4ffe6;paint-order:stroke fill;margin-top:-.5em;position:relative}
+.st{display:flex;overflow:hidden;gap:6px;margin:26px calc(50% - 50vw);background:#2b2bd6;padding:8px}.st svg{width:74px;flex:none}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left}.g div{background:#d8fff4e6;border:3px solid #2b2bd6;border-radius:0 34px 0 34px;padding:24px}.g h2{font:400 21px/1.2 "Unbounded";font-weight:800;color:#2b2bd6}.g a{color:#b0184a}
+@media(max-width:760px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg class="bg" aria-hidden="true"><filter id="w" color-interpolation-filters="sRGB"><feTurbulence type="turbulence" baseFrequency=".011 .016" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .8 0 0 0 0 1 0 0 0 0 .95 -7 0 0 0 1.15"/></filter><rect width="100%" height="100%" fill="#12b9bd"/><rect width="100%" height="100%" filter="url(#w)"/></svg><main><section class="h"><svg viewBox="0 0 1200 560" role="img" aria-label="Dolphin jumping through a ring among floating shapes"><defs><linearGradient id="d" x2="0" y2="1"><stop stop-color="#dff"/><stop offset=".35" stop-color="#2b6bd6"/><stop offset=".6" stop-color="#0b2f8a"/><stop offset=".64" stop-color="#b4ffe6"/><stop offset="1" stop-color="#fff"/></linearGradient><pattern id="k" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 0h20v20H0zM20 20h20v20H20z" fill="#2b2bd6"/></pattern><radialGradient id="s" cx=".35" cy=".3"><stop stop-color="#fff" stop-opacity=".9"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#06304a" stop-opacity=".7"/></radialGradient></defs><ellipse cx="660" cy="250" rx="110" ry="190" fill="none" stroke="#ff6f91" stroke-width="30" transform="rotate(14 660 250)"/><g class="j"><path d="M250 420q60-230 330-270 150-16 240 60 60 6 110 44-40 24-110 14-80 60-200 50-170 0-260 90l10 80q-50-30-60-60-40 10-90-6 30-20 80-24z" fill="url(#d)" stroke="#06304a" stroke-width="5" stroke-linejoin="round"/><path d="M560 160q-20-70-90-90 10 60 30 104zM640 310q0 70-70 100-4-60 20-100z" fill="#1c4fb0" stroke="#06304a" stroke-width="5"/><circle cx="820" cy="232" r="9" fill="#06304a"/><path d="M836 262q50 6 80-6" stroke="#06304a" stroke-width="4" fill="none"/></g><path d="M700 110q80 60 74 150-10 80-60 160" fill="none" stroke="#ff6f91" stroke-width="30"/><g class="fl"><circle cx="150" cy="150" r="84" fill="#b4ffe6"/><circle cx="150" cy="150" r="84" fill="url(#k)"/><circle cx="150" cy="150" r="84" fill="url(#s)"/></g><g class="fl" style="animation-delay:-2s"><path d="M1040 120l90 160-120 30z" fill="#b4ffe6" stroke="#06304a" stroke-width="3"/><path d="M1040 120l90 160 30-50z" fill="#067f8f" stroke="#06304a" stroke-width="3"/></g><g class="fl" style="animation-delay:-3s"><path d="M1000 470q-70-40-50-110 60-40 120 0 20 70-50 110z" fill="#ffd1dc" stroke="#06304a" stroke-width="4"/><path d="M1010 468l-46-112M1010 468l-22-128M1010 468v-134M1010 468l22-128M1010 468l46-112" stroke="#ff6f91" stroke-width="5"/></g></svg><h1>tidal.gif</h1><p style="font-size:21px;margin-top:14px">a net label for music that is mostly wet</p></section><div class="st" id="t" aria-hidden="true"></div><section class="g"><div><h2>new drip</h2><p>DJ Barnacle, “3am at the aquarium”. nine tracks, one dolphin, no refunds.</p></div><div><h2>dress code</h2><p>hair: turquoise. nails: turquoise. heart: turquoise. feet: optional.</p></div><div><h2>surface here</h2><p>saturday, the old swimming pool. there is water in it. <a href="#">float with us</a></p></div></section></main>
+<script>const S=['<path d="M8 40q10-30 40-26 12 2 16 12l6 2-8 4q-14 12-30 8-12 0-16 14l-8-8z" fill="#b4ffe6"/>','<path d="M37 8l8 20 21 1-16 13 6 21-19-12-19 12 6-21L8 29l21-1z" fill="#ff6f91"/>','<circle cx="37" cy="37" r="26" fill="#12d8c9"/><path d="M12 32q12-10 25 0t25 0M12 46q12-10 25 0t25 0" stroke="#fff" stroke-width="4" fill="none"/>','<path d="M37 8L66 60H8z" fill="#b4ffe6"/><path d="M37 8l29 52-18-8z" fill="#067f8f"/>'];t.innerHTML=[...Array(30)].map((_,i)=>`<svg viewBox="0 0 74 74">${S[i%4]}</svg>`).join('')</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

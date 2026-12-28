@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Village Coffeehouse web design example</title>
+<meta name="description" content="Woodcut suns, coffee steam in spirals and a warm feeling about the planet.">
+<style>
+@font-face{font-family:"Kalam";src:url(../../assets/fonts/kalam-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Kalam";src:url(../../assets/fonts/kalam-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Mystery Quest";src:url(../../assets/fonts/mystery-quest-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Global Village Coffeehouse */
+body{background:#ecd9b0;color:#3b2130;font:500 19px/1.5 "Kalam",cursive;overflow-x:clip}
+.r{filter:url(#w)}
+.h{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,24vw)}.h>div{display:grid;place-items:center;overflow:hidden}.h svg{width:86%;height:92%}
+.t{grid-column:span 2;background:#6b7034;color:#ecd9b0;padding:20px;text-align:center}h1{font:400 clamp(44px,7.4vw,112px)/.86 "Mystery Quest",serif}h1 span{display:inline-block}h1 span:nth-child(odd){rotate:-5deg}h1 span:nth-child(even){rotate:4deg;translate:0 .06em}
+.b{height:58px;background:#3b2130}
+.g{padding:50px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.g h2{font:400 37px/1 "Mystery Quest";color:#9a3f1b;margin-bottom:6px}.g a{display:inline-block;margin-top:12px;background:#3b2130;color:#f0c465;padding:12px 24px;text-decoration:none;border-radius:30px 22px 34px 18px}
+@media(max-width:760px){.h{grid-template-columns:1fr 1fr;grid-auto-rows:46vw;grid-auto-flow:dense}.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="w"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter></svg><main><section class="h r"><div style="background:#d99a2b"><svg viewBox="0 0 200 200" role="img" aria-label="Sleepy sun"><g id="s" fill="#3b2130"></g><circle cx="100" cy="100" r="50" fill="#b4532a" stroke="#3b2130" stroke-width="8"/><path d="M76 94q9 8 18 0M108 94q9 8 18 0M100 98v14h-7M84 124q16 12 32 0" fill="none" stroke="#3b2130" stroke-width="6"/></svg></div><div class="t"><h1><span>The</span> <span>Slow</span> <span>Moon</span> <span>Cafe</span></h1></div><div style="background:#b4532a"><svg viewBox="0 0 200 200" role="img" aria-label="Moon and stars"><path d="M130 20A82 82 0 1 0 176 140 70 70 0 0 1 130 20z" fill="#ecd9b0" stroke="#3b2130" stroke-width="8"/><path d="M62 96q9 7 17-2M58 128q20 14 36 2" stroke="#3b2130" stroke-width="6" fill="none"/><path d="M150 50l7 17 18 1-14 12 5 18-16-10-16 10 5-18-14-12 18-1z" fill="#d99a2b" stroke="#3b2130" stroke-width="5"/></svg></div><div style="background:#6b7034"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 190V60" stroke="#3b2130" stroke-width="12"/><g fill="#ecd9b0" stroke="#3b2130" stroke-width="6"><path d="M100 60Q70 30 100 6q30 24 0 54zM100 110Q50 110 40 66q50 0 60 44zM100 110q50 0 60-44-50 0-60 44zM100 160q-50 0-64-40 50-4 64 40zM100 160q50 0 64-40-50-4-64 40z"/></g></svg></div><div style="grid-column:span 2;background:#3b2130"><svg viewBox="0 0 420 200" role="img" aria-label="A big cup with spiral steam"><path d="M110 100h180q4 80-56 90h-68q-60-10-56-90z" fill="#b4532a"/><path d="M288 114q46-6 40 30t-60 26" fill="none" stroke="#b4532a" stroke-width="15"/><path d="M80 194h240" stroke="#d99a2b" stroke-width="10"/><g fill="none" stroke="#ecd9b0" stroke-width="9" stroke-linecap="round"><path d="M160 92q-30-30 0-50t30-34M210 92q-26-26 4-44 40-24 14-38t-26 10 12 14M262 92q-20-24 10-40 44-22 76-6 24 16 4 28t-24-8 12-12"/></g><path d="M150 130q50 24 100 0" stroke="#3b2130" stroke-width="7" fill="none"/></svg></div><div style="background:#d99a2b"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 100q0-12 12-12t14 18-22 24-34-20 12-44 58-8 26 66-68 36" fill="none" stroke="#3b2130" stroke-width="13" stroke-linecap="round"/></svg></div></section><div class="b"></div><section class="g"><div><h2>Sit down</h2><p>The sofa is older than you and has heard worse. Stay as long as the cup is warm, and then a bit longer.</p></div><div><h2>Listen</h2><p>Open stage on Thursdays. Poems are welcome, bongos within reason.</p></div><div><h2>Drink</h2><p>One dark roast, one light, and cocoa for the moon.</p><a href="#">Find the green door</a></div></section></main>
+<script>let q='';for(let i=0;i<14;i++)q+=`<path transform="rotate(${i*25.7} 100 100)" d="M90 48q-8-18 ${i%2?10:2}-${i%2?44:34}q14 18 18 ${i%2?44:34}z"/>`;s.innerHTML=q</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

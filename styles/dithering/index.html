@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dithering and 1-Bit web design example</title>
+<meta name="description" content="Only two colours, and every shade between them is an illusion of dots.">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(../../assets/fonts/space-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Pixelify Sans";src:url(../../assets/fonts/pixelify-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Dithering and 1-Bit */
+body{background:#e9edf0;color:#1a1aa6;font:500 17px/1.45 "Space Grotesk",sans-serif}
+.h{position:relative}canvas{display:block;width:100%;height:max(76vh,460px);image-rendering:pixelated}
+h1{font:400 clamp(40px,8.2vw,132px)/.95 "Pixelify Sans",sans-serif;letter-spacing:-.03em;padding:22px 2.4vw 26px;border-bottom:4px solid}
+.g{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:4px solid}.g>div{padding:20px 2.4vw 26px;min-height:230px}.g>div+div{border-left:4px solid}
+.p1{background:conic-gradient(#1a1aa6 25%,#0000 0 50%,#1a1aa6 0 75%,#0000 0) 0 0/8px 8px}.p2{background:linear-gradient(#1a1aa6 4px,#0000 0) 0 0/8px 8px}
+.g p{margin-top:8px}.g b{font:400 27px "Pixelify Sans"}.g a{display:inline-block;margin-top:14px;background:#1a1aa6;color:#e9edf0;padding:12px 18px;text-decoration:none}.g a:hover{background:#e9edf0;color:#1a1aa6;box-shadow:inset 0 0 0 4px #1a1aa6}
+footer{height:100px}
+@media(max-width:800px){.g{grid-template-columns:1fr 1fr}.g>div:nth-child(3){border-left:0}.g>div:nth-child(n+3){border-top:4px solid}}
+@media(max-width:480px){.g{grid-template-columns:1fr}.g>div+div{border-left:0;border-top:4px solid}.p1,.p2{min-height:90px}}
+</style>
+</head>
+<body>
+<main><section class="h"><canvas id="c" aria-label="A moon over the sea, drawn with blue dots"></canvas></section><h1>Radio for the night shift</h1><section class="g"><div><b>On at 23:00</b><p>Six hours without adverts, news or anyone saying good morning.</p></div><div class="p1" aria-hidden="true"></div><div><b>Tonight</b><p>Slow organs, tape hiss, and an hour of ships reporting the weather.</p><a href="#">Turn it on</a></div><div class="p2" aria-hidden="true"></div></section></main><footer></footer>
+<script>const x=c.getContext('2d'),B=[0,32,8,40,2,34,10,42,48,16,56,24,50,18,58,26,12,44,4,36,14,46,6,38,60,28,52,20,62,30,54,22,3,35,11,43,1,33,9,41,51,19,59,27,49,17,57,25,15,47,7,39,13,45,5,37,63,31,55,23,61,29,53,21];let W,H,I;const S=()=>{W=c.width=Math.ceil(c.clientWidth/4);H=c.height=Math.ceil(c.clientHeight/4);I=x.createImageData(W,H)};S();const D=t=>{const d=I.data,cx=W*.62,cy=H*.4,R=Math.min(W,H)*.32,hz=H*.66,lx=Math.cos(t*.25),lz=Math.sin(t*.25)*.6+.5;for(let y=0;y<H;y++)for(let i=0;i<W;i++){let v;const dx=(i-cx)/R,dy=(y-cy)/R,q=dx*dx+dy*dy;if(y>hz){const k=(y-hz)/(H-hz),p=1/(k+.06);v=.3+.3*Math.sin(p*5-t*1.6+Math.sin(i*.03+p)*1.5)+(1-Math.min(1,Math.abs(i-cx)/(R*(.5+k))))*.6-k*.15}else if(q<1){const z=Math.sqrt(1-q);v=Math.max(.03,dx*-lx*.7-dy*.4+z*lz)+.12*Math.sin(dx*7+Math.sin(dy*6)*2)*z}else v=.62-y/H*.5+.35/(q*1.2);const on=v>(B[(y&7)*8+(i&7)]+.5)/64,o=(y*W+i)*4;d[o]=on?233:26;d[o+1]=on?237:26;d[o+2]=on?240:166;d[o+3]=255}x.putImageData(I,0,0)};let t=2;D(t);onresize=()=>{S();D(t)};if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{t+=.07;D(t)},70)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

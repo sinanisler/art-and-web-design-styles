@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futurism web design example</title>
+<meta name="description" content="Speed made visible: repeated outlines, force lines and words that make noise.">
+<style>
+@font-face{font-family:"Archivo";src:url(../../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-stretch:62% 125%;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Futurism */
+body{background:#ebe5da;color:#14110f;font:500 18px/1.45 "Archivo",sans-serif;overflow-x:clip}
+.h{position:relative;height:max(100vh,660px);overflow:hidden}.h svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:4vw;top:4vh;font-weight:900;font-stretch:125%;font-size:clamp(46px,9.6vw,150px);line-height:.8;letter-spacing:-.05em;transform:skewX(-14deg)}h1 span{display:block}h1 span:nth-child(2){margin-left:.6em;font-stretch:62%;font-size:1.4em;color:#e2401b}
+.t{position:absolute;right:4vw;bottom:88px;max-width:300px;background:#14110f;color:#ebe5da;padding:20px 26px;transform:skewX(-14deg)}.t>*{transform:skewX(14deg);display:block}.t a{color:#ffbf47;font-weight:800;margin-top:10px}
+.g{background:#14110f;color:#ebe5da;padding:60px 5vw 130px;display:grid;grid-template-columns:1fr 1.5fr 2.2fr;gap:34px}.g h2{font-weight:900;font-stretch:62%;line-height:.85;letter-spacing:-.02em}.g div:nth-child(1) h2{font-size:44px}.g div:nth-child(2) h2{font-size:80px}.g div:nth-child(3) h2{font-size:clamp(80px,11vw,150px);color:#e2401b}
+@media(max-width:760px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="A cyclist repeated in many phases with force lines"><g id="r"></g><g id="c" fill="none" stroke-linecap="round" stroke-linejoin="round"></g><g font-family="Archivo" font-weight="900" fill="#14110f" id="w"></g></svg><h1><span>Faster</span><span>than Tuesday</span></h1><div class="t"><p>A race through the old town, forty laps, no brakes and one very tight corner by the bakery.</p><a href="#g">Pin on a number</a></div></section><section class="g" id="g"><div><h2>Lap one</h2><p>Everybody smiles.</p></div><div><h2>Lap twenty</h2><p>The bakery closes its shutters.</p></div><div><h2>Lap forty</h2><p>Somebody wins. Nobody can say it, because nobody can breathe.</p></div></section></main>
+<script>let s='',q='';const K=['#1d4fb8','#e0a21f','#ebe5da','#6f9bd8','#e2401b','#d9cfbb','#f0b98f'];for(let i=0;i<34;i++){const a=(i-17)*.105+Math.PI,b=a+.05+((i*7)%5)*.018,X=990,Y=430,L=1700;s+=`<path d="M${X} ${Y}L${X+Math.cos(a)*L} ${Y+Math.sin(a)*L}L${X+Math.cos(b)*L} ${Y+Math.sin(b)*L}z" fill="${K[i*5%7]}" opacity="${.35+i%3*.25}"/>`}for(let i=0;i<9;i++)s+=`<path d="M990 430L${1000+i*30} ${-20+i*4}L${1060+i*30} -20z" fill="${K[i%7]}" opacity=".6"/><path d="M990 430L${1240} ${i*100}L1240 ${i*100+44}z" fill="${K[(i+2)%7]}" opacity=".6"/>`;r.innerHTML=s;const N=9;for(let i=0;i<N;i++){const x=230+i*62,k=i/(N-1),o=(.12+k*k*.88).toFixed(2),c=i==N-1?'#14110f':K[[0,4,0,1][i%4]],w=4+k*9,t=i*.7,px=x+130+Math.cos(t)*30,py=600+Math.sin(t)*30;q+=`<g opacity="${o}" stroke="${c}" stroke-width="${w}"><circle cx="${x}" cy="600" r="104"/><circle cx="${x+290}" cy="600" r="104"/><path d="M${x} 600l90-130h150l50 130M${x+130} 600L${x+90} 470M${x+130} 600l110-130M${x+240} 470l-10-40h50"/><path stroke-width="${w*2.6}" d="M${x+84} 440q30-120 150-130l30 110M${x+90} 440L${(x+90+px)/2+50} ${(440+py)/2}L${px} ${py}"/><circle cx="${x+264}" cy="290" r="26" fill="${c}"/><path d="M${x+244} 276l54 4" stroke-width="${w*1.6}"/></g>`;if(k<1)q+=`<path stroke="${c}" stroke-width="3" opacity=".5" d="M${x+290} 496a104 104 0 0 1 90 156"/>`}c.innerHTML=q;w.innerHTML=[...'zzzzzZZZZZ'].map((l,i)=>`<text x="${40+i*46+i*i*2.4}" y="${770-i*3}" font-size="${20+i*11}" transform="skewX(-8)">${l}</text>`).join('')+'<text x="905" y="330" font-size="34" transform="rotate(-24 905 330)">whrrr</text><text x="960" y="250" font-size="54" transform="rotate(-24 960 250)">WHRRR</text>'</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whimsigothic web design example</title>
+<meta name="description" content="Velvet, moons with faces and a shop that smells of candles.">
+<style>
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Emilys Candy";src:url(../../assets/fonts/emilys-candy-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Whimsigothic */
+body{background:#1d1440;color:#f3e3bd;font:400 20px/1.5 "EB Garamond",serif;overflow-x:clip}
+.v{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg fill='none' stroke='%23d9a441' stroke-width='2.4' stroke-linecap='round' opacity='.75'%3E%3Cpath d='M40 44q0-6 6-6t7 9-11 12-17-10 6-22 29-4 13 33'/%3E%3Cpath d='M130 130q0-5 5-5t6 8-9 10-14-9 5-18 24-3 11 27'/%3E%3C/g%3E%3Cg fill='%23d9a441'%3E%3Cpath d='M130 30l4 11 12 0-9 8 3 12-10-7-10 7 3-12-9-8 12 0z'/%3E%3Cpath d='M44 124l3 8 9 0-7 5 3 9-8-5-8 5 3-9-7-5 9 0z'/%3E%3Ccircle cx='90' cy='90' r='2.4'/%3E%3Ccircle cx='160' cy='88' r='2'/%3E%3Ccircle cx='88' cy='166' r='2'/%3E%3C/g%3E%3C/svg%3E")}
+.h{display:grid;grid-template-columns:1fr minmax(300px,520px) 1fr;align-items:end;gap:2vw;padding:26px 3vw 0}.h svg{width:100%;display:block}.cd{max-width:170px;justify-self:center}
+.fl{animation:f 1.4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes f{from{transform:scale(1,.92) skewX(-3deg)}to{transform:scale(.94,1.08) skewX(3deg)}}
+h1{text-align:center;font:400 clamp(50px,9vw,124px)/.9 "Emilys Candy",serif;color:#d9a441;padding:20px 10px 6px;text-shadow:3px 4px 0 #5b1f5e;background:#1d1440}.i{background:#1d1440;text-align:center;font-size:23px;padding:0 16px 40px}
+.g{display:grid;grid-template-columns:repeat(4,1fr);border-block:9px double #d9a441}.g div{padding:36px 26px 40px;text-align:center}.g div:nth-child(1){background:#5b1f5e}.g div:nth-child(2){background:#165357}.g div:nth-child(3){background:#861c30}.g div:nth-child(4){background:#33246b}.g div+div{border-left:3px dashed #d9a441}.g h2{font:400 32px/1 "Emilys Candy";color:#f0c465;margin-bottom:8px}
+.e{text-align:center;padding:44px 20px 130px}.e a{display:inline-block;background:#d9a441;color:#1d1440;font:400 28px "Emilys Candy";padding:14px 40px;text-decoration:none;border-radius:50%/60%}
+@media(max-width:800px){.g{grid-template-columns:1fr}.g div+div{border-left:0;border-top:3px dashed #d9a441}.h{grid-template-columns:1fr}.cd{display:none!important}}
+</style>
+</head>
+<body>
+<main class="v"><section class="h"><svg class="cd" viewBox="0 0 170 420" aria-hidden="true"><path class="fl" d="M85 80q-26-30 0-76 26 46 0 76z" fill="#ffcf5e"/><path d="M85 78v22" stroke="#1d1440" stroke-width="4"/><path d="M50 104q34-14 70 0v230H50z" fill="#a3243b"/><path d="M50 104q34-14 70 0v44q-10 20-14 0-6-14-12 6v50q-8 16-14 0v-44q-8-16-14 0-10 20-16-6z" fill="#d1566a"/><path d="M20 340q65-24 130 0l-20 24H40zM74 364h22v30H74zM40 394h90v14H40z" fill="#d9a441"/></svg><svg viewBox="0 0 520 540" role="img" aria-label="A face that is half sun and half moon inside an iron gate"><g fill="none" stroke="#d9a441" stroke-linecap="round"><path d="M30 536V230Q30 14 260 14t230 216v306" stroke-width="11"/><path d="M54 536V240Q54 40 260 40t206 200v296" stroke-width="4"/><g stroke-width="7"><path d="M260 540V452M200 540q0-50-34-50t-30 30 26 14M320 540q0-50 34-50t30 30-26 14M110 540V430q0-34-22-34t-18 26M410 540V430q0-34 22-34t18 26"/></g></g><g id="ry"></g><circle cx="260" cy="258" r="118" fill="#d9a441"/><path d="M260 140a118 118 0 0 0 0 236q-50-30-30-70-22-10-8-26-30-22 6-64 10-44 32-76z" fill="#f3e3bd"/><circle cx="260" cy="258" r="118" fill="none" stroke="#1d1440" stroke-width="5"/><path d="M260 140q-22 32-32 76-36 42-6 64-14 16 8 26-20 40 30 70" fill="none" stroke="#1d1440" stroke-width="4"/><g fill="none" stroke="#1d1440" stroke-width="5" stroke-linecap="round"><path d="M284 236q26-22 54 0M284 238q26 16 54 0M280 210q30-20 62-4M174 240q22 14 44 0M170 214q22-14 44-4M262 236q-4 38-10 46 12 10 22 2M232 318q36 26 78-4M240 320q34 0 62-8"/></g><circle cx="311" cy="238" r="8" fill="#1d1440"/><path d="M330 280q0-7 7-7t8 10-12 13-18-12" fill="none" stroke="#a3243b" stroke-width="5" stroke-linecap="round"/><circle cx="190" cy="286" r="11" fill="#a3243b" opacity=".6"/><g><path d="M196 452q-6-50 30-58l4-22 18 16q14-4 26 0l18-16 4 22q34 12 26 58-60 14-126 0z" fill="#0f0a26"/><path d="M322 440q50 6 40-40-4-20 14-22" fill="none" stroke="#0f0a26" stroke-width="13" stroke-linecap="round"/><path d="M234 408q9-9 18 0-9 9-18 0zM270 408q9-9 18 0-9 9-18 0z" fill="#ffcf5e"/><path d="M257 420l4 5 4-5z" fill="#a3243b"/></g></svg><svg class="cd" viewBox="0 0 170 420" aria-hidden="true"><path class="fl" style="animation-delay:-.6s" d="M85 140q-26-30 0-76 26 46 0 76z" fill="#ffcf5e"/><path d="M85 138v22" stroke="#1d1440" stroke-width="4"/><path d="M50 164q34-14 70 0v170H50z" fill="#1f6f73"/><path d="M50 164q34-14 70 0v44q-10 20-14 0-6-14-12 6v30q-8 16-14 0v-24q-8-16-14 0-10 20-16-6z" fill="#4fa8a6"/><path d="M20 340q65-24 130 0l-20 24H40zM74 364h22v30H74zM40 394h90v14H40z" fill="#d9a441"/></svg></section><h1>Hazel &amp; Moth</h1><p class="i">Candles, second-hand magic and very fair prices</p><section class="g"><div><h2>For lost keys</h2><p>Light it, sit down, look under the cat.</p></div><div><h2>For Mondays</h2><p>Smells of rain and oranges. Burns until Tuesday.</p></div><div><h2>For courage</h2><p>Garnet red. Use before phone calls.</p></div><div><h2>For sleep</h2><p>Lavender, and a moon who yawns first.</p></div></section><section class="e"><a href="#">Ring the little bell</a></section></main>
+<script>let s='';for(let i=0;i<24;i++){const L=i%2?64:46,w=i%2;s+=`<path transform="rotate(${i*15} 260 258)" d="${w?`M248 136q-10-26 10-${L-20} 6-14 14-${L-34} -14 22-2 ${L-14} 8 14 2 40z`:`M250 136L260 ${136-L}l10 ${L}z`}" fill="${i>11?'#b9b0d8':'#d9a441'}" stroke="#1d1440" stroke-width="2"/>`}ry.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

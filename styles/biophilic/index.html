@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biophilic web design example</title>
+<meta name="description" content="A screen that behaves like shade under a tree.">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(../../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Biophilic */
+body{background:#e4e4da;color:#1f3326;font:400 19px/1.65 "Hanken Grotesk",sans-serif;overflow-x:clip}
+.sh{position:fixed;inset:-10%;width:120%;max-width:none;height:120%;pointer-events:none;mix-blend-mode:multiply;opacity:.5;z-index:3}
+.sw{transform-origin:100% 0;animation:s 9s ease-in-out infinite alternate}.sw+.sw{animation-duration:13s}@keyframes s{from{transform:rotate(-2.4deg)}to{transform:rotate(2.8deg)}}
+main{position:relative}.br{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;opacity:.42}
+section{position:relative;z-index:1}
+.h{min-height:100vh;padding:14vh 7vw 0}h1{font-weight:300;font-size:clamp(46px,7.6vw,116px);line-height:1;letter-spacing:-.045em;max-width:7em}
+.a{width:min(420px,82vw);margin-left:55vw;padding-bottom:20vh}.b{width:min(420px,82vw);margin-left:7vw;padding-bottom:18vh}h2{font-weight:500;font-size:29px;line-height:1.15;margin-bottom:10px}
+.c{background:#1f3326;color:#e4e4da;padding:18vh 7vw 24vh;border-radius:50% 50% 0 0/16vw 16vw 0 0;text-align:center}.c h2{font-weight:300;font-size:clamp(34px,5vw,72px);letter-spacing:-.03em}.c a{display:inline-block;margin-top:22px;background:#c5cfae;color:#1f3326;font-weight:600;padding:15px 28px;border-radius:30px;text-decoration:none}
+@media(max-width:760px){.a{margin-left:14vw}}
+</style>
+</head>
+<body>
+<svg class="sh" viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><defs><filter id="b1"><feGaussianBlur stdDeviation="5"/></filter><filter id="b2"><feGaussianBlur stdDeviation="15"/></filter></defs><g class="sw" filter="url(#b2)" fill="#6f8264" id="l2"></g><g class="sw" filter="url(#b1)" fill="#5f7355" id="l1"></g></svg><main><svg class="br" viewBox="0 0 1200 2200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 700Q300 760 480 940T560 1400 700 2000" fill="none" stroke="#6b5644" stroke-width="7"/><path d="M300 800q40 160 170 200M480 940q200-60 260-200M548 1240q-220 20-300 160M556 1380q160 30 260 180M620 1800q-140 0-220 80" fill="none" stroke="#6b5644" stroke-width="3.5"/></svg><section class="h"><h1>Sit down where the light comes through</h1></section><section class="a"><h2>Rooms that lean on trees</h2><p>Hidden House has nine rooms among ninety beeches. No room is higher than its neighbours, and every bed looks into leaves.</p></section><section class="b"><h2>The day is not planned</h2><p>Breakfast stays out until the birds have found it. After that there is a path, a pond and a chair that nobody owns.</p></section><section class="c"><h2>You will hear rain on the roof before you see it</h2><a href="#">Stay three nights</a></section></main>
+<script>let z=8;const R=()=>(z=z*16807%2147483647)/2147483647,B=(n,s)=>{let o='';for(let b=0;b<n;b++){const x0=1230-R()*300,y0=-40+R()*140,a=2.1+R()*1,L=420+R()*420;o+=`<path d="M${x0} ${y0}q${Math.cos(a)*L*.5} ${Math.sin(a)*L*.3} ${Math.cos(a)*L} ${Math.sin(a)*L}" fill="none" stroke="#5f7355" stroke-width="${4*s}"/>`;for(let i=1;i<15;i++){const t=i/15,x=x0+Math.cos(a)*L*t,y=y0+Math.sin(a)*L*(.6*t+.4*t*t);for(const q of[-1,1])o+=`<path transform="translate(${x} ${y}) rotate(${a*57.3+q*(42+R()*22)}) scale(${s*(1.2-t*.4)})" d="M0 0q34-26 78 0-44 26-78 0z"/>`}}return o};l1.innerHTML=B(7,1);l2.innerHTML=B(6,1.9)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

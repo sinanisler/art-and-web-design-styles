@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scrollytelling web design example</title>
+<meta name="description" content="You scroll, and the picture tells the next part of the story.">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(../../assets/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Scrollytelling */
+body{background:#02060f;color:#fff;font:500 20px/1.45 "Bricolage Grotesque",sans-serif}
+.v{position:sticky;top:0;height:100vh;overflow:hidden;background:#9fdbe6}.v svg{position:absolute;inset:0;width:100%;height:100%}
+.m{position:absolute;right:4vw;top:4vh;font-weight:700;font-size:clamp(34px,6vw,84px);letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}.m small{display:block;font-size:16px;letter-spacing:0;font-weight:500;text-align:right}
+.bar{position:absolute;left:0;top:0;width:8px;background:#ffe27a;height:0}
+.st{position:relative;z-index:1;margin-top:-100vh}.st>div{min-height:100vh;display:flex;align-items:center;padding:0 6vw}.st>div:nth-child(even){justify-content:flex-end}.st p,.st h1{background:#02060f;padding:22px 26px;max-width:380px}
+.st h1{background:none;color:#02223a;max-width:9em;font-size:clamp(50px,9vw,140px);line-height:.88;letter-spacing:-.05em;padding:0}
+a{color:#ffe27a}
+</style>
+</head>
+<body>
+<main><div class="v" id="v"><svg id="g" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g data-d="0"><path d="M0 120q150-50 300 0t300 0 300 0 300 0V-900H0z" fill="#e9f7f5"/><path d="M700 100q60 60 260 0l-30-30h-60V-60l-14 0v130H740z" fill="#c4452e"/></g><g data-d="120" fill="#f08a4b"><path d="M260 420q60-50 130 0l40-30v64l-40-30q-70 46-130-4z"/><path d="M420 520q50-40 108 0l34-24v52l-34-24q-58 38-108-4zM330 610q40-34 90 0l28-20v44l-28-20q-48 30-90-4z"/></g><g data-d="700"><path d="M560 420q160-160 420-70 90 30 150-30 0 90-60 110-160 90-360 60-110-10-150-70z" fill="#3c6f94"/><path d="M590 440q120 60 280 46-90 40-190 14-70-20-90-60z" fill="#cfe3ec"/><circle cx="660" cy="410" r="8" fill="#02060f"/></g><g data-d="1900"><path d="M300 260q100-70 200 0 20 60-10 90 20 90-20 200M340 350q-30 90 10 220M400 350q10 120-10 240M450 350q-20 90 30 180" fill="none" stroke="#ff7a8a" stroke-width="16" stroke-linecap="round"/><path d="M290 270q110-150 220 0 10 60-20 90H310q-30-30-20-90z" fill="#e0465f"/><circle cx="370" cy="310" r="17" fill="#fff"/><circle cx="370" cy="310" r="8"/></g><g data-d="3200"><path d="M620 460q30-130 180-130 170 0 200 110l80-50-14 80 14 80-80-50q-60 80-190 80-150 0-190-120z" fill="#2a2230"/><path d="M630 470q70 50 170 26l-20 40q-90 20-150-66z" fill="#02060f"/><path d="M650 484l10 28 10-20 12 30 12-24 12 30 12-28 14 24 8-24" fill="none" stroke="#fff" stroke-width="5"/><path d="M790 330q-20-110-130-100" fill="none" stroke="#2a2230" stroke-width="7"/><circle cx="654" cy="234" r="22" fill="#ffe27a"/><circle cx="654" cy="234" r="60" fill="#ffe27a" opacity=".25"/><circle cx="740" cy="420" r="11" fill="#ffe27a"/></g><g data-d="4000"><path d="M0 700q200-60 420-10t440-30 340 30v900H0z" fill="#3a3a4a"/><path d="M500 690q0-40 40-40t40 40zM700 676q-10-60 30-60t30 60z" fill="#8a6f86"/><path d="M760 690h90v-34h-60z" fill="#c4452e"/></g></svg><div class="bar" id="b"></div><div class="m"><span id="n">0</span> m<small id="z">daylight</small></div></div><div class="st"><div><h1>Sink with me</h1></div><div><p>At 120 metres the red is gone. An orange fish looks grey to its neighbours, which suits it well.</p></div><div><p>At 700 metres a whale passes without a sound. It has been holding its breath for forty minutes.</p></div><div><p>At 1,900 metres nothing can see red, so many animals are red. It is the best way to be invisible.</p></div><div><p>At 3,200 metres somebody has switched on a lamp. Do not go toward the lamp.</p></div><div><p>4,000 metres. The bottom is soft, cold and full of life. There is also one of our shoes. <a href="#">Swim back up</a></p></div></div></main>
+<script>const L=[[0,[159,219,230]],[200,[60,140,180]],[1000,[20,60,110]],[2000,[7,26,51]],[4000,[2,6,15]]],Q=[0,120,700,1900,3200,4000],G=[...g.children],R=matchMedia('(prefers-reduced-motion:reduce)').matches,F=()=>{const h=innerHeight,p=Math.max(0,Math.min(5,scrollY/h)),i=Math.min(4,p|0),d=Q[i]+(Q[i+1]-Q[i])*(p-i);let k=0;while(k<3&&d>L[k+1][0])k++;const t=(d-L[k][0])/(L[k+1][0]-L[k][0]);v.style.background=`rgb(${L[k][1].map((c,j)=>c+(L[k+1][1][j]-c)*t)})`;v.style.color=d<150?'#02223a':'#fff';n.textContent=Math.round(d).toLocaleString('en');z.textContent=d<200?'daylight':d<1000?'twilight':d<3900?'midnight':'the bottom';b.style.height=p*20+'%';G.forEach((e,j)=>{const o=j-p;e.style.transform=R?'':`translateY(${o*820}px)`;e.style.opacity=R&&Math.abs(o)>.5?0:1})};addEventListener('scroll',F,{passive:true});onresize=F;F()</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

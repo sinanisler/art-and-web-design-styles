@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cross-Stitch Sampler web design example</title>
+<meta name="description" content="Pixel art, invented four hundred years early with a needle.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Pixelify Sans";src:url(../../assets/fonts/pixelify-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Cross-Stitch Sampler */
+body{background:#26406e;color:#26304a;font:500 19px/1.5 "Nunito",sans-serif;padding:3vh 12px 100px}
+.f{max-width:1040px;margin:auto;border:22px solid #8a5a34;border-image:linear-gradient(135deg,#a8713f,#6b4022 50%,#a8713f) 22;box-shadow:0 14px 26px #0006}
+canvas{display:block;width:100%}
+.k{max-width:1040px;margin:26px auto 0;background:#fbf8f0;padding:30px clamp(18px,4vw,44px);display:grid;grid-template-columns:1.2fr 1fr;gap:34px}.k h2{font:400 27px/1.1 "Pixelify Sans",sans-serif;margin-bottom:8px}.k li{display:grid;grid-template-columns:30px 30px 1fr auto;gap:12px;align-items:center;border-top:1px solid #26304a30;padding:6px 0}.k li b{width:26px;height:26px}.k li i{font-style:normal;text-align:center;border:1px solid;width:26px;line-height:24px}
+.k a{color:#9c1c30;font-weight:800}
+@media(max-width:700px){.k{grid-template-columns:1fr}.f{border-width:12px}}
+</style>
+</head>
+<body>
+<main><h1 class="f" style="font-size:0">Bless this mess<canvas id="c" aria-hidden="true"></canvas></h1><section class="k"><div><h2>Kit number 7</h2><p>Linen, thread, two needles and a pattern that forgives you. Most people need eleven evenings. Some of them have been on the second bird since 2019.</p><br><p>It fits a frame of 30 by 22 centimetres, or a drawer, if we are honest. <a href="#">Put a kit in the post for me</a></p></div><ul><li><b style="background:#b3263a"></b><i>x</i>Cherry<span>2 skeins</span></li><li><b style="background:#26406e"></b><i>o</i>Navy<span>2 skeins</span></li><li><b style="background:#5b7a3a"></b><i>/</i>Moss<span>1 skein</span></li><li><b style="background:#d09a2c"></b><i>+</i>Gold<span>1 skein</span></li></ul></section></main>
+<script>const W=116,H=80,g=c.getContext('2d'),M=Array.from({length:H},()=>Array(W).fill(0)),K={r:['#8f1a2b','#cf4358'],b:['#1a3059','#48659c'],g:['#44602a','#7d9c55'],y:['#a87616','#e6b84f']},P=(x,y,v)=>{if(v&&v!='.'&&x>=0&&y>=0&&x<W&&y<H)M[y][x]=v},D=(m,x,y,mir)=>m.forEach((r,j)=>[...r].forEach((v,i)=>P(mir?x+r.length-1-i:x+i,y+j,v)));
+const bird=['...bbb.....','..bbybb....','yybbbbbb...','..bbbbbbb..','..brbbbbbb.','...rrbbbbbb','....rrbb.bb','.....y.y...','.....y.y...'],fl=['..rr.rr..','.rrrrrrr.','.rryyyrr.','..ryyyr..','.rryyyrr.','.rrrrrrr.','..rrgrr..','....g....','.gg.g.gg.','..ggggg..','....g....'],ho=['.........rr..........','...rrrrrrrrrrrrr.....','..rrrrrrrrrrrrrrr....','.rrrrrrrrrrrrrrrrr...','rrrrrrrrrrrrrrrrrrr..','.b...............b...','.b.yyy.bbb.yyy...b...','.b.y.y.bbb.y.y...b...','.b.yyy.bbb.yyy...b...','.b.....bby.......b...','.bbbbbbbbbbbbbbbbb...'],tr=['...g...','..ggg..','..ggg..','.ggrgg.','.ggggg.','grggggg','ggggrgg','...b...','...b...'];
+const G={B:['111.','1..1','111.','1..1','111.'],L:['1...','1...','1...','1...','1111'],E:['1111','1...','111.','1...','1111'],S:['.111','1...','.11.','...1','111.'],T:['11111','..1..','..1..','..1..','..1..'],H:['1..1','1..1','1111','1..1','1..1'],I:['1','1','1','1','1'],M:['1...1','11.11','1.1.1','1...1','1...1']};
+const TX=(t,y,v,s)=>{const w=[...t].reduce((a,l)=>a+(l==' '?3:G[l][0].length+1)*s,-s);let x=Math.round((W-w)/2);for(const l of t){if(l==' '){x+=3*s;continue}G[l].forEach((r,j)=>[...r].forEach((q,i)=>{if(q=='1')for(let a=0;a<s;a++)for(let b=0;b<s;b++)P(x+i*s+a,y+j*s+b,v)}));x+=(G[l][0].length+1)*s}};
+for(let i=0;i<W;i++){const z=[0,1,2,3,2,1][i%6];P(i,2+z,'g');P(i,H-3-z,'g');if(i%6==0){P(i,5,'r');P(i,H-6,'r');P(i+1,5,'r');P(i+1,H-6,'r')}}for(let j=6;j<H-6;j++){const z=[0,1,2,3,2,1][j%6];P(2+z,j,'g');P(W-3-z,j,'g');if(j%6==0){P(5,j,'r');P(W-6,j,'r')}}
+TX('BLESS THIS',14,'b',2);TX('MESS',28,'r',3);D(bird,14,30);D(bird,W-25,30,1);D(ho,48,58);D(tr,36,60);D(tr,74,60);D(fl,14,56);D(fl,24,60);D(fl,W-23,56);D(fl,W-33,60);for(let i=12;i<W-12;i++){P(i,70,i%4<2?'g':0);if(i%8==0)P(i,48,'y');if(i%8==4)P(i,49,'y')}
+const R=()=>{const r=Math.min(2,devicePixelRatio),w=c.width=Math.max(700,c.clientWidth*r),s=w/W;c.height=s*H;g.fillStyle='#e9dfca';g.fillRect(0,0,w,c.height);for(let y=0;y<H;y++)for(let x=0;x<W;x++){g.fillStyle=(x+y)%2?'#f1e9d8':'#e2d6bd';g.fillRect(x*s+s*.12,y*s+s*.12,s*.76,s*.76);g.fillStyle='#b8a988';g.fillRect(x*s-s*.09,y*s-s*.09,s*.18,s*.18)}g.lineCap='round';for(let y=0;y<H;y++)for(let x=0;x<W;x++){const v=M[y][x];if(!v)continue;const L=(a,b,p,q,k,l)=>{g.strokeStyle=k;g.lineWidth=l;g.beginPath();g.moveTo(a,b);g.lineTo(p,q);g.stroke()},X=x*s,Y=y*s,e=s*.1;L(X+e,Y+s-e,X+s-e,Y+e,K[v][0],s*.4);L(X+e,Y+e+s*.05,X+s-e,Y+s-e+s*.05,'#0003',s*.44);L(X+e,Y+e,X+s-e,Y+s-e,K[v][1],s*.34)}};R();onresize=R</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

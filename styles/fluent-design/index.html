@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fluent Design web design example</title>
+<meta name="description" content="Light, depth and quiet materials for work that lasts all day.">
+<style>
+@font-face{font-family:"Open Sans";src:url(../../assets/fonts/open-sans-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Fluent Design */
+body{min-height:100vh;color:#1b1b1f;font:400 15px/1.45 "Open Sans",sans-serif;background:radial-gradient(circle at 15% 10%,#b9a5e6,#0000 45%),radial-gradient(circle at 90% 20%,#8cc4f0,#0000 50%),radial-gradient(circle at 60% 100%,#f0b9cf,#0000 50%),#dfe8f5;padding:4vh 3vw 100px}
+.w{max-width:1200px;margin:auto;border:1px solid #fff9;border-radius:9px;background:#eef2f9d9;backdrop-filter:blur(50px);box-shadow:0 24px 60px #2a3a6640,0 0 0 1px #0002;display:grid;grid-template-columns:210px 1fr;grid-template-rows:auto 1fr;min-height:80vh;overflow:hidden}
+.w>header{grid-column:1/-1;padding:11px 16px;font-size:13px}
+nav{padding:4px 8px 20px}nav a{display:flex;gap:12px;padding:9px 12px;border-radius:5px;text-decoration:none;position:relative}nav a:hover{background:#fff8}nav .on{background:#fffb;font-weight:600}nav .on::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:3px;background:#0f5fb8}nav svg{width:19px}
+main{background:#fbfcfee6;border-radius:9px 0 0 0;border:1px solid #0001;padding:0 26px 34px}
+.cb{display:flex;flex-wrap:wrap;gap:4px;padding:10px 0;border-bottom:1px solid #0001;margin-bottom:22px}.cb button{border:0;background:none;border-radius:5px;padding:7px 12px;cursor:pointer}.cb button:hover{background:#0000000d}.cb .p{background:#0f5fb8;color:#fff}.cb .p:hover{background:#0c4f9a}
+h1{font-size:28px;font-weight:600;line-height:1.2}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.r{position:relative;border-radius:8px;padding:1px;background:radial-gradient(170px circle at var(--x,-300px) var(--y,-300px),#0f5fb8,#00000018 100%)}.r>div{background:#fff;border-radius:7px;padding:16px;height:100%}.r h2{font-size:15px;margin-top:10px}.r svg{height:86px;width:100%;border-radius:5px;display:block}
+table{width:100%;border-collapse:collapse}td{padding:10px 8px;border-bottom:1px solid #0001}tr:hover td{background:#0f5fb80d}
+@media(max-width:760px){.w{grid-template-columns:1fr}nav{display:flex;overflow:auto;padding:0 8px 8px}nav a{padding:8px 10px}main{border-radius:0;padding:0 14px 24px}.g{grid-template-columns:1fr}td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="w"><header>Ledgerly, monthly close</header><nav><a class="on" href="#"><svg viewBox="0 0 20 20"><path d="M3 9l7-6 7 6v8H3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Home</a><a href="#"><svg viewBox="0 0 20 20"><path d="M4 2h9l3 3v13H4zM7 9h6M7 13h6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Invoices</a><a href="#"><svg viewBox="0 0 20 20"><path d="M3 17V9M8 17V4M13 17v-6M18 17V7" stroke="currentColor" stroke-width="1.5"/></svg>Reports</a></nav><main><div class="cb"><button class="p">Close December</button><button>Import</button><button>Share</button><button>Undo</button></div><h1>Three things left before you can close</h1><div class="g"><div class="r"><div><svg viewBox="0 0 200 86" preserveAspectRatio="none"><path d="M0 0h200v86H0z" fill="#dceaf9"/><path d="M0 70l40-22 40 12 50-38 70 20v44H0z" fill="#0f5fb8"/></svg><h2>Two receipts missing</h2><p>Train to Graz, and one lunch.</p></div></div><div class="r"><div><svg viewBox="0 0 200 86" preserveAspectRatio="none"><path d="M0 0h200v86H0z" fill="#ece6fa"/><path d="M20 86V40h24v46zM60 86V24h24v62zM100 86V52h24v34zM140 86V14h24v72z" fill="#7c5cc4"/></svg><h2>One invoice looks double</h2><p>Same sum, same day, same printer.</p></div></div><div class="r"><div><svg viewBox="0 0 200 86" preserveAspectRatio="none"><path d="M0 0h200v86H0z" fill="#fbe4ec"/><path d="M30 60h140" stroke="#c23a6b" stroke-width="10"/><path d="M30 34h80" stroke="#e59ab5" stroke-width="10"/></svg><h2>Rent has gone up</h2><p>By 4 percent. Accept the new amount?</p></div></div></div><table><tr><td><b>Paper Mill Ltd</b><td>€412.00<td>Paid 18 December<td>Matched<tr><td><b>City Power</b><td>€186.40<td>Paid 15 December<td>Matched<tr><td><b>Print House</b><td>€90.00<td>Paid 11 December<td>Check</table></main></div>
+<script>addEventListener('pointermove',e=>document.querySelectorAll('.r').forEach(r=>{const b=r.getBoundingClientRect();r.style.setProperty('--x',e.clientX-b.left+'px');r.style.setProperty('--y',e.clientY-b.top+'px')}));document.querySelectorAll('.r').forEach((r,i)=>{r.style.setProperty('--x',i?'0px':'260px');r.style.setProperty('--y','90px')})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

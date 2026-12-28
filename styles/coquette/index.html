@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coquette web design example</title>
+<meta name="description" content="Ribbons, lace and a love letter to a cake.">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(../../assets/fonts/cormorant-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../../assets/fonts/cormorant-garamond-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(../../assets/fonts/bodoni-moda-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(../../assets/fonts/bodoni-moda-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Berkshire Swash";src:url(../../assets/fonts/berkshire-swash-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Coquette */
+body{background:#f7dfe0;color:#5a3a36;font:500 20px/1.6 "Cormorant Garamond",serif;font-weight:600;text-align:center;overflow-x:clip}
+main{max-width:1000px;margin:auto;padding:34px 14px 110px}
+.b{position:relative;background:#fffaf3;padding:90px clamp(18px,7vw,90px) 70px;margin:20px;box-shadow:0 0 0 2px #e3a3ab inset}
+.la{position:absolute;left:-19px;top:-19px;width:calc(100% + 38px);height:calc(100% + 38px);z-index:-1}
+.bow{position:absolute;left:50%;top:-52px;width:270px;transform:translateX(-50%);filter:drop-shadow(0 6px 6px #5a3a3640)}
+h1{font:400 clamp(52px,9vw,118px)/.9 "Bodoni Moda",serif;letter-spacing:-.04em;color:#a3142f}.s{font:400 clamp(30px,4.4vw,50px)/1.2 "Berkshire Swash",cursive;color:#b8606e;margin:6px 0 18px}
+.ch{width:190px;margin:10px auto;display:block}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:34px;padding-top:30px;border-top:7px dotted #e3a3ab}.g h2{font:italic 400 31px/1 "Bodoni Moda";color:#a3142f}
+.a{display:inline-block;margin-top:34px;background:#a3142f;color:#fffaf3;padding:14px 38px;border-radius:60px;text-decoration:none;font-size:22px;box-shadow:0 0 0 4px #fffaf3,0 0 0 6px #a3142f}.a:hover{background:#5a3a36}
+@media(max-width:700px){.g{grid-template-columns:1fr}.bow{width:200px;top:-38px}.b{padding-top:76px}}
+</style>
+</head>
+<body>
+<main><div class="b"><svg class="la" aria-hidden="true"><defs><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M0 0h38v38H0z" fill="#fffaf3"/><circle cx="19" cy="19" r="19" fill="#fffaf3"/></pattern><mask id="m"><g fill="#fff" id="sc"></g><g fill="#000" id="ho"></g></mask></defs><rect width="100%" height="100%" fill="#fffaf3" mask="url(#m)"/></svg><svg class="bow" viewBox="0 0 270 170" aria-hidden="true"><defs><linearGradient id="r" x2="1" y2="1"><stop stop-color="#f3bcc3"/><stop offset=".45" stop-color="#d98994"/><stop offset="1" stop-color="#eeb0b8"/></linearGradient></defs><path d="M126 74Q90 120 60 166l24-6 12 10Q124 130 140 84zM144 74q36 46 66 92l-24-6-12 10Q146 130 130 84z" fill="#d98994"/><path d="M130 64Q70 0 18 14-6 30 10 70q10 36 34 34 40-6 86-30zM140 64Q200 0 252 14q24 16 8 56-10 36-34 34-40-6-86-30z" fill="url(#r)"/><path d="M124 66Q80 40 40 52q30 6 84 20zM146 66q44-26 84-14-30 6-84 20z" fill="#c26f7d"/><rect x="116" y="50" width="38" height="38" rx="13" fill="#f3bcc3" stroke="#c26f7d" stroke-width="2"/></svg><h1>Chérie</h1><p class="s">cakes with a past</p><svg class="ch" viewBox="0 0 200 130" role="img" aria-label="Two cherries"><path d="M60 92Q80 30 130 10 130 60 146 88" fill="none" stroke="#6f7a4a" stroke-width="5" stroke-linecap="round"/><path d="M130 10q30-12 54 8-28 18-54-8z" fill="#8c9a5c"/><circle cx="58" cy="100" r="27" fill="#a3142f"/><circle cx="146" cy="98" r="27" fill="#a3142f"/><path d="M44 92q4-10 14-11M132 90q4-10 14-11" stroke="#f3bcc3" stroke-width="5" fill="none" stroke-linecap="round"/></svg><p>She left him for a mille-feuille. We do not judge. We only bake, with real butter, sour cherries and a clear conscience.</p><section class="g"><div><h2>The Affair</h2><p>Dark chocolate, cherry, a pinch of salt and no explanation.</p></div><div><h2>The Letter</h2><p>Vanilla, rose, and paper-thin pastry that says too much.</p></div><div><h2>The Aunt</h2><p>Lemon. Dry at first. Unforgettable.</p></div></section><a class="a" href="#">Send a box without a name</a></div></main>
+<script>const D=()=>{const v=document.querySelector('.la'),W=v.clientWidth,H=v.clientHeight,nx=Math.round((W-38)/36),ny=Math.round((H-38)/36),dx=(W-38)/nx,dy=(H-38)/ny;let s=`<rect x="19" y="19" width="${W-38}" height="${H-38}"/>`,o='';const C=(x,y)=>{s+=`<circle cx="${x}" cy="${y}" r="19"/>`;o+=`<circle cx="${x}" cy="${y}" r="5.5"/>`;for(let k=0;k<6;k++)o+=`<circle cx="${x+11.5*Math.cos(k*1.047)}" cy="${y+11.5*Math.sin(k*1.047)}" r="2.2"/>`};for(let i=0;i<=nx;i++){C(19+i*dx,19);C(19+i*dx,H-19)}for(let i=1;i<ny;i++){C(19,19+i*dy);C(W-19,19+i*dy)}sc.innerHTML=s;ho.innerHTML=o};document.fonts.ready.then(D);onresize=D;D()</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

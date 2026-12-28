@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deconstructivism web design example</title>
+<meta name="description" content="The page after an earthquake, held up by careful engineering.">
+<style>
+@font-face{font-family:"Archivo";src:url(../../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-stretch:62% 125%;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Deconstructivism */
+body{background:#ececea;color:#1b1c1f;font:500 17px/1.5 "Archivo",sans-serif;overflow-x:clip}
+.h{position:relative;height:max(100vh,680px);overflow:hidden}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;inset:0;font-weight:900;font-stretch:80%;font-size:clamp(90px,25vw,390px);line-height:.8;letter-spacing:-.06em}h1 span{position:absolute;left:3vw;top:20vh;white-space:nowrap}
+h1 span:nth-child(1){clip-path:polygon(-5% -10%,105% -10%,105% 22%,-5% 40%)}h1 span:nth-child(2){clip-path:polygon(-5% 41%,105% 23%,105% 58%,-5% 70%);transform:translate(4.6vw,.03em)}h1 span:nth-child(3){clip-path:polygon(-5% 71%,105% 59%,105% 120%,-5% 120%);transform:translate(-1.2vw,.09em) rotate(-1.6deg);color:#ff5a1f}
+.a,.b{position:absolute;max-width:290px}.a{left:6vw;bottom:90px;rotate:-3deg;border-top:3px solid;padding-top:8px}.b{right:7vw;bottom:15vh;rotate:11deg;background:#1b1c1f;color:#ececea;padding:20px}
+.g{position:relative;padding:60px 6vw 150px;display:grid;grid-template-columns:1.6fr 1fr 1.2fr;gap:30px;background:#1b1c1f;color:#ececea;clip-path:polygon(0 50px,38% 0,41% 34px,100% 0,100% 100%,0 100%)}.g div:nth-child(1){rotate:-1.5deg;margin-top:50px}.g div:nth-child(2){rotate:3deg;margin-top:110px;color:#ff8a5e}.g div:nth-child(3){margin-top:30px;border-left:1px solid #9aa3ab;padding-left:20px}.g h2{font-size:34px;line-height:.95;font-stretch:70%;font-weight:800}.g a{color:#ff8a5e}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g div{margin-top:24px!important}.b{bottom:36vh;right:3vw;max-width:230px}h1 span{top:14vh}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#9aa3ab" stroke-width="2"><path d="M520 60l560 110-90 450-560-110zM640 84l-90 450M820 118l-54 270M546 330l440 86M700 230l180 36M766 388l200 40" stroke-width="5"/><path d="M0 610L1200 200M0 300l1200 420" stroke-dasharray="30 8 6 8"/></g><path d="M880 130l240 46-30 150z" fill="#9aa3ab"/><path d="M300 700l420-150 20 56-420 150z" fill="#ff5a1f"/><path d="M960 560l150-90 40 260-120-30z" fill="none" stroke="#1b1c1f" stroke-width="12"/><g stroke="#1b1c1f" stroke-width="2"><path d="M60 40h30M75 25v30M1130 740h30M1145 725v30"/></g><g font-family="Archivo" font-size="14" fill="#1b1c1f"><text x="98" y="45">0.00, 0.00</text><text x="1010" y="745">48.20, 16.37</text><text x="20" y="598" transform="rotate(-19 20 598)">cut A</text><text x="20" y="298" transform="rotate(19 20 298)">cut B</text></g></svg><h1 aria-label="Unbuilt"><span aria-hidden="true">Unbuilt</span><span aria-hidden="true">Unbuilt</span><span aria-hidden="true">Unbuilt</span></h1><p class="a">Forty houses that were drawn, approved, loved and never made. Models, letters and one very sad staircase.</p><p class="b">Until 30 April at the Institute, in the wing that was also never finished.</p></section><section class="g"><div><h2>Why nothing happened</h2><p>Money, mostly. Also a flood, a divorce, a protected newt and a mayor who thought the plan was upside down. It was.</p></div><div><h2>Walk through</h2><p>One house has been marked on the floor with tape. Please use the doors.</p></div><div><h2>Visit</h2><p>Daily except Monday, ten to six. <a href="#">Book a tour with the architect who still hopes</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

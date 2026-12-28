@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kidcore web design example</title>
+<meta name="description" content="The bottom of a toy box in 1996, tipped out on the carpet.">
+<style>
+@font-face{font-family:"Fredoka";src:url(../../assets/fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Titan One";src:url(../../assets/fonts/titan-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Kidcore */
+body{background:#17a34a;color:#111;font:600 20px/1.45 "Fredoka",sans-serif;overflow-x:clip}
+.h{position:relative;height:max(100vh,680px);overflow:hidden;touch-action:pan-y}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+#m{position:absolute;inset:0}#m b{position:absolute;font:400 clamp(70px,13vw,190px)/1 "Titan One",sans-serif;color:var(--c);cursor:grab;user-select:none;touch-action:none;text-shadow:-2px -3px 0 #ffffffb0,3px 5px 0 #0003,6px 12px 12px #0007;rotate:var(--r)}#m b:active{cursor:grabbing;scale:1.08}
+.g{background:#ffd60a;border-top:16px solid #ec2027;padding:44px 4vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.g div{background:#fff;border:7px solid var(--c);border-radius:26px;padding:22px;rotate:var(--r)}.g h2{font:400 31px/1 "Titan One";color:var(--c);margin-bottom:8px}.g svg{width:100%}.g a{color:#1557d6}
+@media(max-width:760px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><section class="h" id="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 0h1200v800H0z" fill="#2fb45d"/><g fill="none"><path d="M-40 620H420q120 0 120-120V340q0-100 110-100h590M300 860V620M820 240v620M820 560h440" stroke="#55585e" stroke-width="86"/><path d="M-40 620H420q120 0 120-120V340q0-100 110-100h590M300 860V640M820 260v600M850 560h400" stroke="#fff" stroke-width="6" stroke-dasharray="32 26"/></g><circle cx="1040" cy="400" r="58" fill="#4fb3ff"/><path d="M40 470h110v90H40z" fill="#ff9d2e"/><path d="M26 470l70-56 70 56z" fill="#ec2027"/><path d="M620 640h120v90H620z" fill="#fff"/><path d="M606 640l74-56 74 56z" fill="#1557d6"/><g><path d="M90 710h170v64H90z" fill="#1557d6"/><path d="M104 694h30v16h-30zM150 694h30v16h-30zM196 694h30v16h-30z" fill="#4a80ee"/><path d="M160 646h130v48H160z" fill="#ec2027"/><path d="M176 632h28v14h-28zM216 632h28v14h-28zM252 632h28v14h-28z" fill="#ff6a6e"/></g><g transform="rotate(14 1090 680)"><path d="M1010 650h160l-80 110z" fill="#ec2027"/><path d="M1010 650q80-50 160 0z" fill="#ffd60a"/><path d="M1084 580h12v50h-12z" fill="#1557d6"/><path d="M1036 684h108l-14 20h-80z" fill="#ffd60a"/></g><path d="M420 760q120-60 230 0t230-10" stroke="#fff" stroke-width="5" fill="none"/><g id="be"></g><g transform="translate(430 604) rotate(-6)"><path d="M0 0h90q0-34-34-34H34L16-10-10-6v20H90z" fill="#ffd60a" transform="translate(0 0)"/><circle cx="14" cy="16" r="13" fill="#111"/><circle cx="70" cy="16" r="13" fill="#111"/></g></svg><h1 style="font-size:0" aria-label="Big fun shop"></h1><div id="m" aria-hidden="true"></div></section><section class="g"><div style="--c:#ec2027;--r:-1.5deg"><h2>Bouncy balls</h2><p>One coin gets you one ball. The machine picks the colour. You may not shake the machine.</p></div><div style="--c:#1557d6;--r:1.4deg"><h2>My drawing</h2><svg viewBox="0 0 300 150" role="img" aria-label="Crayon drawing of a family and a dog"><g fill="none" stroke-width="6" stroke-linecap="round"><path d="M10 140q140-10 280 0" stroke="#17a34a"/><path d="M262 28a18 18 0 1 0 .1 0M240 6l-6-6M286 10l8-8M232 32h-12" stroke="#ffb800"/><path d="M50 60a14 14 0 1 0 .1 0M50 88v30M50 98l-18-8M50 98l18-10M50 118l-10 18M50 118l12 18" stroke="#ec2027"/><path d="M110 40a16 16 0 1 0 .1 0M110 72v38M110 82l-22 4M110 82l22-14M110 110l-12 26M110 110l14 26" stroke="#1557d6"/><path d="M168 108h48l12-18 8 14-8 10v20M176 110v24M212 112v22M168 108l-14-14" stroke="#8a4b1f"/></g></svg><p>That is me, that is Dad, and that is the dog we are going to get.</p></div><div style="--c:#17a34a;--r:-.8deg"><h2>Open when?</h2><p>After school until tea. On Saturday the whole day. <a href="#">Tell your grown-up the way</a></p></div></section></main>
+<script>const K=['#ec2027','#1557d6','#ffd60a','#ff7a1a','#a42ce0'],T=[['B',6,10],['I',19,16],['G',26,8],['F',44,26],['U',55,20],['N',68,28],['S',20,50],['H',32,56],['O',45,50],['P',57,55]];m.innerHTML=T.map(([l,x,y],i)=>`<b style="left:${x+4}%;top:${y}%;--c:${K[(i*2)%5]};--r:${(i*47%30)-15}deg">${l}</b>`).join('');let z=2;m.querySelectorAll('b').forEach(b=>b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);b.style.zIndex=++z;const x=e.clientX-b.offsetLeft,y=e.clientY-b.offsetTop;b.onpointermove=q=>{b.style.left=q.clientX-x+'px';b.style.top=q.clientY-y+'px'};b.onpointerup=()=>b.onpointermove=null});let s='';for(let i=0;i<19;i++)s+=`<circle cx="${430+i*24}" cy="${758-Math.sin(i/9*3.14)*26*(i<10?1:-.9)}" r="12" fill="${K[i%5]}" stroke="#fff8" stroke-width="3"/>`;be.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

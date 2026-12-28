@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubber Hose Cartoon web design example</title>
+<meta name="description" content="Bendy arms, pie-cut eyes, white gloves and everything bouncing in time.">
+<style>
+@font-face{font-family:"Josefin Sans";src:url(../../assets/fonts/josefin-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Spicy Rice";src:url(../../assets/fonts/spicy-rice-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Rubber Hose Cartoon */
+body{background:#131211;color:#131211;font:500 19px/1.5 "Josefin Sans",sans-serif;overflow-x:clip}
+.s{position:relative;height:max(100vh,680px);overflow:hidden;background:#a09d95}.s svg{position:absolute;inset:0;width:100%;height:100%}
+.v{position:absolute;inset:0;background:radial-gradient(ellipse at center,#0000 52%,#131211 82%);pointer-events:none}.gr{opacity:.28;mix-blend-mode:multiply;pointer-events:none;animation:g .5s steps(3) infinite}@keyframes g{33%{transform:translate(-9px,5px)}66%{transform:translate(7px,-8px)}}
+.bo{animation:b .52s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes b{from{transform:scale(1.05,.94)}to{transform:scale(.96,1.05)}}
+.ar{animation:a 1.04s ease-in-out infinite alternate;transform-origin:680px 420px}.al{animation:a 1.04s ease-in-out infinite alternate-reverse;transform-origin:520px 420px}@keyframes a{from{transform:rotate(-13deg)}to{transform:rotate(13deg)}}
+.g{background:#efece4;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:14px solid #131211;padding-bottom:90px}.g div{padding:40px 34px;text-align:center}.g div+div{border-left:5px solid}.g h2{font:400 36px/1 "Spicy Rice",serif;color:#a3261f;margin-bottom:8px}.g a{color:#a3261f;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g div+div{border-left:0;border-top:5px solid}.s{height:520px}}
+</style>
+</head>
+<body>
+<main><h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Percy Pot in One More Cup</h1><section class="s"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A dancing coffee pot with white gloves"><path d="M0 0h1200v800H0z" fill="#cfccc3"/><path d="M0 610q300-120 620-40t580-30v260H0z" fill="#8d8a82"/><path d="M0 690q400-70 1200 0v110H0z" fill="#5b5952"/><g class="bo" stroke="#131211" stroke-width="7"><circle cx="960" cy="230" r="74" fill="#efece4"/><path d="M960 130v-34M1030 160l24-24M1060 230h34M890 160l-24-24M860 230h-34M1030 300l24 24M890 300l-24 24" stroke-linecap="round"/><path d="M930 252q30 34 60 0" fill="none"/></g><path d="M936 200a11 16 0 1 0 .1 0zM984 200a11 16 0 1 0 .1 0z" fill="#131211"/><g class="bo" stroke="#131211" stroke-width="7" stroke-linejoin="round" style="animation-delay:-.26s"><path d="M150 620V430q70-40 150 0v190z" fill="#efece4"/><path d="M130 440q90-130 190 0-90-34-190 0z" fill="#3a3833"/><path d="M200 620v-70q24-24 48 0v70z" fill="#3a3833"/><path d="M178 470h30v34h-30zM242 470h30v34h-30z" fill="#fff"/></g><ellipse cx="600" cy="726" rx="170" ry="20" fill="#131211" opacity=".5"/><g stroke="#131211" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M560 560q-50 60 0 130M640 560q60 50 20 130" stroke-width="19"/><path d="M572 690q-20-30-70-20-46 14-40 50h118zM650 690q20-30 70-20 46 14 40 50H642z" fill="#131211"/><path d="M486 700q10-16 26-16" stroke="#fff" stroke-width="7"/><g class="al"><path d="M510 420Q380 440 370 330" stroke-width="19"/><path d="M336 326q-34-6-30-40-20-10-10-32 14-16 28 0-4-34 18-38 22 0 20 34 8-26 28-20 16 12 4 44 16 34-14 52z" fill="#fff" stroke-width="7"/><path d="M346 286v24M366 288l-2 22" stroke-width="5"/></g><g class="ar"><path d="M690 420q130 20 130-110" stroke-width="19"/><path d="M850 308q34-6 30-40 20-10 10-32-14-16-28 0 4-34-18-38-22 0-20 34-8-26-28-20-16 12-4 44-16 34 14 52z" fill="#fff" stroke-width="7"/><path d="M842 268v24M822 270l2 22" stroke-width="5"/></g><g class="bo"><path d="M690 360q90-6 80 76t-96 70" stroke-width="26" stroke="#131211"/><path d="M500 340l-70-60q-14 60 40 120" fill="#efece4"/><path d="M506 310h188l34 220q-10 40-60 44H532q-50-4-60-44z" fill="#efece4"/><path d="M500 310q100-70 200 0z" fill="#3a3833"/><circle cx="600" cy="256" r="16" fill="#efece4"/><path d="M478 510h244" stroke-width="14"/><ellipse cx="566" cy="392" rx="24" ry="38" fill="#fff"/><ellipse cx="632" cy="392" rx="24" ry="38" fill="#fff"/><path d="M568 404l-6-26a14 24 0 1 0 14 18zM634 404l-6-26a14 24 0 1 0 14 18z" fill="#131211" stroke="none"/><path d="M540 446q60 60 122 0-10 44-60 46t-62-46z" fill="#131211" stroke-width="7"/><path d="M576 480q26-18 52 0" stroke="#a09d95" stroke-width="9"/><path d="M546 340q18-18 36-6M618 334q20-12 36 8" stroke-width="7"/></g></g><g font-family="Spicy Rice" text-anchor="middle"><text x="600" y="150" font-size="112" fill="#b8322a" stroke="#efece4" stroke-width="16" paint-order="stroke" stroke-linejoin="round">Percy Pot</text><text x="600" y="196" font-size="32" fill="#131211">in “One More Cup”</text></g></svg><svg class="gr" aria-hidden="true"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .1 0 0 0 0 .1 0 0 0 1.4 -.5"/></filter><rect width="104%" height="104%" filter="url(#n)"/></svg><div class="v"></div></section><section class="g"><div><h2>Reel one</h2><p>Percy oversleeps. The whole street oversleeps.</p></div><div><h2>Reel two</h2><p>The kettle is jealous, and she has a trombone.</p></div><div><h2>Reel three</h2><p>Everybody dances, including the bill. <a href="#">Take a seat in the front row</a></p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cottagecore web design example</title>
+<meta name="description" content="Bread in the oven, hollyhocks at the door and mud on the boots.">
+<style>
+@font-face{font-family:"Newsreader";src:url(../../assets/fonts/newsreader-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Berkshire Swash";src:url(../../assets/fonts/berkshire-swash-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Caveat";src:url(../../assets/fonts/caveat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Cottagecore */
+body{background:#fbf0cf;color:#4b3b2f;font:400 19px/1.6 "Newsreader",serif;overflow-x:clip}
+.gi{height:64px;background:linear-gradient(#6d86bf80 50%,#0000 0) 0 0/32px 32px,linear-gradient(90deg,#6d86bf80 50%,#0000 0) 0 0/32px 32px,#fffaf0}
+.h{position:relative}.h svg{display:block;width:100%;min-height:560px}
+h1{position:absolute;left:5vw;top:7%;font:400 clamp(44px,6.8vw,98px)/.95 "Berkshire Swash",serif;color:#4b3b2f;max-width:6.4em}
+.g{background:#dfe6cf url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Cg fill='%23d58f8c'%3E%3Ccircle cx='14' cy='10' r='4'/%3E%3Ccircle cx='10' cy='16' r='4'/%3E%3Ccircle cx='18' cy='16' r='4'/%3E%3Ccircle cx='49' cy='45' r='4'/%3E%3Ccircle cx='45' cy='51' r='4'/%3E%3Ccircle cx='53' cy='51' r='4'/%3E%3C/g%3E%3Cpath d='M14 18v12M49 53v12M14 26l6-4M49 61l-6-4' stroke='%238fa77f' stroke-width='2.5'/%3E%3C/svg%3E");padding:60px 5vw 130px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;align-items:start}
+.g div{background:#fffaf0;padding:26px 28px;border-radius:4px;box-shadow:2px 4px 0 #4b3b2f22;border-top:9px solid #d58f8c}.g h2{font:400 29px/1.1 "Berkshire Swash"}.g li{border-bottom:1px solid #6d86bf66;padding:4px 0}.g .n{font:400 25px/1.15 "Caveat",cursive;color:#a3524f;margin-top:12px}.g a{color:#a3423e}
+@media(max-width:800px){.g{grid-template-columns:1fr}.h{overflow:hidden}.h svg{width:auto;height:600px;max-width:none;margin-left:-440px}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Thatched cottage in a flower garden"><path d="M0 0h1200v640H0z" fill="#d9e6e4"/><circle cx="560" cy="150" r="50" fill="#fff6d8"/><path d="M0 380q240-90 500-30t700-50v340H0z" fill="#b9c99b"/><path d="M0 460q300-60 620-20t580-30v230H0z" fill="#8fa77f"/><g><path d="M650 300h360v210H650z" fill="#fffaf0"/><path d="M600 320q30-140 130-190 110-40 210 4 90 60 120 190-60-16-100 0-40-60-90 0-60-10-120 0-30-60-80 4-40-14-70-8z" fill="#cfa765"/><path d="M660 260l-20 40M720 190l-24 110M790 150l-8 140M860 140v150M930 160l16 130M990 220l22 90" stroke="#a9834a" stroke-width="5" stroke-linecap="round"/><path d="M924 80h46v80h-46z" fill="#b5705a"/><path d="M946 70q-20-20 0-34t0-30" stroke="#fff" stroke-width="9" fill="none" opacity=".8" stroke-linecap="round"/><path d="M800 510V390q0-34 34-34t34 34v120z" fill="#6d86bf"/><circle cx="856" cy="446" r="5" fill="#fffaf0"/><path d="M690 360h74v70h-74zM910 360h74v70h-74z" fill="#ffe7a3" stroke="#fff" stroke-width="7"/><path d="M727 360v70M690 395h74M947 360v70M910 395h74" stroke="#fff" stroke-width="5"/><path d="M680 432h94v10h-94zM900 432h94v10h-94z" fill="#8a6a4a"/><path d="M700 432q4-26 28-26t28 26z" fill="#b97b3c"/><path d="M714 416l6-6M728 414l6-6M742 418l4-6" stroke="#f0c98d" stroke-width="4"/></g><path d="M780 640q20-90 40-130h36q20 60 70 130z" fill="#e5d3a8"/><g id="fl"></g><g><path d="M230 560q-10-50 30-60 40 6 36 60z" fill="#fff"/><path d="M296 520q30-30 10-60-24-8-30 20z" fill="#fff"/><path d="M296 462l4-16 8 12 10-8-2 16z" fill="#c9423a"/><path d="M314 476l14 4-14 6z" fill="#e8a13a"/><circle cx="302" cy="474" r="3"/><path d="M250 560v18M270 560v18" stroke="#e8a13a" stroke-width="4"/></g></svg><h1>We were up before the hens</h1></section><div class="gi"></div><section class="g"><div><h2>Everyday loaf</h2><ul><li>500 g flour, half of it brown</li><li>350 g water, warm as a hand</li><li>10 g salt</li><li>A cup of the starter called Gerald</li></ul><p style="margin-top:12px">Mix at night. Fold twice. Bake when the kitchen smells of apples. If it is flat, call it flatbread.</p><p class="n">Gerald likes rye on Fridays!</p></div><div><h2>In the garden</h2><p>The beans are up. The slugs know. We pick at seven, before the heat and after the first tea.</p></div><div><h2>Stay with us</h2><p>Two beds under the roof. You get eggs, boots in most sizes and one small job. <a href="#">Ask for a week in June</a></p></div></section></main>
+<script>let z=13;const R=n=>(z=z*16807%2147483647)%n;let s='';for(let i=0;i<95;i++){const x=R(1200),y=520+R(130),h=50+R(100),t=R(4),c=['#d58f8c','#b45f78','#6d86bf','#f3d27a','#fffaf0'][R(5)];if(x>770&&x<940)continue;s+=`<path d="M${x} ${y}q${R(14)-7} ${-h/2} 0 ${-h}" stroke="#5f7d52" stroke-width="4" fill="none"/>`;if(t<2)for(let k=0;k<6;k++)s+=`<ellipse cx="${x+(k%2?6:-6)}" cy="${y-h+k*h/9}" rx="${4+k}" ry="${5+k*.7}" fill="${c}"/>`;else if(t==2){for(let k=0;k<6;k++)s+=`<circle cx="${x+9*Math.cos(k*1.05)}" cy="${y-h+9*Math.sin(k*1.05)}" r="6" fill="${c}"/>`;s+=`<circle cx="${x}" cy="${y-h}" r="5" fill="#e8a13a"/>`}else s+=`<path d="M${x} ${y-h*.4}q26-4 28-26-26 2-28 26zM${x} ${y-h*.6}q-26-4-28-26 26 2 28 26z" fill="#5f7d52"/>`}fl.innerHTML=s</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

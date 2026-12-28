@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newspaper web design example</title>
+<meta name="description" content="Columns, rules and a clear order of what matters today.">
+<style>
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url(../../assets/fonts/unifrakturcook-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Newspaper */
+body{background:#f1f0ec;color:#141414;font:400 16.5px/1.42 "Old Standard TT",serif;padding:14px 14px 100px}
+main{max-width:1240px;margin:auto}
+.n{border-bottom:5px double;text-align:center;padding-bottom:4px}.n h1{font:400 clamp(44px,9.4vw,124px)/1 "UnifrakturCook",serif}.n div{border-top:1px solid;display:flex;justify-content:space-between;gap:12px;padding-top:4px;font-size:15px}
+.g{display:grid;grid-template-columns:1fr 2.3fr 1fr;margin-top:14px}.g>div{padding:0 16px}.g>div+div{border-left:1px solid #8b8a86}.g>div:first-child{padding-left:0}.g>div:last-child{padding-right:0}
+h2{font-weight:700;line-height:1.02;letter-spacing:-.01em}.a h2{font-size:clamp(36px,5vw,68px);text-align:center;margin-bottom:8px}.a>p.k{text-align:center;font-size:20px;font-style:italic;margin-bottom:12px}
+.co{columns:3 170px;column-gap:20px;column-rule:1px solid #8b8a86;text-align:justify;hyphens:auto;margin-top:12px}.co p+p{text-indent:1.2em}
+h3{font-size:25px;line-height:1.05;margin:0 0 6px}.g>div:not(.a) p{text-align:justify;hyphens:auto}.s+.s{border-top:1px solid;margin-top:14px;padding-top:14px}
+.bx{border:2px solid;outline:1px solid;outline-offset:2px;padding:12px;text-align:center;margin:18px 3px}.bx p{text-align:center!important}
+.cl{border-top:5px double;margin-top:20px;padding-top:10px;columns:4 200px;column-rule:1px solid #8b8a86;font-size:15px}.cl p{break-inside:avoid;margin-bottom:9px}
+@media(max-width:860px){.g{grid-template-columns:1fr}.g>div{padding:0!important;border:0!important;margin-bottom:22px}.a{order:-1}.co,.cl{columns:1}.n div span:nth-child(2){display:none}}
+</style>
+</head>
+<body>
+<main><header class="n"><h1>The Harbour Post</h1><div><span>Monday, 28 December</span><span>Printed above the fish market</span><span>One coin</span></div></header><div class="g"><div><div class="s"><h3>Clock tower is right again</h3><p>After eleven years at twenty past four, the tower clock moved on Saturday. Several residents were late for the first time.</p></div><div class="s"><h3>Bakery to open earlier</h3><p>The queue now starts at five. The bakery has given in and will start at half past four. The queue is expected at four.</p></div><div class="bx"><h3>Weather</h3><p>Wind from the west, then from everywhere. Hold your hat.</p></div></div><div class="a"><h2>Town votes to keep the crooked bridge crooked</h2><p class="k">Engineers offered to straighten it. The hall laughed for a full minute.</p><svg viewBox="0 0 700 250" role="img" aria-label="Engraving of a crooked stone bridge"><defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#141414" stroke-width="1.1"/></pattern><pattern id="k" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(50)"><path d="M0 1h5M0 3.5h5" stroke="#141414" stroke-width="1.3"/></pattern></defs><path d="M0 0h700v120H0z" fill="url(#h)" opacity=".55"/><path d="M0 190h700v60H0z" fill="url(#h)"/><path d="M0 130l110-10 130-50 140 34 120-26 200 40v74H0z" fill="#f1f0ec" stroke="#141414" stroke-width="3"/><path d="M0 130l110-10 130-50 140 34 120-26 200 40v74H0z" fill="url(#k)" opacity=".7"/><path d="M80 192q46-90 96 0zM240 192q54-110 110 0zM420 192q46-96 100 0zM580 192q30-60 66 0z" fill="#f1f0ec" stroke="#141414" stroke-width="3"/><path d="M286 78V50h40v34M296 50l10-20 10 20" fill="#141414"/><path d="M130 214q30 12 60 0l-8 16h-44zM160 214v-40l26 34z" fill="#141414"/></svg><div class="co"><p>The bridge has leaned to the left since 1702, when its builder and his brother stopped speaking in the middle of the river. Each finished his own half.</p><p>On Friday the council offered to put it right. The plan was sound, the money was there, and 412 people raised a hand against it.</p><p>“You learn to walk on it,” said Edda Voss, who has carried bread across it since she was nine. “Strangers do not. That is how we know who is who.”</p><p>The engineers were thanked, given soup and shown the way back, over the bridge.</p></div></div><div><div class="s"><h3>Cat elected to harbour board</h3><p>Nobody can explain how the name got on the list. The cat attended the first meeting and slept through it, as is the custom.</p></div><div class="s"><h3>Choir seeks one more bass</h3><p>Must be able to stand beside Gustav. Rehearsals are on Tuesday.</p></div></div></div><div class="cl"><p><b>For sale.</b> Rowing boat, nearly dry.</p><p><b>Lost.</b> One glove, left. The right one is sad.</p><p><b>Wanted.</b> Piano teacher with patience and good windows.</p><p><b>Found.</b> A ladder, on my roof. Please explain.</p><p><b>Lessons.</b> Knots, all kinds. Ask at the pier.</p><p><b>Notice.</b> <a href="#">Have this paper brought to your door.</a></p></div></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>
