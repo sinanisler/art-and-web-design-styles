@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Constructivism web design example</title>
+<meta name="description" content="Type and geometry on a diagonal, built to make people act.">
+<style>
+@font-face{font-family:"Oswald";src:url(../../assets/fonts/oswald-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url(../../assets/fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Constructivism */
+body{background:#ece3cf;color:#15120f;font:500 19px/1.45 "Oswald",sans-serif;overflow-x:clip}
+.p{position:relative;height:max(660px,100vh);overflow:hidden}
+.p svg{position:absolute;inset:0;width:100%;height:100%}
+.r{position:absolute;left:4vw;top:52%;rotate:-18deg;transform-origin:0 50%;translate:0 -50%;width:92vw}
+h1{font:400 clamp(80px,19vw,290px)/.78 "Anton",sans-serif;letter-spacing:-.01em}
+h1 span{display:block}h1 span:nth-child(2){color:#ece3cf;margin-left:18vw}
+.n{position:absolute;right:5vw;bottom:90px;width:min(300px,56vw);background:#ece3cf;border-left:16px solid #d1261b;padding:8px 0 8px 18px}
+.t{position:absolute;left:4vw;top:24px;font-size:22px;line-height:1.2}
+.g{background:#15120f;color:#ece3cf;padding:90px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;clip-path:polygon(0 60px,100% 0,100% 100%,0 100%);margin-top:-60px;position:relative}
+.g h2{font:400 clamp(40px,5vw,70px)/1 "Anton";color:#ff5a47;margin-bottom:8px}.g div:nth-child(2){margin-top:40px}.g div:nth-child(3){margin-top:80px}
+.b{display:inline-block;margin-top:14px;background:#d1261b;color:#fff;text-decoration:none;padding:12px 20px;font-size:21px}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g div{margin:0!important}h1{font-size:25vw}h1 span:nth-child(2){margin-left:0}}
+</style>
+</head>
+<body>
+<main><section class="p"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="860" cy="280" r="250" fill="#15120f"/><circle cx="860" cy="280" r="170" fill="#ece3cf"/><path d="M-60 640 1010 120 1130 480z" fill="#d1261b"/><g transform="rotate(-18 600 400)" fill="#15120f"><rect x="-100" y="610" width="900" height="26"/><rect x="-100" y="650" width="640" height="10"/><rect x="760" y="70" width="700" height="38"/><rect x="980" y="126" width="500" height="10"/></g><path d="M90 800 330 420l44 26L150 800z" fill="#15120f"/></svg><p class="t">Workshop library<br>of the harbour district</p><div class="r"><h1><span>BORROW</span><span>THE DRILL</span></h1></div><div class="n"><p>A drill is used for thirteen minutes in its whole life. Ours works every day.</p><a class="b" href="#g">Get a card</a></div></section><section class="g" id="g"><div><h2>TAKE</h2><p>Four hundred tools on the wall. Pick one and sign for it.</p></div><div><h2>BUILD</h2><p>Three benches and good light. Somebody will show you how.</p></div><div><h2>BRING BACK</h2><p>Clean, sharp and within a week. The next person is waiting.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

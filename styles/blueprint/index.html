@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blueprint web design example</title>
+<meta name="description" content="White lines on Prussian blue, with every measurement in place.">
+<style>
+@font-face{font-family:"Space Mono";src:url(../../assets/fonts/space-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Mono";src:url(../../assets/fonts/space-mono-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Blueprint */
+body{background:#0f3f7a linear-gradient(#ffffff12 1px,#0000 1px) 0 0/100% 20px;color:#e8f1ff;font:400 16px/1.5 "Space Mono",monospace;padding:18px 18px 90px;background-image:linear-gradient(#ffffff24 1px,#0000 1px),linear-gradient(90deg,#ffffff24 1px,#0000 1px),linear-gradient(#ffffff0f 1px,#0000 1px),linear-gradient(90deg,#ffffff0f 1px,#0000 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+main{border:2px solid;outline:1px solid #8fb6e8;outline-offset:-9px;padding:34px clamp(18px,3vw,44px) 0;max-width:1360px;margin:auto}
+h1{font-weight:400;font-size:clamp(30px,4.6vw,62px);line-height:1.05;letter-spacing:-.05em;max-width:16em}
+.d{display:grid;grid-template-columns:1fr 290px;gap:30px;align-items:center;margin-top:10px}.d svg{width:100%}
+.d g[role=button]{cursor:pointer;outline:0}.d g[role=button]:hover circle,.d g[role=button]:focus circle,.d .on circle{fill:#e8f1ff}.d g[role=button]:hover text,.d g[role=button]:focus text,.d .on text{fill:#0f3f7a}
+.no{border-left:2px solid;padding-left:18px;min-height:170px}.no h2{font-size:20px;margin-bottom:8px}
+.tb{display:grid;grid-template-columns:1fr 1fr 1fr 1.4fr;margin:30px calc(clamp(18px,3vw,44px)*-1) 0;border-top:2px solid}.tb div{padding:12px 18px;font-size:14px}.tb div+div{border-left:1px solid}.tb a{color:#fff;font-size:18px;font-weight:700}
+@media(max-width:820px){.d{grid-template-columns:1fr;overflow:hidden}.d svg{width:210%;max-width:none;margin-left:-108%}.tb{grid-template-columns:1fr 1fr}.tb div{border-top:1px solid}main{outline:0}}
+</style>
+</head>
+<body>
+<main><h1>A coffee grinder you can take apart with one coin</h1><div class="d"><svg viewBox="0 0 860 560" aria-label="Grinder drawing, front view and section" id="v"><defs><pattern id="hh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v9" stroke="#8fb6e8" stroke-width="1.6"/></pattern><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 10 5 0 9z" fill="#e8f1ff"/></marker></defs><g fill="none" stroke="#e8f1ff" stroke-width="3" stroke-linejoin="round"><path d="M130 150h140v130H130zM140 280h120v170H140zM150 450h100v20H150zM120 130h160v20H120zM190 130v-28h20v28M200 102h130M322 90h34v40h-34z"/><path d="M140 300h120M140 316h120" stroke-width="1.5"/><path d="M530 150h140v130H530zM540 280h120v170H540z" fill="url(#hh)"/><path d="M546 150h108v90l-34 40h-40l-34-40zM556 296h88v142h-88z" fill="#0f3f7a"/><path d="M576 240h48l14 40h-76z"/><path d="M584 244l-10 34M600 244v34M616 244l10 34M520 130h160v20H520zM592 130v110h16V130M590 130v-28h20v28M600 102h130M722 90h34v40h-34z"/><path d="M556 390h88" stroke-dasharray="8 6" stroke-width="1.5"/></g><g stroke="#8fb6e8" stroke-width="1.4" stroke-dasharray="18 5 4 5"><path d="M200 60v440M600 60v440"/></g><g stroke="#e8f1ff" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"><path d="M90 130v340"/><path d="M140 510h120"/><path d="M200 74h138"/></g><g font-family="Space Mono" font-size="15" fill="#e8f1ff"><text transform="translate(80 330) rotate(-90)">186 mm</text><text x="176" y="532">54 mm</text><text x="240" y="66">145 mm</text><text x="150" y="38">Front</text><text x="532" y="38">Section A to A</text></g><g id="cl" font-family="Space Mono" font-size="17" text-anchor="middle"></g></svg><div class="no" aria-live="polite"><h2 id="nt">1. Crank</h2><p id="np">Beech and steel. It folds down for travel and stops when the beans are done.</p></div></div><div class="tb"><div>Drawing<br>GR-04, sheet 1 of 1</div><div>Scale<br>1 to 2</div><div>Weight<br>620 g</div><div><a href="#">Order one, or print the parts</a></div></div></main>
+<script>const N=[['Crank','Beech and steel. It folds down for travel and stops when the beans are done.',738,108,800,70],['Hopper','Holds 35 grams, enough for two cups.',654,190,760,190],['Burr','Hardened steel, 38 mm. Lift it out for cleaning, no tool needed.',632,262,760,280],['Coin slot','The only screw in the whole machine. Any coin will turn it.',660,300,760,360],['Cup','Glass, with a line for one and a line for two.',644,410,760,440]];cl.innerHTML=N.map((n,i)=>`<g role="button" tabindex="0" aria-label="${n[0]}"><path d="M${n[2]} ${n[3]}L${n[4]} ${n[5]}" stroke="#e8f1ff" stroke-width="1.4"/><circle cx="${n[4]}" cy="${n[5]}" r="18" fill="#0f3f7a" stroke="#e8f1ff" stroke-width="2"/><text x="${n[4]}" y="${n[5]+6}" fill="#e8f1ff">${i+1}</text></g>`).join('');[...cl.children].forEach((g,i)=>{const f=()=>{[...cl.children].forEach(x=>x.classList.toggle('on',x==g));nt.textContent=i+1+'. '+N[i][0];np.textContent=N[i][1]};g.onclick=f;g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}};if(!i)f()})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

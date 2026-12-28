@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grunge web design example</title>
+<meta name="description" content="Eroded type, stains and layers that seem to have been rained on.">
+<style>
+@font-face{font-family:"Courier Prime";src:url(../../assets/fonts/courier-prime-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(../../assets/fonts/courier-prime-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url(../../assets/fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Special Elite";src:url(../../assets/fonts/special-elite-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Grunge */
+body{background:#cfc7b2;color:#1b1a17;font:400 18px/1.45 "Courier Prime",monospace;overflow-x:clip}
+.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+main{position:relative;overflow:hidden;padding:0 4vw 130px}
+h1{position:relative;font:400 clamp(110px,27vw,410px)/.72 "Anton",sans-serif;letter-spacing:-.04em;filter:url(#e);margin:.16em 0 0 -.02em;white-space:nowrap}h1 span{display:inline-block}h1 span:nth-child(2){font-family:"Special Elite";font-size:1.05em;translate:0 .12em;color:#8a3a1c}h1 span:nth-child(4){font-family:"Old Standard TT";font-size:.8em;rotate:7deg}h1 span:nth-child(5){scale:1 1.2;color:#5c6144}
+.o{font:400 clamp(30px,6vw,88px)/.9 "Special Elite";margin:-.2em 0 0 22vw;position:relative;color:#1b1a17}
+.g{display:grid;grid-template-columns:1.7fr 1fr .8fr;gap:22px;margin-top:70px;align-items:start}
+.g>div:nth-child(1){font-size:clamp(22px,2.6vw,34px);line-height:1.2}.g>div:nth-child(2){background:#1b1a17;color:#cfc7b2;padding:26px;margin-top:-50px;rotate:-1.6deg}.g>div:nth-child(3){margin-top:80px;font-size:16px}
+.g a{color:inherit;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g>div{margin-top:0!important}}
+</style>
+</head>
+<body>
+<main><svg class="bg" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="e" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="5" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 7.5" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="c"/><feDisplacementMap in="c" in2="n" scale="12"/></filter><filter id="st"><feTurbulence type="fractalNoise" baseFrequency=".004 .008" numOctaves="5" seed="3"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .25 0 0 0 0 .12 0 0 0 5 -2.5"/></filter><filter id="s2"><feTurbulence type="fractalNoise" baseFrequency=".6 .008" numOctaves="3" seed="6"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .12 0 0 0 0 .11 0 0 0 7 -4.3"/></filter></defs><rect width="100%" height="100%" filter="url(#st)" opacity=".5"/><rect width="100%" height="100%" filter="url(#s2)" opacity=".6"/></svg><h1 aria-label="Dregs"><span>D</span><span>r</span><span>E</span><span>g</span><span>S</span></h1><p class="o">nobody's favourite band</p><section class="g"><div><p>They recorded it in a car wash in November with the water on. You can hear it. Side B is mostly the water.</p></div><div><p><b>Out 3 February</b></p><p>Tape, 200 copies<br>Record, 500 copies<br>Nothing else</p><br><p><a href="#">Write to order one</a></p></div><div><p>Playing the Legion Hall on the 9th. No support band. They fell out with them.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skeuomorphism web design example</title>
+<meta name="description" content="The screen pretends to be a real object you already know how to use.">
+<style>
+@font-face{font-family:"Libre Franklin";src:url(../../assets/fonts/libre-franklin-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(../../assets/fonts/libre-franklin-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Berkshire Swash";src:url(../../assets/fonts/berkshire-swash-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Skeuomorphism */
+body{background:radial-gradient(circle at 50% 0,#7d8b86,#3c4643);min-height:100vh;color:#f3e6c4;font:400 17px/1.55 "Libre Franklin",sans-serif;padding:5vh 16px 110px}
+.radio{max-width:980px;margin:auto;border-radius:34px;padding:26px;background:repeating-linear-gradient(93deg,#0000 0 9px,#2a120640 10px 11px,#0000 12px 23px),repeating-linear-gradient(88deg,#7a4a28,#5a341c 40px,#6d4022 70px,#4e2b15 110px);box-shadow:inset 0 3px 2px #d9a06a99,inset 0 -8px 14px #0009,0 40px 60px #000a,0 6px 8px #0008}
+.in{border-radius:14px;display:grid;grid-template-columns:1fr 1.25fr;background:linear-gradient(#e4e1da,#b7b3aa);box-shadow:inset 0 2px 1px #fff,0 0 0 3px #2c170a,0 2px 0 4px #a56f41;overflow:hidden}
+.cl{min-height:330px;background:radial-gradient(#2b1c10 28%,#0000 30%) 0 0/7px 7px,radial-gradient(#6e5330 28%,#0000 30%) 3.5px 3.5px/7px 7px,#a4824f;box-shadow:inset 0 8px 18px #000a}
+.pl{padding:26px;color:#3b352b;text-align:center}
+.dial{height:130px;border-radius:12px;position:relative;background:radial-gradient(ellipse at 50% 120%,#ffd98a,#f3e6c4 60%,#d8c391);box-shadow:inset 0 4px 10px #0009,0 1px 0 #fff;overflow:hidden;color:#4a3115}
+.dial::after{content:"";position:absolute;inset:0;background:linear-gradient(170deg,#fff9 0 32%,#fff0 33%)}
+.dial svg{width:100%;height:100%}.nd{position:absolute;top:8px;bottom:8px;width:3px;background:#b3261e;left:42%;box-shadow:2px 2px 3px #0006}
+h1{font:700 26px/1.1 "Berkshire Swash",serif;color:#5b4a2c;text-shadow:0 1px 0 #fff;margin:18px 0 16px}
+.kn{display:flex;justify-content:space-around}.kn label{font-size:14px;font-weight:600;text-shadow:0 1px 0 #fff}
+.k{width:96px;height:96px;border-radius:50%;margin:0 auto 10px;position:relative;touch-action:none;cursor:grab;background:repeating-conic-gradient(#8a6529 0 5deg,#e3bb71 5deg 10deg);box-shadow:0 10px 14px #0007,0 2px 2px #0008;display:grid;place-items:center}
+.k i{width:70px;height:70px;border-radius:50%;background:conic-gradient(#f4ecd8,#a39c8c,#f4ecd8,#a39c8c,#f4ecd8);box-shadow:inset 0 2px 2px #fff,0 2px 3px #0008;position:relative}.k i::after{content:"";position:absolute;left:33px;top:6px;width:4px;height:18px;border-radius:2px;background:#b3261e}
+.k input{position:absolute;inset:0;opacity:0;cursor:grab;width:100%;height:100%;margin:0}.k:focus-within{outline:3px solid #fff}
+.tag{max-width:640px;margin:56px auto 0;padding:34px;background:#6b3f22;border-radius:16px;outline:2px dashed #d9b27c;outline-offset:-12px;box-shadow:0 12px 20px #0007,inset 0 1px 0 #c98f5b;text-shadow:0 -1px 0 #0009}.tag h2{font:400 28px "Berkshire Swash",serif;margin-bottom:8px}
+@media(max-width:700px){.in{grid-template-columns:1fr}.cl{min-height:150px}.radio{padding:16px}.k{width:88px;height:88px}}
+</style>
+</head>
+<body>
+<main><div class="radio"><div class="in"><div class="cl"></div><div class="pl"><div class="dial"><svg viewBox="0 0 400 130"><path d="M20 70h360" stroke="#4a3115" stroke-width="2"/><path d="M20 70h360" stroke="#4a3115" stroke-width="16" stroke-dasharray="2 10"/><g font-family="Libre Franklin" font-size="17" font-weight="600" fill="#4a3115" text-anchor="middle"><text x="40" y="40">88</text><text x="120" y="40">92</text><text x="200" y="40">96</text><text x="280" y="40">102</text><text x="360" y="40">108</text><text x="90" y="112">Oslo</text><text x="210" y="112">Trieste</text><text x="320" y="112">Porto</text></g></svg><span class="nd"></span></div><h1>Kestrel Table Radio</h1><div class="kn"><label><span class="k"><i></i><input type="range" min="0" max="100" value="42" id="t"></span>Tuning</label><label><span class="k"><i></i><input type="range" min="0" max="100" value="60"></span>Volume</label></div></div></div></div>
+<section class="tag"><h2>Built to be repaired</h2><p>Turn the tuning knob and find a station. The real one ships with a walnut case, a spare fuse and a paper manual that explains every part.</p></section></main>
+<script>document.querySelectorAll('.k input').forEach(i=>{const f=()=>{i.previousElementSibling.style.transform='rotate('+(i.value*2.7-135)+'deg)';if(i.id=='t')document.querySelector('.nd').style.left=5+i.value*.9+'%'};i.oninput=f;f()})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

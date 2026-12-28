@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Risograph Print web design example</title>
+<meta name="description" content="Two or three bright inks, printed slightly out of line.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Bagel Fat One";src:url(../../assets/fonts/bagel-fat-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Risograph Print */
+body{background:#f8f6ee;color:#004b50;font:500 18px/1.5 "Work Sans",sans-serif}
+.h{position:relative}.h svg{display:block;width:100%;min-height:560px;max-height:92vh}.h svg g{mix-blend-mode:multiply}
+h1{position:absolute;left:4vw;top:3vw;font:400 clamp(64px,13vw,210px)/.84 "Bagel Fat One",sans-serif;color:#00838a;mix-blend-mode:multiply}h1::before{content:attr(data-t);white-space:pre;position:absolute;left:.035em;top:.03em;color:#ff48b0;mix-blend-mode:multiply}
+.g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;padding:44px 4vw 130px}.g h2{font:400 34px/1 "Bagel Fat One";color:#00757b;text-shadow:3px 2px 0 #ff48b080;margin-bottom:10px}.g p:first-child{font-size:24px;line-height:1.35}
+.g a{display:inline-block;margin-top:18px;background:#ff48b0;color:#00292c;font-weight:700;text-decoration:none;padding:14px 24px;box-shadow:5px 4px 0 #00838a}
+@media(max-width:760px){.g{grid-template-columns:1fr}.h svg{width:auto;height:560px;max-width:none;margin-left:-260px}.h{overflow:hidden}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Two swimmers and a huge sun, printed in pink and teal"><defs><filter id="gr" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 4.6"/><feComposite in="SourceGraphic" operator="in"/></filter><pattern id="ht" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="6.5" cy="6.5" r="4" fill="#ff48b0"/></pattern></defs><g filter="url(#gr)" fill="#ffe800"><circle cx="800" cy="240" r="200"/><path d="M0 560q300-40 600 0t600-10v90H0z"/></g><g filter="url(#gr)" fill="#ff48b0"><path d="M640 160a200 200 0 1 0 330 6q-160 90-330-6z"/><path d="M420 470q40-80 90-70t80 90zM880 520q36-70 80-60t70 80z"/><circle cx="470" cy="368" r="38"/><circle cx="930" cy="424" r="34"/></g><path d="M0 460h1200v180H0z" fill="url(#ht)" style="mix-blend-mode:multiply"/><g filter="url(#gr)" fill="#00838a"><path d="M0 470q100-44 200 0t200 0 200 0 200 0 200 0 200 0v60q-100 44-200 0t-200 0-200 0-200 0-200 0-200 0zM0 580q100-40 200 0t200 0 200 0 200 0 200 0 200 0v60H0z"/><path d="M432 364q-4-46 42-44t42 50q-40-22-84-6zM898 420q-4-40 36-40t38 44q-36-18-74-4z"/><path d="M150 330q30-34 60 0 30-34 60 0-30-14-60 10-30-24-60-10zM280 262q22-26 44 0 22-26 44 0-22-10-44 8-22-18-44-8z"/></g></svg><h1 data-t="Cold&#10;water club">Cold<br>water club</h1></section><section class="g"><p>We meet at the slipway on Sundays at eight. We go in, we scream, and we have cake.</p><div><h2>What to bring</h2><p>A towel, a hat and socks you can put on with numb fingers.</p></div><div><h2>First time?</h2><p>Two minutes is plenty. Somebody will stay next to you.</p><a href="#">Come on Sunday</a></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

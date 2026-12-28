@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FUI and HUD web design example</title>
+<meta name="description" content="The film-prop interface: thin lines, live numbers and one clear target.">
+<style>
+@font-face{font-family:"Share Tech Mono";src:url(../../assets/fonts/share-tech-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* FUI and HUD */
+body{background:radial-gradient(circle at 50% 45%,#1b352e,#10201c 60%,#091310);color:#b6f5d0;font:400 15px/1.45 "Share Tech Mono",monospace;overflow-x:clip}
+.s{height:max(100vh,620px);position:relative;overflow:hidden;touch-action:pan-y}
+#v{position:absolute;inset:0;width:100%;height:100%}
+.c{position:absolute;padding:16px 22px;max-width:300px}.c b{display:block;font-weight:400;font-size:44px;line-height:1}.c span{color:#8cc7ab}
+.a{left:2vw;top:2vh;border-left:2px solid;border-top:2px solid}.b{right:2vw;top:2vh;text-align:right;border-right:2px solid;border-top:2px solid}.d{left:2vw;bottom:80px;border-left:2px solid;border-bottom:2px solid}.e{right:2vw;bottom:80px;text-align:right;border-right:2px solid;border-bottom:2px solid}
+h1{font-weight:400;font-size:22px}
+.fb{height:9px;background:#24443a;margin-top:8px;width:200px}.fb i{display:block;height:100%;width:62%;background:#b6f5d0}
+.w{color:#ff8a3c!important}
+.x{padding:70px 6vw 130px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}.x h2{font-weight:400;font-size:24px}.x p{color:#a5d8bf}
+@media(max-width:700px){.c{padding:10px 12px;max-width:46vw}.c b{font-size:30px}.fb{width:110px}h1{font-size:17px}}
+</style>
+</head>
+<body>
+<main><section class="s" id="s"><svg id="v" viewBox="-600 -400 1200 800" preserveAspectRatio="xMidYMid slice" aria-label="Docking view. Move the pointer to steer."><g id="st" fill="#b6f5d0"></g><g id="port" fill="none" stroke="#5f9a80" stroke-width="3"><circle r="120" fill="#17302a"/><circle r="96"/><circle r="46" fill="#0b1714"/><path d="M-120 0h-90M120 0h90M0-120v-60M0 120v60M-210-40h-160v80h160zM210-40h160v80H210zM-330-40v80M-290-40v80M-250-40v80M330-40v80M290-40v80M250-40v80"/><path d="M-68-68l24 24M68-68l-24 24M-68 68l24-24M68 68l-24-24"/></g><g fill="none" stroke="#b6f5d0"><circle r="190" stroke-width="1"/><circle r="206" stroke-width="12" stroke-dasharray="2 16.57" opacity=".7"/><path d="M-60 0h-34M60 0h34M0-60v-34M0 60v34" stroke-width="3"/><path id="ro" d="M-250 0h50M200 0h50M-250 0v14M250 0v14" stroke-width="3"/></g><path id="ln" stroke-width="2" stroke-dasharray="6 6"/><circle id="mk" r="9" fill="none" stroke-width="3"/></svg><div class="c a"><h1>Tern 3, docking</h1><span>Harbour station, port B</span></div><div class="c b"><b id="ds">84.0 m</b><span>to port, closing 0.4 m/s</span></div><div class="c d"><span>Thruster fuel</span><div class="fb"><i></i></div><p>Enough for two more tries</p></div><div class="c e"><b id="of">0.0</b><span id="ms">metres off centre</span></div></section><section class="x"><div><h2>Learn to dock before you leave</h2><p>Tern is a free simulator used by three flying schools. Steer with your pointer and keep the marker inside the ring.</p></div><div><h2>Real numbers</h2><p>Mass, thrust and delay come from an actual cargo craft.</p></div><div><h2>No explosions</h2><p>If you miss, you drift past, and control sighs at you.</p></div></section></main>
+<script>let h='';for(let i=0;i<90;i++)h+=`<circle cx="${(i*397%1200)-600}" cy="${(i*251%800)-400}" r="${i%7?1.1:2.2}"/>`;st.innerHTML=h;let px=70,py=-46,tx=px,ty=py,d=84,T=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;s.onpointermove=e=>{const r=s.getBoundingClientRect(),k=Math.max(r.width/1200,r.height/800);tx=-(e.clientX-r.width/2)/k*.4;ty=-(e.clientY-r.top-r.height/2)/k*.4};const F=()=>{T++;px+=(tx-px)*.025;py+=(ty-py)*.025;d-=.007;if(d<20)d=84;const k=.75+(84-d)/90;port.setAttribute('transform',`translate(${px} ${py}) scale(${k})`);st.setAttribute('transform',`translate(${px*.3} ${py*.3})`);ro.setAttribute('transform',`rotate(${px/12})`);const o=Math.hypot(px,py)/20,c=o>2.5?'#ff8a3c':'#b6f5d0';mk.setAttribute('cx',px);mk.setAttribute('cy',py);mk.setAttribute('stroke',c);ln.setAttribute('d',`M0 0L${px} ${py}`);ln.setAttribute('stroke',c);if(T%6==1){ds.textContent=d.toFixed(1)+' m';of.textContent=o.toFixed(1);of.className=o>2.5?'w':'';ms.textContent=o>2.5?'metres off, correct now':'metres off centre'}if(!still)requestAnimationFrame(F)};F()</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

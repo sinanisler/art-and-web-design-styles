@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Papel Picado web design example</title>
+<meta name="description" content="Strings of cut tissue paper that throw their patterns onto the wall.">
+<style>
+@font-face{font-family:"Outfit";src:url(../../assets/fonts/outfit-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Chicle";src:url(../../assets/fonts/chicle-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Papel Picado */
+main{overflow:hidden}
+body{background:#fff3cf;color:#3b1450;font:500 19px/1.55 "Outfit",sans-serif;overflow-x:clip}
+.r{position:relative;display:flex;justify-content:center;gap:6px;width:max(108vw,1000px);margin-left:50%;transform:translateX(-50%)}.r::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:#3b1450}
+.r svg{flex:1;min-width:0;transform-origin:50% 0;animation:s 4s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.7s);filter:drop-shadow(7px 12px 0 #3b145022)}@keyframes s{from{transform:rotate(-1.6deg) skewX(-1deg)}to{transform:rotate(1.6deg) skewX(1.5deg)}}
+.r.two{margin-top:-60px;opacity:.93}
+.hh{max-width:1080px;margin:-34px auto 0;padding:0 20px;position:relative}.hh svg{width:100%;display:block;filter:drop-shadow(9px 15px 0 #3b145026);overflow:visible}
+.i{max-width:1040px;margin:30px auto 0;padding:0 22px 60px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}.i p:first-child{font-size:25px;line-height:1.35}.i h2{font:400 30px/1 "Chicle";color:#b30d63;margin-bottom:4px}.i a{display:inline-block;margin-top:14px;background:#d9127a;color:#fff;font-weight:700;padding:14px 26px;text-decoration:none;clip-path:polygon(0 0,100% 0,100% 80%,90% 100%,80% 80%,70% 100%,60% 80%,50% 100%,40% 80%,30% 100%,20% 80%,10% 100%,0 80%);padding-bottom:26px}
+footer{height:100px}
+@media(max-width:760px){.i{grid-template-columns:1fr}.r{width:760px}.hh{padding:0;width:100vw}}
+</style>
+</head>
+<body>
+<main><div class="r" id="a" aria-hidden="true"></div><div class="r two" id="b" aria-hidden="true"></div><div class="hh"><h1 aria-label="Come eat with us" style="font-size:0"><svg viewBox="0 0 1000 330" aria-hidden="true"><defs><mask id="m"><path id="fr" fill="#fff"/><text x="500" y="196" text-anchor="middle" font-family="Chicle" font-size="168" textLength="850" fill="#000">Come eat with us</text><g id="ho" fill="#000"></g></mask></defs><path d="M0 0h1000v330H0z" fill="#d9127a" mask="url(#m)"/></svg></h1></div><section class="i"><p>Every last Sunday, the whole street puts its tables together. There is mole, there is a band, and there is always one chair too few.</p><div><h2>Bring</h2><p>A dish, a plate and a cousin.</p></div><div><h2>From two o'clock</h2><p>Until the candles are gone.</p><a href="#">Add my name to the table</a></div></section></main><footer></footer>
+<script>const K=['#d9127a','#ff9d0a','#00a7a5','#6a2c9c','#e8402a','#3f9b3a'];const fl=(x,y,r,n=8)=>{let s=`<circle cx="${x}" cy="${y}" r="${r*.28}"/>`;for(let i=0;i<n;i++)s+=`<ellipse cx="${x}" cy="${y-r*.68}" rx="${r*.19}" ry="${r*.33}" transform="rotate(${i*360/n} ${x} ${y})"/>`;return s},edge=(w,h,n)=>{let p=`M0 0H${w}V${h-w/n/2}`;for(let i=0;i<n;i++)p+=`a${w/n/2} ${w/n/2} 0 0 1 ${-w/n} 0`;return p+'z'};const bird='<path d="M58 118c10-26 40-30 54-10l22-14-8 24c4 30-24 44-48 34l-26 20 6-28c-8-6-6-18 0-26z"/><path d="M66 90q10-26 34-30-4 22-20 32z"/>',heart='<path d="M100 172C40 130 46 84 74 84c16 0 24 12 26 20 2-8 10-20 26-20 28 0 34 46-26 88z"/>',sun=fl(100,118,56,12);const P=(i,c)=>{let h='';const mo=[fl(100,118,54),bird,heart,sun][i%4];for(let k=0;k<8;k++)h+=`<circle cx="${14+k*24.6}" cy="22" r="6"/><path d="M${14+k*24.6} 36l6 9-6 9-6-9z"/><path d="M${14+k*24.6-7} 196h14l-7 16z"/>`;for(const y of[80,118,156])for(const x of[20,180])h+=fl(x,y,14,6);return`<svg viewBox="0 0 200 250" style="--i:${i}"><mask id="k${c}${i}"><path d="${edge(200,250,8)}" fill="#fff"/><g fill="#000">${h+mo}</g></mask><path d="M0 0h200v250H0z" fill="${K[(i+c*2)%6]}" mask="url(#k${c}${i})"/></svg>`};a.innerHTML=[...Array(8)].map((_,i)=>P(i,0)).join('');b.innerHTML=[...Array(7)].map((_,i)=>P(i+1,1)).join('');fr.setAttribute('d',edge(1000,330,24));let q='';for(let i=0;i<24;i++)q+=`<circle cx="${21+i*41.7}" cy="20" r="8"/><path d="M${21+i*41.7-9} 272h18l-9 24z"/>`;for(let i=0;i<12;i++)q+=fl(42+i*83.3,240,20,8);ho.innerHTML=q</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

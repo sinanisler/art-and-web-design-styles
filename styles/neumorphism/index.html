@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neumorphism web design example</title>
+<meta name="description" content="Controls pushed out of, or pressed into, one soft surface.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Neumorphism */
+body{background:#e3e8ef;color:#37445a;font:500 16px/1.5 "Nunito",sans-serif;min-height:100vh;padding:5vh 20px 110px}
+.w{max-width:1040px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.up{box-shadow:12px 12px 26px #b7c0ce,-12px -12px 26px #fff}.in{box-shadow:inset 7px 7px 14px #b7c0ce,inset -7px -7px 14px #fff}
+.d{border-radius:44px;padding:40px;text-align:center}
+.o{width:min(300px,68vw);aspect-ratio:1;border-radius:50%;margin:0 auto 30px;display:grid;place-items:center;position:relative}
+.o svg{position:absolute;inset:14px}.o .c{width:62%;aspect-ratio:1;border-radius:50%;display:grid;place-content:center}.c b{font-size:60px;font-weight:300;line-height:1}
+.pm{display:flex;justify-content:center;gap:26px}button{border:0;background:#e3e8ef;cursor:pointer;border-radius:50%;width:64px;height:64px;font-size:28px;line-height:1}button:active,button[aria-pressed=true]{box-shadow:inset 6px 6px 12px #b7c0ce,inset -6px -6px 12px #fff}
+h1{font-size:clamp(36px,5vw,60px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:18px}
+.r{display:grid;gap:22px;margin-top:34px}.r button{width:100%;height:auto;border-radius:22px;padding:20px 24px;font-size:17px;display:flex;justify-content:space-between;font-weight:700}.r button span{font-weight:600}.r [aria-pressed=true] span{color:#b53a08}
+@media(max-width:800px){.w{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="w"><section class="d up"><div class="o up"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="86" fill="none" stroke="#cfd6e1" stroke-width="7"/><circle id="a" cx="100" cy="100" r="86" fill="none" stroke="#d9480f" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="55 100" transform="rotate(-90 100 100)"/></svg><div class="c in"><b id="n">21°</b>Living room</div></div><div class="pm"><button class="up" aria-label="Cooler">−</button><button class="up" aria-label="Warmer">+</button></div></section>
+<section><h1>Warm where you are, off where you are not</h1><p>Ember learns which rooms you use and heats only those. Press a room to switch it.</p><div class="r"><button class="up" aria-pressed="true">Living room <span>On</span></button><button class="up" aria-pressed="false">Bedroom <span>Off</span></button><button class="up" aria-pressed="false">Study <span>Off</span></button></div></section></main>
+<script>let t=21;const u=()=>{n.textContent=t+'°';a.setAttribute('stroke-dasharray',(t-10)*5+' 100')};document.querySelectorAll('.pm button').forEach((b,i)=>b.onclick=()=>{t=Math.max(12,Math.min(28,t+(i?1:-1)));u()});document.querySelectorAll('.r button').forEach(b=>b.onclick=()=>{const o=b.getAttribute('aria-pressed')!='true';b.setAttribute('aria-pressed',o);b.querySelector('span').textContent=o?'On':'Off'})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinetic Typography web design example</title>
+<meta name="description" content="Words that act out what they mean.">
+<style>
+@font-face{font-family:"Unbounded";src:url(../../assets/fonts/unbounded-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Kinetic Typography */
+body{background:#1b1bff;color:#fff;font:600 20px/1.4 "Unbounded",sans-serif;overflow-x:clip}
+.m{overflow:hidden;white-space:nowrap;font-weight:900;font-size:clamp(70px,15vw,230px);line-height:1.02;letter-spacing:-.05em;display:flex}
+.m span{animation:l 22s linear infinite;padding-right:.3em}.m.r{background:#ff4fa3;color:#1b1bff}.m.r span{animation-direction:reverse}.m.o{color:#1b1bff;background:#fff}
+@keyframes l{to{transform:translateX(-100%)}}
+.c{padding:10vh 5vw;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.j{font-size:clamp(64px,13vw,200px);font-weight:900;line-height:1;display:flex}.j i{font-style:normal;animation:j 1.6s cubic-bezier(.3,0,.3,1) infinite;animation-delay:calc(var(--i)*.09s)}@keyframes j{0%,55%,100%{transform:none}10%{transform:scale(1.15,.7) translateY(18%)}30%{transform:scale(.9,1.15) translateY(-38%)}}
+.c p{font-weight:400;font-size:18px;line-height:1.6}.c a{display:inline-block;margin-top:20px;background:#fff;color:#1b1bff;text-decoration:none;padding:16px 24px;font-size:16px}
+.sp{width:min(320px,70vw);animation:s 14s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+footer{padding:0 5vw 120px}
+@media(max-width:760px){.c{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><h1 style="font:inherit"><div class="m"><span>MOVE THE FLOOR</span><span aria-hidden="true">MOVE THE FLOOR</span></div><div class="m r" aria-hidden="true"><span>THREE NIGHTS</span><span>THREE NIGHTS</span></div><div class="m o" aria-hidden="true"><span>NO SITTING</span><span>NO SITTING</span></div></h1><section class="c"><div class="j" aria-label="Jump"><i style="--i:0">J</i><i style="--i:1">u</i><i style="--i:2">m</i><i style="--i:3">p</i></div><div><p>A dance festival in an old tram depot. Twelve teachers, one sprung floor, no mirrors.</p><a href="#d">Choose your nights</a></div></section><section class="c" id="d"><div><p>Friday is for beginners. Saturday is for people who said they were beginners on Friday. Sunday is for whoever can still stand.</p></div><svg class="sp" viewBox="0 0 300 300" aria-label="Spin spin spin spin"><path id="k" d="M150 40a110 110 0 1 1-.1 0" fill="#ff4fa3"/><text font-size="50" font-weight="900" fill="#fff"><textPath href="#k" textLength="680">SPIN SPIN SPIN SPIN </textPath></text></svg></section></main><footer>6 to 8 March, Depot 3</footer>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

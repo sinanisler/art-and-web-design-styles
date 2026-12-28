@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data-Dense Utility web design example</title>
+<meta name="description" content="Everything an expert needs on one screen, with no scrolling and no decoration.">
+<style>
+@font-face{font-family:"IBM Plex Sans Condensed";src:url(../../assets/fonts/ibm-plex-sans-condensed-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Sans Condensed";src:url(../../assets/fonts/ibm-plex-sans-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Data-Dense Utility */
+body{background:#fff;color:#111827;font:400 12.5px/1.3 "IBM Plex Sans Condensed",sans-serif;font-variant-numeric:tabular-nums;padding-bottom:70px}
+header{display:flex;flex-wrap:wrap;gap:6px 26px;padding:7px 12px;background:#111827;color:#fff}header h1{font-size:14px;margin-right:auto}
+.g{display:grid;grid-template-columns:1fr 300px;border-top:1px solid #111827}.g>*{min-width:0}
+.s{overflow:auto}table{border-collapse:collapse;width:100%;min-width:760px}th{position:sticky;top:0;background:#f2f4f7;text-align:left;padding:0;border-bottom:1px solid #111827}th button{all:unset;cursor:pointer;padding:5px 8px;display:block;font-weight:700}th button:focus-visible{outline:2px solid #175cd3}td{padding:4px 8px;border-bottom:1px solid #e4e7ec;white-space:nowrap;height:24px}tr:hover td{background:#fff6d6}
+.n,.n button{text-align:right}.l{color:#b42318;font-weight:700}.e{color:#175cd3;font-weight:700}td svg{width:80px;height:16px;display:block}
+aside{border-left:1px solid #111827}aside section{border-bottom:1px solid #111827;padding:8px 10px}h2{font-size:12.5px;margin-bottom:6px}aside li{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px dotted #c9ced6}
+.m{display:grid;grid-template-columns:repeat(8,1fr);gap:2px}.m i{font-style:normal;text-align:center;padding:5px 0;background:#f2f4f7;border:1px solid #c9ced6}.m .o{background:#111827;color:#fff}.m .x{background:#b42318;color:#fff}
+@media(max-width:800px){.g{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid #111827}}
+</style>
+</head>
+<body>
+<header><h1>Yard control, Hall 4</h1><span>In yard 61</span><span>At dock 18 of 24</span><span>Late 5</span><span id="ck"></span></header><main class="g"><div class="s"><table><thead><tr><th><button>Truck</button></th><th><button>Carrier</button></th><th><button>From</button></th><th><button>Gate</button></th><th class="n"><button>Pallets</button></th><th class="n"><button>Planned</button></th><th class="n"><button>Diff min</button></th><th>Last 8 trips</th><th><button>State</button></th></tr></thead><tbody id="tb"></tbody></table></div><aside><section><h2>Gates</h2><div class="m" id="gt"></div></section><section><h2>Next at the barrier</h2><ul><li><span>KL 2207</span><span>gate 11</span></li><li><span>BR 5190</span><span>gate 3</span></li><li><span>KL 2214</span><span>waits, no gate</span></li></ul></section><section><h2>Log</h2><ul><li><span>Gate 7 door stuck, fixed</span><span>10:51</span></li><li><span>NV 1183 seal checked</span><span>10:47</span></li><li><span>Shift B on duty</span><span>10:30</span></li><li><span>TR 9020 sent to gate 19</span><span>10:22</span></li><li><span>Gate 14 closed for cleaning</span><span>10:05</span></li></ul></section></aside></main>
+<script>let z=7;const r=n=>(z=(z*16807)%2147483647)%n,C=['Kolmar','Brandt','Nordvik','Tramo'],F=['Gdansk','Lyon','Izmir','Bilbao','Graz','Malmo'],S=['Unloading','Docked','Waiting','Cleared'];let D=[...Array(30)].map((_,i)=>{const d=r(9)<2?12+r(40):r(12)-7;return[['KL','BR','NV','TR'][r(4)]+' '+(1000+r(8999)),C[r(4)],F[r(6)],1+r(24),8+r(26),String(8+(i>>2)).padStart(2,0)+':'+String(r(4)*15).padStart(2,0),d,[...Array(8)].map(()=>r(14)+1),S[r(4)]]});const P=()=>tb.innerHTML=D.map(d=>`<tr><td><b>${d[0]}</b><td>${d[1]}<td>${d[2]}<td>${d[3]}<td class=n>${d[4]}<td class=n>${d[5]}<td class="n ${d[6]>9?'l':d[6]<-3?'e':''}">${d[6]>9?'▲ ':d[6]<-3?'▼ ':''}${d[6]>0?'+':''}${d[6]}<td><svg viewBox="0 0 80 16"><polyline points="${d[7].map((v,i)=>i*11+1+','+(16-v)).join(' ')}" fill="none" stroke="#111827"/></svg><td>${d[8]}`).join('');P();document.querySelectorAll('th button').forEach((b,i)=>{let a=1;const k=i;b.onclick=()=>{D.sort((x,y)=>(x[k]>y[k]?1:-1)*a);a=-a;P()}});gt.innerHTML=[...Array(24)].map((_,i)=>`<i class="${i==13?'x':r(4)?'o':''}">${i+1}</i>`).join('');ck.textContent=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

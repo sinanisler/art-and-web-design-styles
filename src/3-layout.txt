@@ -1,0 +1,130 @@
+@@ swiss | Swiss International Style | Layout and type | 1950s Zurich and Basel | 1955 | https://en.wikipedia.org/wiki/International_Typographic_Style
+d: A strict grid, one sans-serif, and asymmetry doing the talking.
+t: Mathematical column grid that everything obeys; Flush-left, ragged-right sans-serif; Large asymmetric empty areas; One bold geometric image, often diagonal
+u: Institutions, transport, architecture, events
+x: Centred headlines; Several typefaces; Drawing grid lines instead of using the grid
+c: Red #e30613, White #ffffff, Black #000000
+p: Set up a twelve-column grid and let every edge land on it. Use one neutral grotesque in two weights, flush left, with a jump in size of at least one to eight. Let a single geometric composition of concentric arcs, cropped by the page, represent the subject. Red, white and black only. Keep a third of the page empty and place the text low or to one side so that the tension comes from position.
+%% css
+body{background:#e30613;color:#fff;font:500 17px/1.35 "Inter",sans-serif}
+.p{position:relative;min-height:100vh;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto 1fr auto;gap:0 20px;padding:24px;overflow:hidden}
+.p svg{position:absolute;right:0;top:0;height:100%;width:75%}
+.p>*:not(svg){position:relative}
+h1{grid-column:1/12;font-weight:700;font-size:clamp(56px,13.6vw,220px);line-height:.82;letter-spacing:-.065em;align-self:end;margin-left:-.05em}
+.a{grid-column:1/4}.b{grid-column:4/7}.c{grid-column:1/4;margin-top:28px}.d{grid-column:4/8;margin-top:28px}
+.w{background:#fff;color:#000;display:grid;grid-template-columns:repeat(12,1fr);gap:0 20px;padding:96px 24px 150px}
+.w h2{grid-column:1/4;font-size:17px;font-weight:700}.w dl{grid-column:4/13;display:grid;grid-template-columns:1fr 2fr 3fr;row-gap:0}.w dt,.w dd{padding:12px 0 34px}.w dt{font-weight:700;font-size:34px;letter-spacing:-.04em;line-height:1}
+@media(max-width:700px){.p svg{width:100%;top:100px;height:80%}.a,.c{grid-column:1/7}.b,.d{grid-column:7/13}.w h2,.w dl{grid-column:1/-1}.w dl{grid-template-columns:1fr 2fr;margin-top:24px}.w dd+dd{grid-column:2;padding-top:0;margin-top:-26px}}
+%% html
+<main><section class="p"><svg viewBox="0 0 800 800" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><g fill="none" stroke="#000"><path d="M800 60A300 300 0 0 0 500 360" stroke-width="16"/><path d="M800 110A250 250 0 0 0 550 360" stroke-width="30"/></g><g fill="none" stroke="#fff"><path d="M800 -40A400 400 0 0 0 400 360" stroke-width="60"/><path d="M800 -190A550 550 0 0 0 250 360" stroke-width="110"/></g><circle cx="800" cy="360" r="190" fill="#000"/></svg><p class="a">Tonhalle<br>Winter season</p><p class="b">January to March<br>Tuesdays, 19:30</p><h1>string<br>quartet</h1><p class="c">Tickets at the door<br>from 18:30</p><p class="d">Four evenings with four players<br>and no conductor</p></section><section class="w"><h2>Programme</h2><dl><dt>13.1</dt><dd>Haydn</dd><dd>Op. 76, the six quartets, played in one evening with two pauses</dd><dt>27.1</dt><dd>Bartók</dd><dd>Quartets three and four</dd><dt>10.2</dt><dd>Beethoven</dd><dd>Op. 131, seven movements without a break</dd><dt>3.3</dt><dd>New work</dd><dd>First performances of three short pieces</dd></dl></section></main>
+
+@@ editorial | Editorial Magazine | Layout and type | 1930s magazines, on the web since the 2010s | 1934 | https://en.wikipedia.org/wiki/Magazine
+d: A web page art-directed like a magazine feature.
+t: Oversized high-contrast serif display; Uneven columns with captions in the margin; Drop cap and pull quote; One full-bleed picture that sets the mood
+u: Long reads, fashion, food, brand stories
+x: The same serif for everything; Cream paper with a terracotta accent; Symmetric rows of cards
+c: Oyster #e9ecea, Ink #14201f, Bottle green #0f4a42, Shell #c3c8bd
+p: Art-direct the feature, do not template it. Open with a full-bleed picture and a headline in an elegant high-contrast serif that overlaps it. Below, run text in a narrow column with a drop cap, push captions and facts into the margins and let one pull quote break across the columns. Pick a palette from the subject itself. The rhythm goes loud, quiet, loud.
+%% css
+body{background:#e9ecea;color:#14201f;font:400 19px/1.62 "Newsreader",serif}
+.o{position:relative;height:92vh;min-height:560px;overflow:hidden;background:#0f4a42}.o svg{position:absolute;inset:0;width:100%;height:100%}
+.o h1{position:absolute;left:4vw;bottom:.06em;font:400 clamp(98px,20vw,330px)/.8 "Bodoni Moda",serif;color:#e9ecea;letter-spacing:-.05em}
+.o p{position:absolute;right:4vw;top:32px;max-width:26ch;color:#fff;font-size:18px;line-height:1.4;text-align:right}
+.t{display:grid;grid-template-columns:1fr minmax(0,34em) 1fr;column-gap:4vw;padding:80px 4vw 120px}
+.t>*{grid-column:2}.t p:not(.m,.lead,.dc){text-indent:1.5em}
+.lead{font:italic 400 clamp(26px,3vw,40px)/1.25 "Bodoni Moda",serif;margin-bottom:48px;grid-column:1/3}
+.dc::first-letter{font:400 5.6em/.72 "Bodoni Moda",serif;float:left;padding:.08em .1em 0 0;color:#0f4a42}
+.m{grid-column:3;font-size:16px;line-height:1.45;border-top:1px solid;padding-top:10px;align-self:start}.ml{grid-column:1}
+blockquote{grid-column:1/4!important;font:400 clamp(40px,7.4vw,118px)/.98 "Bodoni Moda",serif;letter-spacing:-.035em;color:#0f4a42;padding:80px 0;text-indent:-.4em;padding-left:.4em}
+@media(max-width:820px){.t>*,.lead,.m,.ml{grid-column:1/-1}.m{margin:26px 0}}
+%% html
+<article><header class="o"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An opened oyster on dark green"><defs><radialGradient id="p"><stop stop-color="#fff"/><stop offset=".6" stop-color="#e8e2e0"/><stop offset="1" stop-color="#b59d9b"/></radialGradient><radialGradient id="q" cx=".4" cy=".4"><stop stop-color="#fdfaf6"/><stop offset=".55" stop-color="#d9dcd6"/><stop offset="1" stop-color="#8d9c97"/></radialGradient></defs><rect width="1200" height="800" fill="#0f4a42"/><g transform="translate(690 360) rotate(-18)"><path d="M-330 20C-320-150-150-240 60-215S370-90 350 40 190 230-30 225-335 170-330 20z" fill="#1c2f2c"/><path d="M-316 18C-300-135-140-222 60-198S352-84 332 36 178 212-30 208-320 158-316 18z" fill="#6f827c"/><path d="M-290 14C-272-110-126-196 58-174S318-74 300 34 160 186-28 182-292 134-290 14z" fill="url(#q)"/><path d="M-200 30C-190-60-70-130 60-110S230-30 200 50 90 140-30 130-210 110-200 30z" fill="#c3c8bd"/><path d="M-160 36C-140-30-40-84 60-70S180 0 150 56 40 110-40 100-176 92-160 36z" fill="#dfe0d5"/><circle cx="60" cy="0" r="36" fill="url(#p)"/><circle cx="48" cy="-12" r="9" fill="#fff"/></g></svg><p>For one family on the west coast, the working day begins when the sea goes out.</p><h1>Low tide</h1></header>
+<div class="t"><p class="lead">Words by Maren Holt. Drawn by the desk.</p><p class="dc">At four in the morning the beds appear, long grey rows like the backs of sleeping animals. Ines walks out in boots that were her father's. She has two hours and twenty minutes, and she counts them in baskets.</p><p class="m">An oyster filters around 200 litres of water a day. Ines says it tastes of whatever happened last week.</p><p>The work is turning. Every shell must be lifted and laid down again so that it grows deep instead of long. Nobody has built a machine that does it without breaking the lip.</p><blockquote>“The sea is not late. You are.”</blockquote><p>By seven the first row is under. She does not hurry. She has already chosen the last basket, and she carries it in front of her with both arms, as you would carry a child out of a car.</p><p class="m ml">Season: September to April. The old rule about months with an R still holds here.</p></div></article>
+
+@@ type-first | Type as Image | Layout and type | 2018 to now | 2018 | https://en.wikipedia.org/wiki/Typography
+d: No pictures at all. The letters are the picture.
+t: Letters filling the viewport edge to edge; Extreme width and weight changes in one word; Two colours; Letters that react to the pointer
+u: Studios, events, type foundries, launches
+x: Big type that says nothing; More than two typefaces; Unreadable text on phones
+c: Butter #f7e27c, Oxblood #5a0f1d
+p: Let words do the work of images. Fill each screen with one line of enormous type and use a variable font so the letters stretch from condensed to wide depending on where the pointer or the scroll is. Use two colours that swap from section to section. Small text is rare, set large enough to read easily and placed with intent. Every headline has to be worth its size.
+%% css
+body{background:#f7e27c;color:#5a0f1d;font:600 19px/1.4 "Archivo",sans-serif}
+section{min-height:100vh;padding:20px 2vw;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+section:nth-child(2){background:#5a0f1d;color:#f7e27c}
+.w{display:flex;width:100%;height:27vh;cursor:default}.w span{flex:var(--g,1) 1 0;min-width:0;transition:flex .35s;container-type:size;position:relative}.w svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.w svg text{font:900 100px "Archivo";fill:currentColor}
+.s{display:flex;justify-content:space-between;gap:30px;padding:8px 0}.s p{max-width:32ch}
+.l{font-weight:800;font-size:clamp(38px,8.6vw,150px);line-height:.88;letter-spacing:-.045em}.l span{display:block}.l span:nth-child(odd){font-stretch:62%}.l span:nth-child(even){font-stretch:125%;font-weight:300}
+section:last-child{padding-bottom:100px}
+%% html
+<main><section><div class="s"><p>Swell, a small bakery with one oven</p><p>Move across the letters</p></div><h1 aria-label="Bread rises slowly" style="font-size:0"><div class="w" data-w="BREAD"></div><div class="w" data-w="RISES"></div><div class="w" data-w="SLOWLY"></div></h1></section><section><div class="l"><span>Flour, water,</span><span>salt, time</span><span>and nobody</span><span>in a hurry</span></div><div class="s"><p>The dough rests for 36 hours. We bake at five and open at seven.</p></div></section><section><div class="l"><span>Sold out</span><span>by eleven,</span><span>every day</span></div><div class="s"><p>Text us before eight and we keep a loaf for you. <a href="tel:+000">+00 000 000</a></p></div></section></main>
+<script>document.querySelectorAll('.w').forEach(w=>{w.innerHTML=[...w.dataset.w].map(c=>`<span><svg viewBox="0 0 60 70" preserveAspectRatio="none" aria-hidden="true"><text x="30" y="69" text-anchor="middle" textLength="58" lengthAdjust="spacingAndGlyphs">${c}</text></svg></span>`).join('');const s=[...w.children],set=x=>{const r=w.getBoundingClientRect(),p=(x-r.left)/r.width*s.length-.5;s.forEach((e,i)=>e.style.setProperty('--g',(.45+2.8*Math.exp(-((i-p)**2)/.9)).toFixed(2)))};w.onpointermove=e=>set(e.clientX);const k=[...document.querySelectorAll('.w')].indexOf(w);s.forEach((e,i)=>e.style.setProperty('--g',(.5+2.4*Math.exp(-((i-[0.3,2,4.4][k])**2)/1.4)).toFixed(2)))})</script>
+
+@@ kinetic-type | Kinetic Typography | Layout and type | 1959 film titles, on the web since 2018 | 1959 | https://en.wikipedia.org/wiki/Kinetic_typography
+d: Words that act out what they mean.
+t: Text strips running in opposite directions; Motion that matches the word; Hard cuts instead of soft fades; High contrast, two or three colours
+u: Festivals, music, sport, campaigns
+x: Everything moving at once; Motion that never rests; Ignoring reduced-motion settings
+c: Ultramarine #1b1bff, Signal white #ffffff, Hot pink #ff4fa3
+p: Make the message move the way it sounds. Bands of heavy type slide in opposite directions, a word about jumping jumps letter by letter, and a word about spinning spins. Give each word one clear motion and leave calm blocks between them so the eye can rest. Work in ultramarine, white and one hot pink. When reduced motion is on, the still frame must be a good poster too.
+%% css
+body{background:#1b1bff;color:#fff;font:600 20px/1.4 "Unbounded",sans-serif;overflow-x:clip}
+.m{overflow:hidden;white-space:nowrap;font-weight:900;font-size:clamp(70px,15vw,230px);line-height:1.02;letter-spacing:-.05em;display:flex}
+.m span{animation:l 22s linear infinite;padding-right:.3em}.m.r{background:#ff4fa3;color:#1b1bff}.m.r span{animation-direction:reverse}.m.o{color:#1b1bff;background:#fff}
+@keyframes l{to{transform:translateX(-100%)}}
+.c{padding:10vh 5vw;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.j{font-size:clamp(64px,13vw,200px);font-weight:900;line-height:1;display:flex}.j i{font-style:normal;animation:j 1.6s cubic-bezier(.3,0,.3,1) infinite;animation-delay:calc(var(--i)*.09s)}@keyframes j{0%,55%,100%{transform:none}10%{transform:scale(1.15,.7) translateY(18%)}30%{transform:scale(.9,1.15) translateY(-38%)}}
+.c p{font-weight:400;font-size:18px;line-height:1.6}.c a{display:inline-block;margin-top:20px;background:#fff;color:#1b1bff;text-decoration:none;padding:16px 24px;font-size:16px}
+.sp{width:min(320px,70vw);animation:s 14s linear infinite}@keyframes s{to{transform:rotate(1turn)}}
+footer{padding:0 5vw 120px}
+@media(max-width:760px){.c{grid-template-columns:1fr}}
+%% html
+<main><h1 style="font:inherit"><div class="m"><span>MOVE THE FLOOR</span><span aria-hidden="true">MOVE THE FLOOR</span></div><div class="m r" aria-hidden="true"><span>THREE NIGHTS</span><span>THREE NIGHTS</span></div><div class="m o" aria-hidden="true"><span>NO SITTING</span><span>NO SITTING</span></div></h1><section class="c"><div class="j" aria-label="Jump"><i style="--i:0">J</i><i style="--i:1">u</i><i style="--i:2">m</i><i style="--i:3">p</i></div><div><p>A dance festival in an old tram depot. Twelve teachers, one sprung floor, no mirrors.</p><a href="#d">Choose your nights</a></div></section><section class="c" id="d"><div><p>Friday is for beginners. Saturday is for people who said they were beginners on Friday. Sunday is for whoever can still stand.</p></div><svg class="sp" viewBox="0 0 300 300" aria-label="Spin spin spin spin"><path id="k" d="M150 40a110 110 0 1 1-.1 0" fill="#ff4fa3"/><text font-size="50" font-weight="900" fill="#fff"><textPath href="#k" textLength="680">SPIN SPIN SPIN SPIN </textPath></text></svg></section></main><footer>6 to 8 March, Depot 3</footer>
+
+@@ split-screen | Split Screen | Layout and type | About 2013 to now | 2013 | https://en.wikipedia.org/wiki/Split_screen_(computing)
+d: Two equal worlds side by side, and the visitor picks one.
+t: Two full-height halves with opposite moods; Mirrored content on both sides; A divider the visitor can drag; Stacked halves on phones
+u: Two audiences, before and after, paired products
+x: Halves that do not relate; One side much weaker; Splitting without a real choice
+c: Day #ffd23f, Day ink #3a2500, Night #15193b, Night ink #c9d1ff
+p: Divide the viewport into two worlds that mirror each other exactly: the same headline position, the same illustration, the same button, but opposite moods. Day on the left, night on the right. The dividing line can be dragged so that one world takes space from the other and the artwork changes from one version to the other along the line. On phones the halves stack and stay equal.
+%% css
+body{background:#15193b;font:500 18px/1.5 "Jost",sans-serif}
+.s{position:relative;height:100vh;min-height:620px;overflow:hidden;--x:50%}
+.h{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:34px 5vw 100px}
+.d{background:#ffd23f;color:#3a2500;clip-path:inset(0 calc(100% - var(--x)) 0 0)}.n{background:#15193b;color:#c9d1ff;clip-path:inset(0 0 0 var(--x));align-items:flex-end;text-align:right}
+.h svg{position:absolute;left:0;top:0;width:100%;height:100%}.h>*:not(svg){position:relative}
+h1,h2{font-weight:600;font-size:clamp(44px,7.4vw,116px);line-height:.92;letter-spacing:-.035em;max-width:5.2em}
+.h p{max-width:27ch;margin-bottom:18px}.h a{display:inline-block;padding:14px 26px;text-decoration:none;font-weight:600;border:2px solid}
+.g{position:absolute;top:0;bottom:0;left:var(--x);width:44px;margin-left:-22px;cursor:ew-resize;touch-action:none;border:0;background:linear-gradient(90deg,#0000 20px,#fff 20px 24px,#0000 24px)}.g::after{content:"";position:absolute;left:0;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#fff}
+@media(max-width:700px){.s{height:auto;min-height:0;overflow:visible}.h{position:relative;clip-path:none;height:78vh;min-height:520px;padding-bottom:34px}.n{padding-bottom:100px}.g{display:none}.h svg circle{transform:scale(.66);transform-origin:600px 300px}}
+%% html
+<main class="s"><section class="h d"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="400" r="210" fill="#fff3bf"/><path d="M0 610q300-90 600-20t600-30v240H0z" fill="#f2a900"/><path d="M0 690q300-60 600 0t600-30v140H0z" fill="#d98a00"/></svg><h1>Wide awake</h1><div><p>Light roast from Huila. Tastes like orange peel and good news.</p><a href="#">Buy the morning bag</a></div></section><section class="h n"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff"><circle cx="820" cy="120" r="3"/><circle cx="960" cy="220" r="4"/><circle cx="1090" cy="90" r="3"/><circle cx="740" cy="250" r="2"/><circle cx="1040" cy="340" r="3"/><circle cx="880" cy="330" r="2"/></g><circle cx="600" cy="400" r="210" fill="#e6e9ff"/><circle cx="690" cy="350" r="34" fill="#c3c9ee"/><circle cx="650" cy="470" r="50" fill="#c3c9ee"/><circle cx="740" cy="430" r="18" fill="#c3c9ee"/><path d="M0 610q300-90 600-20t600-30v240H0z" fill="#262c60"/><path d="M0 690q300-60 600 0t600-30v140H0z" fill="#0c0f29"/></svg><h2>Half asleep</h2><div><p>The same farm, without the caffeine. Tastes like cocoa and closing time.</p><a href="#">Buy the evening bag</a></div></section><button class="g" aria-label="Drag to compare. Use the arrow keys."></button></main>
+<script>const s=document.querySelector('.s'),g=document.querySelector('.g');let x=50;const set=v=>{x=Math.max(8,Math.min(92,v));s.style.setProperty('--x',x+'%')};g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);g.onpointermove=m=>set(m.clientX/innerWidth*100);g.onpointerup=()=>g.onpointermove=null};g.onkeydown=e=>{if(e.key=='ArrowLeft')set(x-4);if(e.key=='ArrowRight')set(x+4)}</script>
+
+@@ anti-design | Broken Grid and Anti-Design | Layout and type | 1960s Italy, on the web since 2016 | 2016 | https://en.wikipedia.org/wiki/Superstudio
+d: Everything design school warns against, arranged with great care.
+t: Overlapping, off-axis, colliding elements; Stretched and squashed type; Clashing colours; Hidden order that keeps reading possible
+u: Fashion, art schools, music, culture
+x: Real randomness; Links nobody can find; Breaking the phone layout by accident
+c: Acid sky #9be7ff, Tomato #ff3b1f, Bile #d9f200, Black #000000, Skin #ffc9b8
+p: Break the grid as a decision, not an accident. Stretch the headline until it hurts, set a text column at an angle, let images overlap type and place the button where no button belongs. Colours clash on purpose. Underneath, keep an order: one clear entry point, readable paragraphs and links that look like links. If a visitor can find the date and place in five seconds, the chaos is under control.
+%% css
+body{background:#9be7ff;color:#000;font:500 17px/1.35 "Work Sans",sans-serif}
+main{position:relative;min-height:1500px;overflow:hidden;padding-bottom:120px}
+main>*{position:absolute}
+.a{left:-2vw;top:-10px;width:104vw;height:250px}
+.b{left:7vw;top:180px;width:min(380px,60vw);aspect-ratio:.8;background:#ff3b1f;border-radius:50% 50% 0 50%}
+.b svg{width:100%;height:100%}
+.c{right:4vw;top:270px;width:min(420px,50vw);font:400 clamp(26px,3.4vw,44px)/1 "Instrument Serif",serif;rotate:-7deg}
+.d{left:0;top:600px;width:100vw;height:170px;background:#d9f200;transform:skewY(5deg)}
+.e{left:36vw;top:560px;font:900 clamp(60px,12vw,180px)/.75 "Work Sans";letter-spacing:-.12em;transform:scaleY(1.9);transform-origin:0 0;color:#ff3b1f;mix-blend-mode:multiply}
+.f{left:9vw;top:860px;width:min(300px,42vw)}
+.g{right:9vw;top:900px;width:min(330px,40vw);background:#ffc9b8;padding:18px;rotate:3deg;border:1px solid}
+.h{left:50vw;top:1140px;writing-mode:vertical-rl;background:#000;color:#fff;font-size:22px;padding:26px 14px;text-decoration:none}.h:hover{background:#ff3b1f;color:#000}
+.i{left:-4vw;top:1180px;font:italic 400 clamp(90px,18vw,260px)/.8 "Instrument Serif";letter-spacing:-.06em}
+.k{right:3vw;top:1240px;text-align:right}
+@media(max-width:600px){.g{right:3vw;width:44vw;top:940px}.f{left:4vw;width:46vw}.c{top:500px;left:6vw;right:auto;width:80vw}.d{top:660px}.e{top:640px}.f,.g{top:980px}.h{left:66vw;top:1270px}.i{top:1330px}.k{top:1560px}main{min-height:1720px}}
+%% html
+<main><svg class="a" viewBox="0 0 1000 240" preserveAspectRatio="none" role="img" aria-label="Ugly chairs"><text x="0" y="232" textLength="1000" lengthAdjust="spacingAndGlyphs" font-family="Work Sans" font-weight="900" font-size="310" letter-spacing="-6">UGLY</text></svg><div class="b"><svg viewBox="0 0 200 250" role="img" aria-label="A lopsided chair"><path d="M50 20 70 130 160 120 150 60z" fill="#d9f200" stroke="#000" stroke-width="5"/><path d="M70 130l-30 100M160 120l24 118M80 150l12 74M146 140l-8 60M70 130l90-10 10 26-94 10z" fill="#9be7ff" stroke="#000" stroke-width="7"/></svg></div><p class="c">A show of chairs that nobody asked for, made by people who should know better</p><div class="d"></div><div class="e" aria-hidden="true">CHAIRS</div><p class="f">Thirty-one chairs. Four fall over. One is comfortable, and we will not tell you which. You may sit on all of them, at your own risk and with your own back.</p><div class="g"><p><b>When</b><br>14 February to 2 March, daily from two</p><br><p><b>Where</b><br>The old shoe shop on Mill Lane</p></div><a class="h" href="#">Come and sit down</a><h1 class="i">Sit!</h1><p class="k">Free entry.<br>Free plasters.</p></main>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web Brutalism web design example</title>
+<meta name="description" content="The raw browser, on purpose: default controls, blunt type, nothing smoothed over.">
+<style>
+@font-face{font-family:"Archivo";src:url(../../assets/fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-stretch:62% 125%;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Web Brutalism */
+body{background:#d4d4d0;color:#000;font:400 16px/1.25 "Archivo",sans-serif;padding:8px 8px 90px}
+a{color:#00e}a:visited{color:#551a8b}a:hover{background:#00e;color:#fff}
+h1{font-size:36.4vw;line-height:.74;font-weight:900;font-stretch:78%;letter-spacing:-.055em;margin:.06em 0 .1em -.05em;white-space:nowrap}
+hr{border:0;border-top:12px solid #000;margin:8px 0}
+.c{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.c p{max-width:36ch}
+table{width:100%;border-collapse:collapse;font-size:clamp(20px,3.6vw,50px);font-weight:800;letter-spacing:-.03em;line-height:1}td{border-top:2px solid #000;padding:8px 8px 14px 0;vertical-align:top}td:last-child{font:400 16px/1.25 "Archivo";letter-spacing:0;width:26%}
+.i{height:44vw;max-height:520px;background:repeating-linear-gradient(90deg,#0000 0 11.8%,#0003 12% 12.2%),linear-gradient(100deg,#8f8f8a 0 30%,#5d5d59 30% 46%,#b9b9b4 46% 70%,#77776f 70%);clip-path:polygon(0 30%,30% 0,46% 22%,70% 10%,100% 40%,100% 100%,0 100%)}
+@media(max-width:700px){.c{grid-template-columns:1fr 1fr;row-gap:20px}}
+</style>
+</head>
+<body>
+<header class="c"><p>Betonhalle<br>Dock 9</p><p>Open Thursday to Sunday, noon until the last person leaves</p><p><a href="#p">Programme</a><br><a href="#v">Visit</a><br><a href="mailto:x@example.com">Write to us</a></p><p>Entry is free. The coffee is not.</p></header><h1>HALLE</h1><div class="i" role="img" aria-label="Concrete building volumes"></div><hr><main><table id="p"><tr><td>12 Jan<td>Slab, a sound piece for forty speakers<td><a href="#v">Two hours. Bring a coat.</a><tr><td>19 Jan<td>People who make chairs<td><a href="#v">Talk and argument</a><tr><td>02 Feb<td>Nothing on the walls<td><a href="#v">Exhibition, until 30 March</a></table><hr><section class="c" id="v"><p>Take the number 6 to the end of the line. Walk towards the water. It is the grey one.</p><p>There is a ramp on the north side. The lift works.</p><form onsubmit="return false"><label>Tell me about new dates<br><input type="email" placeholder="you@example.com"></label> <button>OK</button></form><p>We do not track you. We would not know what to do with it.</p></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

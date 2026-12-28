@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>90s Desktop UI web design example</title>
+<meta name="description" content="Grey bevels, draggable windows and a taskbar, used as a website.">
+<style>
+@font-face{font-family:"Pixelify Sans";src:url(../../assets/fonts/pixelify-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* 90s Desktop UI */
+body{background:#008080;font:400 16px/1.3 "Pixelify Sans",sans-serif;color:#000;min-height:100vh;overflow:hidden}
+#d{position:relative;height:calc(100vh - 40px)}
+.ic{display:grid;gap:18px;padding:18px;width:110px}.ic button{all:unset;cursor:pointer;color:#fff;text-align:center;padding:4px}.ic button:focus-visible{outline:1px dotted #fff}.ic svg{width:44px;height:44px;display:block;margin:0 auto 4px}
+.w{position:absolute;background:#c0c0c0;border:2px solid;border-color:#fff #000 #000 #fff;box-shadow:inset -1px -1px #808080,inset 1px 1px #dfdfdf;padding:3px;max-width:calc(100vw - 16px)}.w[hidden]{display:none}
+.w header{background:linear-gradient(90deg,#000080,#1084d0);color:#fff;padding:4px 4px 4px 8px;display:flex;justify-content:space-between;align-items:center;cursor:move;touch-action:none;user-select:none}
+.bt{background:#c0c0c0;border:2px solid;border-color:#fff #000 #000 #fff;padding:4px 14px;cursor:pointer;color:#000}.bt:active,.bt.on{border-color:#000 #fff #fff #000}.w header .bt{padding:0 6px;line-height:16px}
+.in{border:2px solid;border-color:#808080 #fff #fff #808080;background:#fff;padding:14px;margin-top:3px;overflow:auto}
+h1{font-size:34px;line-height:1}.in p{margin-top:8px}
+#b{position:fixed;bottom:0;left:0;right:0;height:40px;background:#c0c0c0;border-top:2px solid #fff;display:flex;gap:5px;padding:4px;overflow:hidden}#b .bt{white-space:nowrap;padding:2px 10px}#ck{white-space:nowrap;margin-left:auto;border:2px solid;border-color:#808080 #fff #fff #808080;padding:3px 10px}
+canvas{display:block;width:100%;image-rendering:pixelated;touch-action:none;cursor:crosshair;background:#fff}
+.sw{display:flex;gap:3px;margin-top:4px}.sw button{width:26px;height:26px;border:2px solid;border-color:#808080 #fff #fff #808080}
+</style>
+</head>
+<body>
+<main id="d"><div class="ic"><button data-o="r"><svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M2 1h9l3 3v11H2z" fill="#fff"/><path d="M4 5h7v1H4zM4 8h8v1H4zM4 11h6v1H4z" fill="#000080"/><path d="M11 1v3h3" fill="#808080"/></svg>Read me</button><button data-o="p"><svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M1 4h14v10H1z" fill="#ff0"/><path d="M1 2h6v2H1z" fill="#cc0"/><path d="M3 9h3v3H3zM8 8h5v4H8z" fill="#c60"/></svg>Songs</button><button data-o="c"><svg viewBox="0 0 16 16" shape-rendering="crispEdges"><path d="M1 2h14v10H1z" fill="#fff"/><path d="M3 9l3-4 3 3 2-2 2 3v2H3z" fill="#0a0"/><path d="M11 3h2v2h-2z" fill="#f00"/><path d="M5 13h6v2H5z" fill="#c0c0c0"/></svg>Doodle</button></div>
+<section class="w" id="r" style="left:max(8px,14vw);top:50px;width:460px"><header><span>Read me</span><button class="bt" aria-label="Close">x</button></header><div class="in"><h1>Floppy Weather</h1><p>We are a band from the days when a song had to fit on one disk. Our new album is 1.44 megabytes long.</p><p>Open Songs to hear what is on it. Open Doodle if you are bored at work.</p><p><button class="bt" data-o="p">Open Songs</button></p></div></section>
+<section class="w" id="p" style="left:max(24px,46vw);top:250px;width:380px"><header><span>Songs, 5 files</span><button class="bt" aria-label="Close">x</button></header><div class="in"><p>1. Dial tone, 2:14</p><p>2. My uncle's modem, 3:01</p><p>3. Insert disk two, 1:48</p><p>4. Not responding, 4:20</p><p>5. Safe to turn off, 2:33</p></div></section>
+<section class="w" id="c" style="left:max(40px,62vw);top:30px;width:290px"><header><span>Doodle</span><button class="bt" aria-label="Close">x</button></header><div class="in" style="padding:0"><canvas width="90" height="60" id="cv"></canvas></div><div class="sw"><button style="background:#000" aria-label="Black"></button><button style="background:red" aria-label="Red"></button><button style="background:#00f" aria-label="Blue"></button><button style="background:#0a0" aria-label="Green"></button><button style="background:#ff0" aria-label="Yellow"></button><button style="background:#fff" aria-label="Eraser"></button></div></section></main><div id="b"><button class="bt"><b>Begin</b></button><span id="tk" style="display:flex;gap:5px"></span><span id="ck"></span></div>
+<script>let Z=5;const W=[...document.querySelectorAll('.w')],T=()=>{tk.innerHTML='';W.filter(w=>!w.hidden).forEach(w=>{const b=document.createElement('button');b.className='bt';b.textContent=w.querySelector('header span').textContent.split(',')[0];b.onclick=()=>w.style.zIndex=++Z;tk.append(b)})};W.forEach(w=>{const h=w.querySelector('header');w.onpointerdown=()=>w.style.zIndex=++Z;h.querySelector('button').onclick=()=>{w.hidden=true;T()};h.onpointerdown=e=>{if(e.target.closest('button'))return;h.setPointerCapture(e.pointerId);const x=e.clientX-w.offsetLeft,y=e.clientY-w.offsetTop;h.onpointermove=m=>{w.style.left=m.clientX-x+'px';w.style.top=Math.max(0,m.clientY-y)+'px'};h.onpointerup=()=>h.onpointermove=null}});document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{const w=document.getElementById(b.dataset.o);w.hidden=false;w.style.zIndex=++Z;T()});T();const cl=()=>W.forEach((w,i)=>{if(w.hidden)return;w.style.left=Math.max(4,Math.min(w.offsetLeft,innerWidth-w.offsetWidth-6))+'px'});if(innerWidth<600){r.style.top='20px';r.style.left='110px';r.style.width='270px';p.style.top='330px';c.style.top='510px'}cl();onresize=cl;ck.textContent=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});const x=cv.getContext('2d');let col='#000',l;const P=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*90,(e.clientY-r.top)/r.height*60]};cv.onpointerdown=e=>{l=P(e);cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!l)return;const p=P(e);x.strokeStyle=col;x.lineWidth=col=='#fff'||col=='white'?6:2;x.beginPath();x.moveTo(...l);x.lineTo(...p);x.stroke();l=p};cv.onpointerup=()=>l=null;document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>col=b.style.background);x.strokeStyle='#00f';x.lineWidth=2;x.beginPath();x.arc(45,28,16,0,6.3);x.moveTo(39,24);x.lineTo(39,27);x.moveTo(51,24);x.lineTo(51,27);x.moveTo(37,33);x.quadraticCurveTo(45,41,53,33);x.stroke()</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

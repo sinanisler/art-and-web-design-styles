@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiet Luxury web design example</title>
+<meta name="description" content="Expensive because of what is left unsaid: material, light and proportion.">
+<style>
+@font-face{font-family:"Figtree";src:url(../../assets/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Marcellus";src:url(../../assets/fonts/marcellus-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Quiet Luxury */
+body{background:#cfd0cc;color:#26282a;font:400 16px/1.7 "Figtree",sans-serif}
+.h{position:relative;height:100vh;min-height:560px;overflow:hidden;background:#474c42;color:#eceded}.h svg{position:absolute;inset:0;width:100%;height:100%}
+.h h1{position:absolute;left:0;right:0;top:44px;text-align:center;font:400 26px/1 "Marcellus",serif;letter-spacing:.02em}
+.h p{position:absolute;left:5vw;bottom:90px;font-size:17px;max-width:24ch}
+.m{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;padding:22vh 5vw}
+.m>*{grid-column:6/11}.m h2{font:400 clamp(27px,3vw,42px)/1.3 "Marcellus",serif;grid-column:2/9;margin-bottom:16vh}
+.m dl{display:grid;grid-template-columns:1fr 1.6fr;row-gap:22px}
+.c{display:grid;grid-template-columns:repeat(3,1fr);height:60vh}.c div{display:flex;align-items:flex-end;padding:22px}
+.e{padding:20vh 5vw 24vh;text-align:center}.e a{text-underline-offset:7px;text-decoration-thickness:1px}
+@media(max-width:760px){.m>*,.m h2{grid-column:1/-1}.c{grid-template-columns:1fr;height:75vh}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="wo" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".7 .25" numOctaves="3"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .47 0 0 0 1.6 -.55"/></filter><filter id="bl"><feGaussianBlur stdDeviation="16"/></filter></defs><rect width="1200" height="800" fill="#4c5247"/><g filter="url(#bl)"><path d="M120-50C200 200 60 500 190 850H330C230 520 360 240 260-50z" fill="#6b7264"/><path d="M270-50c90 290-40 570 70 900h50C300 520 420 260 330-50z" fill="#282c25"/><path d="M480-50c40 300-40 520 40 900h170C590 540 700 240 600-50z" fill="#737a6b"/><path d="M620-50c80 300-20 560 70 900h60C660 540 760 240 690-50z" fill="#23261f"/><path d="M830-50c30 280-60 560 20 900h130C900 560 1010 260 940-50z" fill="#646b5d"/><path d="M960-50c70 300-40 560 30 900h70C1000 520 1090 260 1020-50z" fill="#292d26"/><path d="M1100-50c10 300-50 560 10 900h140V-50z" fill="#5c6355"/></g><rect width="1200" height="800" filter="url(#wo)" opacity=".5"/></svg><h1>Aldous Wren</h1><p>One coat. It takes eleven weeks.</p></section><section class="m"><h2>The wool comes from a single flock in the Borders and is woven at half speed, so that the cloth keeps its air.</h2><dl><dt>Cloth</dt><dd>680 grams, undyed or loden</dd><dt>Lining</dt><dd>None. The inside is finished like the outside.</dd><dt>Buttons</dt><dd>Horn, four, sewn by one person</dd><dt>Repairs</dt><dd>For as long as we are here</dd></dl></section><section class="c"><div style="background:#b9ad99">Oat</div><div style="background:#474c42;color:#eceded">Loden</div><div style="background:#26282a;color:#eceded">Graphite</div></section><section class="e"><p>We see two people a day, in Edinburgh.</p><p><a href="mailto:house@example.com">Write to the house</a></p></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

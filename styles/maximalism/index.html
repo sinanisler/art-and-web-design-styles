@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maximalism web design example</title>
+<meta name="description" content="More pattern, more colour, more everything, and all of it on purpose.">
+<style>
+@font-face{font-family:"Jost";src:url(../../assets/fonts/jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Shrikhand";src:url(../../assets/fonts/shrikhand-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Maximalism */
+:root{--fl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Crect width='90' height='90' fill='%23046b4c'/%3E%3Cg fill='%23ffc4cf'%3E%3Ccircle cx='24' cy='14' r='8'/%3E%3Ccircle cx='14' cy='24' r='8'/%3E%3Ccircle cx='34' cy='24' r='8'/%3E%3Ccircle cx='24' cy='34' r='8'/%3E%3C/g%3E%3Ccircle cx='24' cy='24' r='7' fill='%23f2a516'/%3E%3Cg fill='%23b3123f'%3E%3Ccircle cx='68' cy='59' r='7'/%3E%3Ccircle cx='59' cy='68' r='7'/%3E%3Ccircle cx='77' cy='68' r='7'/%3E%3Ccircle cx='68' cy='77' r='7'/%3E%3C/g%3E%3Ccircle cx='68' cy='68' r='6' fill='%23f2a516'/%3E%3Cpath d='M50 20q14-8 22 6-14 8-22-6zM8 60q14-8 22 6-14 8-22-6z' fill='%2342a36c'/%3E%3C/svg%3E");--le:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='70'%3E%3Crect width='80' height='70' fill='%23f2a516'/%3E%3Cg fill='none' stroke='%23381022' stroke-width='6' stroke-linecap='round'%3E%3Cpath d='M12 20q-4-12 8-12M28 14q6 8-2 14M50 40q-6-12 8-14M68 32q6 10-4 14M20 56q-4-10 8-10M36 54q2 8-6 8M62 6q8 0 8 6'/%3E%3C/g%3E%3C/svg%3E")}
+body{color:#381022;font:500 18px/1.5 "Jost",sans-serif;background:var(--fl)}
+.h{min-height:100vh;display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:4vw;padding:40px 4vw;border-bottom:26px solid;border-image:repeating-linear-gradient(90deg,#b3123f 0 26px,#ffc4cf 26px 52px) 26}
+.pl{background:#ffc4cf;padding:52px 44px;border-radius:30px;box-shadow:0 0 0 10px #b3123f,0 0 0 20px #f2a516,0 0 0 30px #4a1c6b;margin:30px}
+h1{font:400 clamp(54px,7.4vw,118px)/.86 "Shrikhand",serif;color:#b3123f;margin-bottom:16px}
+.h a{display:inline-block;margin-top:20px;background:#4a1c6b;color:#ffd98a;font:400 24px "Shrikhand";padding:14px 28px;text-decoration:none;border-radius:50px}
+.h svg{width:100%}
+.g{display:grid;grid-template-columns:repeat(4,1fr)}.g>*{min-height:300px;display:grid;place-items:center;padding:22px}.g p{background:#fff5e4;padding:22px;border-radius:50%/40%;text-align:center;box-shadow:0 0 0 7px #b3123f;max-width:240px}.g b{font:400 27px/1 "Shrikhand";display:block;margin-bottom:6px;color:#4a1c6b}
+.a{background:conic-gradient(#b3123f 25%,#ffc4cf 0 50%,#b3123f 0 75%,#ffc4cf 0) 0 0/76px 76px}.b{background:var(--le)}.c{background:repeating-linear-gradient(45deg,#4a1c6b 0 24px,#f2a516 24px 36px,#046b4c 36px 60px,#ffc4cf 60px 70px)}.d{background:radial-gradient(#f2a516 26%,#b3123f 27% 46%,#0000 47%) 0 0/64px 64px,#ffc4cf}
+footer{background:var(--le);height:130px}
+@media(max-width:860px){.h{grid-template-columns:1fr}.g{grid-template-columns:1fr 1fr}.pl{padding:34px 26px;margin:24px}}
+@media(max-width:480px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><section class="h"><div class="pl"><h1>Dinner at Odette's</h1><p>Eleven courses, forty candles and a parrot who will comment on your outfit. Dress as if somebody were painting you.</p><a href="#g">Come hungry</a></div><svg viewBox="0 0 600 600" role="img" aria-label="Parrot over a table of fruit and candles"><path id="sc" fill="#f2a516"/><circle cx="300" cy="300" r="240" fill="#4a1c6b"/><g fill="none" stroke="#6b3590" stroke-width="10"><circle cx="300" cy="300" r="210"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="130"/></g><path d="M250 330C230 200 270 110 340 110s90 70 70 130-60 120-110 190c-30-20-46-60-50-100z" fill="#0b8f63"/><path d="M290 300c10-70 50-110 100-110 0 80-40 150-90 200z" fill="#ffc4cf"/><path d="M300 330c10-50 40-84 78-92-4 60-30 110-66 146z" fill="#b3123f"/><path d="M400 160c40-6 50 30 20 54-4-20-20-26-34-24z" fill="#f2a516"/><circle cx="366" cy="160" r="17" fill="#fff"/><circle cx="369" cy="160" r="8" fill="#381022"/><path d="M280 400l-60 110h40l60-100z" fill="#b3123f"/><path d="M80 420h440v24H80z" fill="#fff5e4"/><path d="M80 444h440l-30 60H110z" fill="#b3123f"/><g fill="#f2a516"><circle cx="150" cy="388" r="34"/><circle cx="206" cy="396" r="27"/></g><g fill="#b3123f"><circle cx="420" cy="384" r="36"/><path d="M416 350q0-20 16-26" stroke="#0b8f63" stroke-width="7" fill="none"/></g><g fill="#ffc4cf"><circle cx="470" cy="400" r="19"/><circle cx="488" cy="376" r="19"/><circle cx="500" cy="402" r="16"/></g><path d="M110 270h20v150h-20zM470 230h20v130h-20z" fill="#fff5e4"/><path d="M120 266q-16-20 0-44 16 24 0 44zM480 226q-16-20 0-44 16 24 0 44z" fill="#ffd44f"/></svg></section><section class="g" id="g"><div class="a"><p><b>Oysters</b>with rose vinegar and gossip</p></div><div class="b"><p><b>Pie</b>that arrives on fire</p></div><div class="c"><p><b>Jelly</b>in the shape of the house</p></div><div class="d"><p><b>Cheese</b>on its own little throne</p></div></section></main><footer></footer>
+<script>let p='';for(let i=0;i<18;i++){const a=i*20*Math.PI/180;p+=`M${300+248*Math.cos(a)+44} ${300+248*Math.sin(a)}a44 44 0 1 1-88 0 44 44 0 1 1 88 0`}sc.setAttribute('d',p)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

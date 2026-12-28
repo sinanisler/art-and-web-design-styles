@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layered Paper Cut web design example</title>
+<meta name="description" content="Sheets of coloured card stacked into a lit theatre box.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Titan One";src:url(../../assets/fonts/titan-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Layered Paper Cut */
+body{background:#fbeedb;color:#0d3b4c;font:500 19px/1.55 "Nunito",sans-serif}
+.s{position:relative;height:max(100vh,620px);overflow:hidden;background:#ffd9a0}
+.s svg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.s svg:nth-of-type(1){filter:drop-shadow(0 3px 3px #0d3b4c40)}.s svg:nth-of-type(2){filter:drop-shadow(0 5px 6px #0d3b4c55)}.s svg:nth-of-type(3){filter:drop-shadow(0 8px 9px #0d3b4c66)}.s svg:nth-of-type(4){filter:drop-shadow(0 11px 13px #06232eaa)}.s svg:nth-of-type(5){filter:drop-shadow(0 14px 18px #06232ecc)}
+h1{position:absolute;left:0;right:0;bottom:13%;text-align:center;font:400 clamp(50px,9.4vw,150px)/.9 "Titan One",sans-serif;color:#fbeedb;filter:drop-shadow(0 5px 4px #06232e99)}
+.p{max-width:1000px;margin:-40px auto 0;position:relative;padding:60px 6vw 130px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px}.p div{background:#f2785c;padding:30px 26px;clip-path:polygon(1% 2%,30% 0,62% 2%,99% 0,100% 40%,98% 98%,60% 100%,28% 98%,0 100%,2% 50%)}.p div:nth-child(2){background:#7cc0b8;translate:0 24px}.p div:nth-child(3){background:#ffcf7a}.w{filter:drop-shadow(0 7px 7px #0d3b4c44)}.p h2{font:400 27px/1.1 "Titan One";margin-bottom:8px}
+@media(max-width:760px){.p{grid-template-columns:1fr}.p div:nth-child(2){translate:0}}
+</style>
+</head>
+<body>
+<main><section class="s" id="s"><svg data-k=".2" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="300" r="120" fill="#fff6df"/><path d="M0 470q160-70 330-20t330-40 300 20 240-20v400H0z" fill="#f7a072"/></svg><svg data-k=".5" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M380 400q90-120 210-90t130 70q60-60 96-60-14 50 6 110-50-10-96-40-70 70-190 60T380 400z" fill="#1d6f7d"/><path d="M430 420q90 40 210 20-60 40-120 36t-90-56z" fill="#fbeedb"/><circle cx="450" cy="384" r="9" fill="#fbeedb"/><path d="M560 300q-10-50-46-60 34-16 50 14 10-34 46-30-36 20-36 74z" fill="#7cc0b8"/><path d="M0 540q200-60 420 0t420-10 360-10v300H0z" fill="#7cc0b8"/></svg><svg data-k="1" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill-rule="evenodd" d="M-50-50h1300v900H-50zM190 380c-30-160 120-300 330-290s250-50 390 60 190 240 90 360-180 130-380 120-400-90-430-250z" fill="#3f97a0"/><path d="M820 640q-10-90 30-150M850 640q0-70 44-110M300 640q10-80-26-140M270 640q0-50-36-90" stroke="#f2785c" stroke-width="20" stroke-linecap="round" fill="none"/></svg><svg data-k="1.7" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill-rule="evenodd" d="M-50-50h1300v900H-50zM120 400C60 200 260 20 560 40s360-20 480 130 130 330 0 430-260 80-480 80S180 600 120 400z" fill="#1d6f7d"/><path d="M930 690c0-60 30-60 30-110s30-40 26 0 30 50 26 110zM180 700c4-50-20-60-14-100s34-20 30 10 26 40 20 90z" fill="#f2785c"/></svg><svg data-k="2.8" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill-rule="evenodd" d="M-50-50h1300v900H-50zM40 420C-20 180 160-20 560-10s480 10 590 160 60 380-40 470-300 60-560 70S100 640 40 420z" fill="#0d3b4c"/></svg><h1>The whale<br>who hummed</h1></section><section class="w"><div class="p"><div><h2>Forty pages</h2><p>Every picture was cut by hand and photographed by a window.</p></div><div><h2>One tune</h2><p>Press the last page and she hums it.</p></div><div><h2>For ages three to six</h2><p>And for whoever has to read it aloud again.</p></div></div></section></main>
+<script>s.onpointermove=e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;s.querySelectorAll('svg').forEach(v=>v.style.transform=`translate(${-x*v.dataset.k*22}px,${-y*v.dataset.k*14}px)`)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

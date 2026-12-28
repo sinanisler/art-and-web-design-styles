@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Art and Web Design Styles: {{N}} example pages with prompts</title>
+<meta name="description" content="{{N}} art and web design styles, each with a working example page and a prompt you can copy.">
+<style>
+/*FONTS*/
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#000;font:400 16px/1.45 "Instrument Sans",sans-serif}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #0a43ff;outline-offset:3px}
+header{padding:28px 24px 36px;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:28px;align-items:end}
+h1{font-size:clamp(44px,8.3vw,142px);line-height:.88;letter-spacing:-.06em;font-weight:600}
+header p{font-size:18px;max-width:34ch}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-block:2px solid #000;display:flex;align-items:stretch;min-height:56px}
+.bar input{flex:1;min-width:0;border:0;padding:0 24px;font-size:20px;background:none;border-radius:0}.bar input::placeholder{color:#595959}.bar input:focus-visible{outline-offset:-5px}
+.bar select,.bar button{border:0;border-left:2px solid #000;background:#fff;padding:0 18px;cursor:pointer;border-radius:0;font-weight:500}.bar button:hover,.bar select:hover{background:#000;color:#fff}
+.wrap{display:grid;grid-template-columns:230px minmax(0,1fr)}
+nav{border-right:2px solid #000;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:22px 16px 60px 24px;font-size:14.5px;line-height:1.5}
+nav>ul>li{margin-bottom:18px}nav>ul>li>a{font-weight:700}nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:3px}nav .on{background:#000;color:#fff;box-shadow:-5px 0 0 #000,5px 0 0 #000}
+main{padding:0 24px 90px}
+.fam{padding-top:40px}.fam h2{font-size:clamp(30px,3.4vw,52px);letter-spacing:-.045em;line-height:1;font-weight:600;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:44px 22px}
+.card{display:grid;align-content:start;scroll-margin-top:90px}.card:target .shot{outline:4px solid #0a43ff}
+.shot{display:block;border:1px solid #000;overflow:hidden;background:#eee}.shot img{display:block;width:100%;height:auto}
+.card h3{font-size:25px;letter-spacing:-.035em;line-height:1.1;font-weight:600;margin-top:13px}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.era{color:#555;margin-bottom:7px}
+.sw{display:flex;height:16px;margin:13px 0}.sw i{flex:1;border:1px solid #0003;border-left-width:0}.sw i:first-child{border-left-width:1px}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px}.act>*,.dlg button,.dlg .o{border:2px solid #000;background:#fff;padding:10px 12px;text-align:center;font-weight:600;text-decoration:none;cursor:pointer;border-radius:0}.act a,.dlg .c{background:#000!important;color:#fff}.act>*:hover,.dlg button:hover,.dlg .o:hover{background:#0a43ff!important;border-color:#0a43ff;color:#fff}
+.none{padding:60px 0;font-size:22px}
+.flat{display:none}
+dialog{border:2px solid #000;padding:0;width:min(780px,calc(100vw - 20px));max-height:calc(100dvh - 30px);color:#000}dialog::backdrop{background:#000a}
+.dlg{display:grid;grid-template-rows:auto minmax(0,1fr) auto;max-height:calc(100dvh - 34px)}.dlg h2{font-size:26px;letter-spacing:-.03em;padding:18px 20px;line-height:1.1}
+.dlg pre{margin:0;padding:18px 20px;overflow:auto;white-space:pre-wrap;font:400 15px/1.55 "Instrument Sans",sans-serif;background:#f1f1f1;border-block:2px solid #000}
+.dlg div{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px}
+footer{border-top:2px solid #000;padding:26px 24px 60px;display:flex;flex-wrap:wrap;gap:10px 40px}
+@media(max-width:900px){header{grid-template-columns:1fr;padding:22px 16px 26px;gap:16px}.wrap{display:block}nav{display:none}main{padding:0 16px 60px}.bar input{padding:0 16px;font-size:17px}.bar{min-height:52px}.bar select{width:112px;padding:0 10px}.bar button{padding:0 12px}footer{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><h1>Art and web design styles</h1><p>{{N}} styles, from 1140 to today. Each has a page built in that style and a prompt to make your own.</p></header>
+<div class="bar"><input id="q" type="search" placeholder="Search: playful, serif, 1920s" aria-label="Search styles"><select id="s" aria-label="Sort"><option value="f">By family</option><option value="y">By year</option><option value="a">A to Z</option></select><button id="r">Surprise me</button></div>
+<div class="wrap"><nav aria-label="All styles"><ul><!--NAV--></ul></nav>
+<main id="m"><!--CARDS--><section class="fam flat" id="flat"><h2></h2><div class="grid"></div></section><p class="none" id="n" hidden>No style matches that. Try one word, such as dark, paper or retro.</p></main></div>
+<footer><a href="https://github.com/sinanisler/art-and-web-design-styles">Code on GitHub</a><a href="PROMPTS.md">All prompts in one file</a><a href="styles.json">Data as JSON</a></footer>
+<dialog id="d" aria-labelledby="dt"><div class="dlg" style="padding:0"><h2 id="dt"></h2><pre id="dp" tabindex="0"></pre><div><button class="c" id="dc">Copy prompt</button><a class="o" id="do">Open page</a><a class="o" id="dr">Background</a><button id="dx">Close</button></div></div></dialog>
+<script src="assets/styles.js"></script>
+<script>
+const $=i=>document.getElementById(i),cards=[...document.querySelectorAll('.card')],fams=[...document.querySelectorAll('.fam:not(.flat)')],home=new Map(cards.map(c=>[c,c.parentNode]));
+function draw(){const q=$('q').value.toLowerCase().trim().split(/\s+/).filter(Boolean),k=$('s').value;let n=0;
+cards.forEach(c=>{const t=c.dataset.q+' '+c.dataset.family.toLowerCase()+' '+c.dataset.year+' '+STYLES[c.dataset.i].prompt.toLowerCase();c.hidden=!q.every(w=>t.includes(w));c.style.display=c.hidden?'none':'';n+=!c.hidden});
+const flat=$('flat'),g=flat.lastElementChild;if(k=='f'){cards.forEach(c=>home.get(c).append(c));flat.style.display='none'}else{[...cards].sort((a,b)=>k=='y'?a.dataset.year-b.dataset.year:a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent)).forEach(c=>g.append(c));flat.style.display='block';flat.firstElementChild.textContent=k=='y'?'Oldest first':'A to Z'}
+fams.forEach(f=>f.style.display=k=='f'&&f.querySelector('.card:not([hidden])')?'':'none');if(!n)flat.style.display='none';$('n').hidden=n>0}
+$('q').oninput=draw;$('s').onchange=draw;$('r').onclick=()=>location.href='styles/'+STYLES[Math.random()*STYLES.length|0].slug+'/index.html';
+document.addEventListener('click',e=>{const b=e.target.closest('[data-prompt]');if(!b)return;const s=STYLES.find(x=>x.slug==b.dataset.prompt);$('dt').textContent=s.name;$('dp').textContent=s.full;$('dp').scrollTop=0;$('do').href='styles/'+s.slug+'/index.html';$('dr').href=s.ref;$('dc').textContent='Copy prompt';$('d').showModal()});
+$('dx').onclick=()=>$('d').close();$('d').onclick=e=>{if(e.target==$('d'))$('d').close()};
+$('dc').onclick=async()=>{const t=$('dp').textContent;try{await navigator.clipboard.writeText(t)}catch{const r=document.createRange();r.selectNodeContents($('dp'));const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy')}$('dc').textContent='Copied'};
+const links=new Map([...document.querySelectorAll('nav li li a')].map(a=>[a.hash.slice(1),a]));let on;
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;on&&on.classList.remove('on');on=links.get(e.target.id);if(!on)return;on.classList.add('on');const n=on.closest('nav'),y=on.offsetTop;if(y<n.scrollTop+40||y>n.scrollTop+n.clientHeight-60)n.scrollTop=y-n.clientHeight/2}),{rootMargin:'-20% 0px -70% 0px'});
+cards.forEach(c=>seen.observe(c));
+draw();
+</script>
+</body>
+</html>

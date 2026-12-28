@@ -1,0 +1,266 @@
+@@ victorian | Victorian Ornament | Art and design movements | 1837 to 1901 | 1860 | https://en.wikipedia.org/wiki/Victorian_decorative_arts
+d: The printed bill: every line in a new typeface, every corner decorated.
+t: A different display face on each line, all justified; Nested ornamental frames; Pointing hands, rules and banners; Two inks on tinted paper
+u: Spirits, barbers, theatres, apothecaries
+x: Only one typeface; Fake burnt paper edges; Losing the key message in ornament
+c: Paper #ead9b0, Ink #231a12, Vermilion #a62b1f, Bottle #27443a
+p: Compose the hero as a letterpress playbill. Stack lines of text, each in its own typeface and size, all stretched to exactly the same width: fat slab, condensed grotesque, spurred western, italic serif. Separate them with rules, diamonds and small pointing hands. Enclose everything in a double frame with drawn corner flourishes. Print in black and vermilion on tinted paper. The copy boasts in full Victorian confidence.
+%% css
+body{background:#27443a;color:#231a12;font:400 18px/1.5 "Old Standard TT",serif;padding:3vh 12px 100px}
+main{max-width:760px;margin:auto;background:#ead9b0;padding:14px;box-shadow:0 0 0 2px #231a12,0 0 0 9px #ead9b0,0 0 0 12px #231a12}
+.f{border:3px double #231a12;padding:26px clamp(14px,4vw,44px);position:relative;text-align:center}
+.co{position:absolute;width:74px;height:74px;color:#a62b1f}.co:nth-of-type(1){left:4px;top:4px}.co:nth-of-type(2){right:4px;top:4px;transform:scaleX(-1)}
+.l{display:block;width:100%;overflow:visible;margin:7px 0}.r text{fill:#a62b1f}
+.d{display:flex;align-items:center;gap:12px;margin:14px 0;font-weight:700}.d::before,.d::after{content:"";flex:1;border-top:4px solid;border-bottom:1px solid;height:8px}
+.c{display:grid;grid-template-columns:1fr 1fr 1fr;border:solid;border-width:3px 0;text-align:center}.c div{padding:14px}.c div+div{border-left:1px solid}.c b{font:400 27px/1.1 "Rye",serif;display:block;color:#a62b1f}
+.b{display:inline-block;margin:22px 0 6px;background:#231a12;color:#ead9b0;font:400 23px "Rye";text-decoration:none;padding:12px 26px}.b:hover{background:#a62b1f}
+@media(max-width:560px){.c{grid-template-columns:1fr}.c div+div{border-left:0;border-top:1px solid}.co{width:44px;height:44px}}
+%% html
+<main><div class="f"><svg class="co" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M4 78C4 30 30 4 78 4M14 78c0-30 6-44 22-46 12 0 14 16 3 17-7 0-8-8-2-9M78 14c-30 0-44 6-46 22"/></g><circle cx="16" cy="16" r="6" fill="currentColor"/></svg><svg class="co" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M4 78C4 30 30 4 78 4M14 78c0-30 6-44 22-46 12 0 14 16 3 17-7 0-8-8-2-9M78 14c-30 0-44 6-46 22"/></g><circle cx="16" cy="16" r="6" fill="currentColor"/></svg>
+<p><i>By popular demand, and against medical advice</i></p><h1 aria-label="Professor Quill's Astonishing Pickles"><svg class="l" viewBox="0 0 600 62"><text x="70" y="54" textLength="460" font-family="League Gothic" font-size="66">PROFESSOR QUILL'S</text></svg><svg class="l r" viewBox="0 0 600 78"><text y="68" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Sancreek" font-size="84">ASTONISHING</text></svg><svg class="l" viewBox="0 0 600 142"><text y="136" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Ultra" font-size="150">PICKLES</text></svg></h1><div class="d">☞ in brine, not in vinegar ☜</div>
+<svg viewBox="0 0 500 210" role="img" aria-label="Engraved pickle jar with banner"><defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0v5" stroke="#231a12" stroke-width="2"/></pattern></defs><g stroke="#231a12" stroke-width="3" fill="#ead9b0"><path d="M196 46h108v18c18 8 22 18 22 34v84q0 18-18 18H192q-18 0-18-18V98c0-16 4-26 22-34z"/><rect x="190" y="22" width="120" height="26" rx="4" fill="url(#h)"/><path d="M200 104q14-20 26 4l6 60q-14 24-28 0zM240 92q16-18 26 6l-2 76q-14 20-26-2zM280 106q16-18 26 6l-8 62q-16 18-24-4z" fill="url(#h)"/><path d="M40 120q100-34 210-8t210-14l-22 26 22 30q-100 30-210 8T40 176l24-28z" fill="#a62b1f"/></g><path id="bp" d="M70 158q90-24 180-2t180-12" fill="none"/><text font-family="Rye" font-size="27" fill="#ead9b0"><textPath href="#bp" startOffset="50%" text-anchor="middle">They snap like a whip!</textPath></text></svg>
+<svg class="l" viewBox="0 0 600 50"><text y="42" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Alfa Slab One" font-size="48">EVERY JAR SHOUTED AT BY HAND</text></svg><p>The cucumbers are picked at dawn, insulted until crisp, and laid down in oak for one and forty days with dill, garlic and a single oak leaf.</p><a class="b" href="#c">Order by return of post</a><div class="d">Prices</div><div class="c" id="c"><div><b>One jar</b>Six shillings, for the cautious</div><div><b>Three</b>Fifteen shillings, for a family</div><div><b>A barrel</b>Enquire within, bring a cart</div></div><p style="margin-top:16px"><i>Not sold to persons of a nervous disposition.</i></p></div></main>
+
+@@ art-nouveau | Art Nouveau | Art and design movements | 1890 to 1910 | 1897 | https://en.wikipedia.org/wiki/Art_Nouveau
+d: Stems, petals and hair-like curves that grow into the frame.
+t: Whiplash curves with swelling line weight; A halo or arch around the subject; Muted gold, olive and rose; Lettering that grows like a plant
+u: Perfume, tea, wine, beauty, theatre
+x: Straight boxes with a flower stuck on; Pure black and white; Mixing in Art Deco symmetry of steel
+c: Parchment #efe2c0, Olive #5d6b3a, Gold #c4933f, Rose #c77565, Umber #3b2a1d
+p: Let the layout grow. A tall panel holds a stylised lily whose stems run upward, bend into whiplash curves and become the frame of the page. Behind the flower sits a circular halo divided into petals. Outlines are thicker outside than inside, as in a lithograph. The lettering is organic and slightly heavy at the top. Use olive, dull gold and rose on parchment, and let no line stay straight for long.
+%% css
+body{background:#efe2c0;color:#3b2a1d;font:500 20px/1.6 "Cormorant Garamond",serif}
+main{max-width:1160px;margin:auto;padding:30px 20px 110px;display:grid;grid-template-columns:minmax(280px,470px) 1fr;gap:5vw;align-items:center}
+.v{width:100%;display:block}
+h1{font:400 clamp(58px,9vw,124px)/.86 "Federo",sans-serif;color:#5d6b3a;margin-bottom:22px}
+.k{font-size:26px;line-height:1.35;max-width:26ch}
+.wv{display:block;width:100%;max-width:440px;margin:26px 0}
+.t{display:grid;gap:18px;max-width:46ch}.t h2{font:400 29px/1.1 "Federo";color:#9b4a3c}
+.b{display:inline-block;margin-top:28px;padding:14px 34px;background:#5d6b3a;color:#fbf3da;text-decoration:none;font-weight:700;border-radius:40px 10px 40px 10px}.b:hover{background:#3b2a1d}
+@media(max-width:820px){main{grid-template-columns:1fr}}
+%% html
+<main><svg class="v" viewBox="0 0 470 720" role="img" aria-label="Lily in a halo with whiplash stems"><path d="M12 708V150Q12 12 235 12t223 138v558z" fill="#e2cf9b" stroke="#3b2a1d" stroke-width="6"/><circle cx="235" cy="240" r="190" fill="#c4933f"/><circle cx="235" cy="240" r="158" fill="#efe2c0"/><g id="hl" fill="#c77565" stroke="#3b2a1d" stroke-width="2.5"></g><circle cx="235" cy="240" r="112" fill="#d9b566" stroke="#3b2a1d" stroke-width="4"/><g fill="none" stroke-linecap="round"><g stroke="#3b2a1d" stroke-width="17"><path d="M235 300C250 420 150 480 170 600s70 90 60 108"/><path d="M200 560C90 560 40 480 70 390s90-70 84-20-54 40-46 6"/><path d="M226 520C330 540 420 500 410 400s-90-90-88-36 52 46 46 10"/><path d="M190 640c60-60 180-20 200-90"/></g><g stroke="#7d8c4f" stroke-width="10"><path d="M235 300C250 420 150 480 170 600s70 90 60 108"/><path d="M200 560C90 560 40 480 70 390s90-70 84-20-54 40-46 6"/><path d="M226 520C330 540 420 500 410 400s-90-90-88-36 52 46 46 10"/><path d="M190 640c60-60 180-20 200-90"/></g></g><g stroke="#3b2a1d" stroke-width="5" stroke-linejoin="round"><path d="M235 330C150 320 90 250 60 262c40-50 120-20 175 60z" fill="#f7ecd2"/><path d="M235 330c85-10 145-80 175-68-40-50-120-20-175 60z" fill="#f7ecd2"/><path d="M235 335C170 270 150 190 120 140c70 20 120 90 118 190z" fill="#fffaf0"/><path d="M235 335c65-65 85-145 115-195-70 20-120 90-118 190z" fill="#fffaf0"/><path d="M235 340c-46-80-40-170 0-240 40 70 46 160 0 240z" fill="#fff"/></g><g stroke="#c4933f" stroke-width="4" fill="none"><path d="M235 320c-10-50-20-80-34-100M235 320v-120M235 320c10-50 20-80 34-100"/></g><g fill="#9b4a3c"><circle cx="201" cy="218" r="7"/><circle cx="235" cy="196" r="7"/><circle cx="269" cy="218" r="7"/></g><path d="M12 640q110-60 223 10t223-20v78H12z" fill="#5d6b3a" stroke="#3b2a1d" stroke-width="5"/></svg><div><h1>Lys de Nuit</h1><p class="k">A perfume that opens after dark, made from lilies picked by lantern.</p><svg class="wv" viewBox="0 0 440 50" aria-hidden="true"><path d="M4 30C80-20 130 70 210 24s90-20 70 4-46-6-20-14 110 40 176 4" fill="none" stroke="#c4933f" stroke-width="5" stroke-linecap="round"/></svg><div class="t"><div><h2>At dusk</h2><p>Green stems, wet leaves, a little pepper.</p></div><div><h2>At midnight</h2><p>The flower itself, warm and almost too much.</p></div><div><h2>By morning</h2><p>Beeswax and a clean shirt.</p></div></div><a class="b" href="#">Send me a drop to try</a></div></main>
+<script>let s='';for(let i=0;i<24;i++)s+=`<path transform="rotate(${i*15} 235 240)" d="M235 128q-13-20 0-34q13 14 0 34z"/>`;hl.innerHTML=s</script>
+
+@@ constructivism | Constructivism | Art and design movements | 1915 to 1935 | 1922 | https://en.wikipedia.org/wiki/Constructivism_(art)
+d: Type and geometry on a diagonal, built to make people act.
+t: Whole layout rotated on one diagonal; Red, black and paper only; Wedges, beams and circles in tension; Heavy sans-serif at several sizes and angles
+u: Campaigns, unions, theatre, events
+x: Political symbols as decoration; Fake Cyrillic letters; Soft colours
+c: Red #d1261b, Black #15120f, Paper #ece3cf
+p: Build the page like a machine under load. Choose one diagonal of about eighteen degrees and hang every element from it: a red wedge, black beams, a circle and shouting type at several sizes. Use only red, black and unbleached paper. Shapes must push, cut or carry one another, never float. The words are short commands. Leave out hammers, stars and fake Cyrillic: the geometry alone has to carry the energy.
+%% css
+body{background:#ece3cf;color:#15120f;font:500 19px/1.45 "Oswald",sans-serif;overflow-x:clip}
+.p{position:relative;height:max(660px,100vh);overflow:hidden}
+.p svg{position:absolute;inset:0;width:100%;height:100%}
+.r{position:absolute;left:4vw;top:52%;rotate:-18deg;transform-origin:0 50%;translate:0 -50%;width:92vw}
+h1{font:400 clamp(80px,19vw,290px)/.78 "Anton",sans-serif;letter-spacing:-.01em}
+h1 span{display:block}h1 span:nth-child(2){color:#ece3cf;margin-left:18vw}
+.n{position:absolute;right:5vw;bottom:90px;width:min(300px,56vw);background:#ece3cf;border-left:16px solid #d1261b;padding:8px 0 8px 18px}
+.t{position:absolute;left:4vw;top:24px;font-size:22px;line-height:1.2}
+.g{background:#15120f;color:#ece3cf;padding:90px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;clip-path:polygon(0 60px,100% 0,100% 100%,0 100%);margin-top:-60px;position:relative}
+.g h2{font:400 clamp(40px,5vw,70px)/1 "Anton";color:#ff5a47;margin-bottom:8px}.g div:nth-child(2){margin-top:40px}.g div:nth-child(3){margin-top:80px}
+.b{display:inline-block;margin-top:14px;background:#d1261b;color:#fff;text-decoration:none;padding:12px 20px;font-size:21px}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g div{margin:0!important}h1{font-size:25vw}h1 span:nth-child(2){margin-left:0}}
+%% html
+<main><section class="p"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="860" cy="280" r="250" fill="#15120f"/><circle cx="860" cy="280" r="170" fill="#ece3cf"/><path d="M-60 640 1010 120 1130 480z" fill="#d1261b"/><g transform="rotate(-18 600 400)" fill="#15120f"><rect x="-100" y="610" width="900" height="26"/><rect x="-100" y="650" width="640" height="10"/><rect x="760" y="70" width="700" height="38"/><rect x="980" y="126" width="500" height="10"/></g><path d="M90 800 330 420l44 26L150 800z" fill="#15120f"/></svg><p class="t">Workshop library<br>of the harbour district</p><div class="r"><h1><span>BORROW</span><span>THE DRILL</span></h1></div><div class="n"><p>A drill is used for thirteen minutes in its whole life. Ours works every day.</p><a class="b" href="#g">Get a card</a></div></section><section class="g" id="g"><div><h2>TAKE</h2><p>Four hundred tools on the wall. Pick one and sign for it.</p></div><div><h2>BUILD</h2><p>Three benches and good light. Somebody will show you how.</p></div><div><h2>BRING BACK</h2><p>Clean, sharp and within a week. The next person is waiting.</p></div></section></main>
+
+@@ de-stijl | De Stijl | Art and design movements | 1917 to 1931, Netherlands | 1917 | https://en.wikipedia.org/wiki/De_Stijl
+d: Vertical, horizontal, three primaries, and nothing else.
+t: Thick black lines crossing at right angles; Large white fields with small primary blocks; Strict asymmetry; Square, blocky lettering
+u: Museums, architecture, furniture, education
+x: Even grids; Filling every cell with colour; Diagonals and curves
+c: White #f8f7f2, Black #0d0d0d, Red #d6201f, Blue #1b4b9b, Yellow #f5cf12
+p: Construct the page from thick black lines that meet only at right angles. Most fields stay white, and a few carry red, blue or yellow, always near the edge and never next to each other. Line widths differ slightly so the balance is felt, not measured. Content lives inside the fields and respects them. Set the headline in blocky square letters. The grid must be asymmetric and must rearrange, not shrink, on phones.
+%% css
+body{background:#0d0d0d;color:#0d0d0d;font:500 17px/1.45 "Archivo",sans-serif}
+.g{min-height:100vh;display:grid;grid-template-columns:1.1fr 3.4fr 1.5fr .7fr;grid-template-rows:.8fr 2.6fr 1.3fr 1fr;gap:16px}
+.g>*{background:#f8f7f2;padding:18px}
+.r{background:#d6201f!important;grid-area:1/2/3/4;display:flex;align-items:flex-end;color:#fff}
+h1{font:400 clamp(50px,9.4vw,150px)/.84 "Rubik Mono One",sans-serif;letter-spacing:-.07em}
+.a{grid-area:1/1}.b{grid-area:2/1}.y{background:#f5cf12!important;grid-area:4/4}.bl{background:#1b4b9b!important;color:#fff;grid-area:3/1/5/2}.c{grid-area:3/2/5/3;display:grid;align-content:space-between}.d{grid-area:3/3/4/5}.e{grid-area:4/3}.f{grid-area:1/4/2/5}.h{grid-area:2/4/3/5}
+.c p{font-size:clamp(20px,2.1vw,29px);line-height:1.25;max-width:26em}
+.bl a{display:block;color:#fff;font-weight:800;font-size:22px;text-underline-offset:5px}
+@media(max-width:760px){.g{grid-template-columns:1fr 2.4fr .5fr;grid-template-rows:90px 58vh auto auto 110px 80px;gap:11px}.r{grid-area:2/1/3/3}h1{font-size:15.4vw}.a{grid-area:1/1/2/3}.b{display:none}.f{grid-area:1/3}.h{grid-area:2/3/4/4}.c{grid-area:3/1/4/3;gap:18px}.bl{grid-area:4/1/5/4}.d{grid-area:5/1/6/3}.e{grid-area:6/1/7/3}.y{grid-area:5/3/7/4}}
+%% html
+<main class="g"><div class="a">Rietveen house, Utrecht</div><div class="r"><h1>Live<br>in a<br>draw<br>ing</h1></div><div class="b"></div><div class="f"></div><div class="h"></div><div class="bl"><a href="#v">Book a visit</a><p style="margin-top:14px">Eight people at a time. Shoes off.</p></div><div class="c" id="v"><p>The walls slide. The corner window opens until there is no corner. In the evening the whole upper floor becomes one room.</p><p>Built in 1926 for a widow with three children and strong opinions.</p></div><div class="d">Open Wednesday to Sunday, from eleven to five</div><div class="e">Adults €14<br>Children €5</div><div class="y"></div></main>
+
+@@ bauhaus | Bauhaus | Art and design movements | 1919 to 1933, Germany | 1919 | https://en.wikipedia.org/wiki/Bauhaus
+d: Circle, square and triangle, put to work.
+t: Three basic shapes carrying the composition; Geometric lowercase type; Heavy bars that structure the text; Primary colours on warm grey
+u: Schools, furniture, workshops, exhibitions
+x: Random confetti shapes; Capital letters; Ornament without a job
+c: Plaster #e3ded3, Black #1c1a19, Red #cf3a24, Blue #1f4e8c, Yellow #eeb422
+p: Compose with circle, square and triangle as if they were tools, not decoration. A large geometric figure built from quarter circles and bars fills one side and can be rearranged by the visitor. All type is lowercase, set in a geometric sans-serif. Heavy black bars mark where to read next. Use red, blue and yellow on warm grey, with black holding it together. Every element must explain, point or support something.
+%% css
+body{background:#e3ded3;color:#1c1a19;font:500 18px/1.5 "Jost",sans-serif;text-transform:lowercase}
+.t{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.l{padding:36px 4vw;display:flex;flex-direction:column;justify-content:space-between;border-right:22px solid #1c1a19}
+h1{font-weight:700;font-size:clamp(54px,8.4vw,136px);line-height:.84;letter-spacing:-.05em}
+.l p{max-width:32ch}.br{height:22px;background:#cf3a24;width:62%;margin:24px 0}
+.m{display:grid;grid-template-columns:repeat(4,1fr);align-content:center;padding:4vw}
+.m button{all:unset;cursor:pointer;aspect-ratio:1;display:block}.m button:focus-visible{outline:4px solid #1c1a19}.m svg{display:block;width:100%;height:100%;transition:transform .4s cubic-bezier(.6,0,.2,1)}
+.u{display:grid;grid-template-columns:repeat(3,1fr);border-top:22px solid #1c1a19}.u div{padding:36px 4vw 120px}.u div:nth-child(1){background:#eeb422}.u div:nth-child(2){background:#cf3a24;color:#fff}.u div:nth-child(3){background:#1f4e8c;color:#fff}.u h2{font-size:34px;line-height:1;margin-bottom:10px}
+@media(max-width:800px){.t,.u{grid-template-columns:1fr}.l{border-right:0;border-bottom:22px solid #1c1a19;gap:30px}.u div{padding:30px 4vw}.u div:last-child{padding-bottom:110px}}
+%% html
+<main><section class="t"><div class="l"><p>evening school for making things, dessau street 4</p><div><h1>learn<br>by<br>hand</h1><div class="br"></div><p>twelve weeks in wood, metal and type. you start with a square and end with a chair. turn the tiles: that is lesson one.</p></div></div><div class="m" id="m" aria-label="Turnable tiles"></div></section><section class="u"><div><h2>wood</h2><p>mondays. one joint, repeated until it holds without glue.</p></div><div><h2>metal</h2><p>wednesdays. bend a tube, then find out why it should be a leg.</p></div><div><h2>type</h2><p>fridays. set one sentence. set it again with half of the lead.</p></div></section></main>
+<script>const C={r:'#cf3a24',b:'#1f4e8c',y:'#eeb422',k:'#1c1a19',g:'#d0c9ba'},S={q:c=>`<path d="M0 0H100A100 100 0 0 1 0 100z" fill="${c}"/>`,c:c=>`<circle cx="50" cy="50" r="50" fill="${c}"/>`,t:c=>`<path d="M0 100 100 0V100z" fill="${c}"/>`,s:c=>`<path d="M0 0h100v100H0z" fill="${c}"/>`,l:c=>`<path d="M0 0h100v18H0zM0 41h100v18H0zM0 82h100v18H0z" fill="${c}"/>`,h:c=>`<path d="M0 50a50 50 0 0 1 100 0z" fill="${c}"/>`,o:c=>`<circle cx="50" cy="50" r="50" fill="${c}"/><circle cx="50" cy="50" r="24" fill="#e3ded3"/>`};const G=['qr2 qr1 lk0 cy0','qr3 qk0 tb0 ts','sy0 hb0 or0 lk1','tk1 qb0 qy1 sr0','ck0 lr0 qb3 qk2'];m.innerHTML=G.join(' ').split(' ').map(a=>{const f=a=='ts'?'tb':a.slice(0,2),n=+(a[2]||1);return`<button aria-label="Turn tile"><svg viewBox="0 0 100 100" style="transform:rotate(${n*90}deg)">${S[f[0]](C[f[1]])}</svg></button>`}).join('');m.onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=b.firstChild,r=+s.style.transform.match(/-?\d+/)[0];s.style.transform=`rotate(${r+90}deg)`}</script>
+
+@@ art-deco | Art Deco | Art and design movements | 1920s and 1930s | 1925 | https://en.wikipedia.org/wiki/Art_Deco
+d: Sunbursts, stepped towers and brass on lacquer.
+t: Perfect vertical symmetry; Fans, sunbursts and stepped shapes; Fine parallel metal lines; Tall thin capitals or fat black ones
+u: Hotels, cocktail bars, cinemas, jewellery
+x: Gold gradients everywhere; Curly flourishes; Breaking the symmetry
+c: Lacquer green #06302b, Brass #d9b36c, Ivory #f6ecd4, Coral #e0694f
+p: Treat the page as the facade of a grand cinema. Everything is symmetrical around one vertical axis: a stepped tower, a sunburst of fine brass lines behind it and fans repeating along the base. Use deep green lacquer instead of the expected black. Lines come in threes, thick, thin, thin. Lettering is elegant, thin and widely proportioned. Brass is a flat colour, not a shiny gradient, with coral for one single accent.
+%% css
+body{background:#06302b;color:#f6ecd4;font:400 19px/1.6 "Josefin Sans",sans-serif;text-align:center}
+.h{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 20px 60px}
+.h svg{position:absolute;left:50%;top:0;height:78%;transform:translateX(-50%);max-width:none;overflow:visible}
+h1{position:relative;font:400 clamp(62px,13vw,190px)/.9 "Limelight",serif;color:#d9b36c;background:#06302b;padding:.08em .2em 0;box-shadow:0 -3px 0 #d9b36c,0 -9px 0 #06302b,0 -10px 0 #d9b36c}
+.h p{position:relative;font-size:22px;padding:12px 14px 0;background:#06302b}
+.b{position:relative;display:inline-block;margin-top:22px;color:#06302b;background:#d9b36c;text-decoration:none;font-weight:600;padding:17px 44px 13px;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,16px 100%,0 50%)}.b:hover{background:#f6ecd4}
+.f{height:80px;background:radial-gradient(circle at 50% 100%,#d9b36c 0 9px,#06302b 10px 20px,#d9b36c 21px 23px,#06302b 24px 32px,#d9b36c 33px 36px,#0000 37px) 0 0/72px 40px,radial-gradient(circle at 50% 100%,#d9b36c 0 9px,#06302b 10px 20px,#d9b36c 21px 23px,#06302b 24px 32px,#d9b36c 33px 36px,#0000 37px) 36px 20px/72px 40px}
+.m{max-width:1000px;margin:auto;padding:80px 24px 130px;display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:34px;align-items:end}.m div{border-top:6px solid #d9b36c;padding-top:20px;position:relative}.m div::before{content:"";position:absolute;left:0;right:0;top:0;border-top:1px solid #d9b36c;height:5px;border-bottom:1px solid #d9b36c}.m div:nth-child(2){padding-bottom:44px}.m h2{font:400 33px/1.1 "Limelight";color:#d9b36c;margin-bottom:8px}
+@media(max-width:760px){.m{grid-template-columns:1fr}.m div:nth-child(2){padding-bottom:0}.h svg{height:62%}}
+%% html
+<main><section class="h"><svg viewBox="-600 0 1200 760" aria-hidden="true"><g id="s" stroke="#d9b36c"></g><g fill="#06302b" stroke="#d9b36c" stroke-width="4"><path d="M-250 760V520h60V400h50V280h45V170h40V90h110v80h40v110h45v120h50v120h60v240z"/><path d="M-20 90 0 10l20 80z" fill="#d9b36c"/></g><g stroke="#d9b36c" stroke-width="3"><path d="M-30 170v590M-18 170v590M30 170v590M18 170v590M-70 290v470M70 290v470M-115 410v350M115 410v350M-165 530v230M165 530v230"/></g><path d="M0 130v630" stroke="#e0694f" stroke-width="10"/></svg><h1>Astoria</h1><p>One screen, 400 velvet seats and an organ that rises from the floor</p><a class="b" href="#m">See tonight's picture</a></section><div class="f" aria-hidden="true"></div><section class="m" id="m"><div><h2>Half past five</h2><p>The matinee. Bring your aunt.</p></div><div><h2>Eight o'clock</h2><p>The main picture, with ten minutes of organ before the curtain. Evening dress is welcome and never required.</p></div><div><h2>Midnight</h2><p>Something you should not see alone.</p></div></section></main>
+<script>let q='';for(let i=0;i<=72;i++){const a=Math.PI+i*Math.PI/72;q+=`<path stroke-width="${i%6?1.4:5}" d="M${(Math.cos(a)*150).toFixed(1)} ${(560+Math.sin(a)*150).toFixed(1)}L${(Math.cos(a)*1100).toFixed(1)} ${(560+Math.sin(a)*1100).toFixed(1)}"/>`}s.innerHTML=q</script>
+
+@@ mid-century | Mid-Century Modern | Art and design movements | 1945 to 1969 | 1954 | https://en.wikipedia.org/wiki/Mid-century_modern
+d: Atomic stars, tapered legs and cheerful, slightly off-register shapes.
+t: Boomerangs, starbursts and tapered lines; Olive, mustard, teal and burnt orange; Overlapping shapes that mix colours; Playful shapes with elegant thin lines
+u: Furniture, homeware, coffee, travel
+x: Brown everywhere; Heavy distressed texture; Perfect alignment of fill and outline
+c: Eggshell #f3ead7, Teal #1f7a7a, Mustard #e0a526, Burnt orange #d4572a, Charcoal #2c2a28
+p: Think of a 1956 furniture catalogue illustrated by hand. Loose flat shapes such as boomerangs, ovals and kidneys sit behind thin black line drawings that do not quite match them. Colours overlap and multiply into darker ones. Add starburst clocks and tapered legs. Pair a warm geometric sans-serif with one relaxed display face. The layout is airy and uneven, like a mobile in balance.
+%% css
+body{background:#f3ead7;color:#2c2a28;font:400 18px/1.55 "Jost",sans-serif}
+nav{display:flex;justify-content:space-between;padding:26px 5vw;font-weight:600}nav a{text-decoration:none}
+.h{position:relative}.h svg{display:block;width:100%;min-height:420px}.h path,.h ellipse{mix-blend-mode:multiply}
+h1{position:absolute;left:5vw;top:4%;font:400 clamp(44px,7.6vw,118px)/.92 "Righteous",sans-serif}
+.g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:5vw;padding:50px 5vw 130px;align-items:start}.g p:first-child{font-size:25px;line-height:1.35}.g h2{font:400 25px "Righteous"}.g div{position:relative;padding:28px 0 0 26px}.g div::before{content:"";position:absolute;left:0;top:0;width:90px;height:90px;border-radius:60% 40% 55% 45%;background:var(--c);z-index:-1}
+@media(max-width:760px){.g{grid-template-columns:1fr}.h svg{width:175%;margin-left:-75%;max-width:none;min-height:0}h1{position:static;padding:10px 5vw 30px}}
+%% html
+<nav><span>Palmgren furniture</span><a href="#g">Catalogue</a></nav><main><section class="h"><h1>Sit low, think high</h1><svg viewBox="0 0 1200 560" role="img" aria-label="Lounge chair, table, lamp and starburst clock"><path d="M560 120C700 10 900 60 860 200S600 330 540 270 480 180 560 120z" fill="#e0a526"/><path d="M700 300c120-90 330-40 330 90s-200 120-330 90-90-120 0-180z" fill="#1f7a7a" opacity=".85"/><path d="M130 330c60-60 240-60 260 20s-110 130-200 100-120-60-60-120z" fill="#d4572a"/><ellipse cx="1090" cy="210" rx="80" ry="110" fill="#e0a526"/><g fill="none" stroke="#2c2a28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M690 200c-20 60 20 170 60 190h190c30 0 30-40 0-40H790c-20-40-40-110-50-156-8-30-42-26-50 6z"/><path d="M760 392l-36 128M930 392l36 128M750 440h196"/><path d="M160 360h230M180 362l-24 158M372 362l22 158"/><path d="M228 358c0-50 16-60 16-90h26c0 30 16 40 16 90"/><path d="M252 268c-6-50-40-60-50-90M258 268c0-60 10-80 30-110M262 268c14-40 40-40 60-50"/><path d="M1090 130v390M1050 520h80M1040 130h100l-20-70h-60z"/></g><g id="ck" stroke="#2c2a28" stroke-width="4"></g></svg></section><section class="g" id="g"><p>Our lounge chair has not changed since 1956, apart from the screws, which are now better.</p><div style="--c:#e0a526"><h2>Oak and wool</h2><p>Eleven colours of wool, one colour of oak.</p></div><div style="--c:#7fb5ae"><h2>Four legs</h2><p>They come off with one key, so it fits in a small car.</p></div></section></main>
+<script>let r='';for(let i=0;i<12;i++){const a=i*Math.PI/6,l=i%3?64:86;r+=`<path style="mix-blend-mode:normal" d="M${560+22*Math.cos(a)} ${400+22*Math.sin(a)}L${560+l*Math.cos(a)} ${400+l*Math.sin(a)}"/><circle cx="${560+l*Math.cos(a)}" cy="${400+l*Math.sin(a)}" r="${i%3?6:10}" fill="${i%3?'#d4572a':'#2c2a28'}" stroke="none"/>`}ck.innerHTML=r+'<circle cx="560" cy="400" r="26" fill="#f3ead7"/><path d="M560 400v-16M560 400l12 6"/>'</script>
+
+@@ pop-art | Pop Art | Art and design movements | 1955 to 1970 | 1962 | https://en.wikipedia.org/wiki/Pop_art
+d: Supermarket goods and comic panels blown up to museum size.
+t: Halftone dots at giant scale; The same object repeated in clashing colours; Thick black outlines; Speech bubbles and burst shapes
+u: Snacks, sales, youth brands, galleries
+x: Copying famous paintings; Dots as faint texture; Polite colour pairs
+c: Red #ee2a24, Yellow #ffe100, Cyan #19b5e8, Pink #ff6fae, Black #000000
+p: Take one banal product and treat it like a superstar. Repeat it in a grid, each time in a different, badly behaved colour pair. Fill shadows with huge halftone dots and draw outlines in thick black. Crash a burst shape and a speech bubble into the grid. Headlines are comic lettering, and sentences are short and loud like an advert. Choose an ordinary object of your own rather than quoting a famous picture.
+%% css
+body{background:#ffe100;color:#000;font:600 19px/1.45 "Work Sans",sans-serif}
+.g{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:8px solid #000}.g svg{display:block;width:100%;border:solid #000;border-width:0 4px 4px 0}
+.w{position:relative}
+h1{position:absolute;left:3vw;bottom:-.24em;font:400 clamp(66px,16vw,250px)/.8 "Bangers",sans-serif;color:#fff;-webkit-text-stroke:.055em #000;paint-order:stroke fill;transform:rotate(-5deg);filter:drop-shadow(.05em .05em 0 #000)}
+.bu{position:absolute;right:3vw;top:4vw;width:min(270px,36vw)}
+.x{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:130px 5vw 130px;background:radial-gradient(#ee2a24 32%,#0000 34%) 0 0/22px 22px,radial-gradient(#ee2a24 32%,#0000 34%) 11px 11px/22px 22px}
+.sp{background:#fff;border:6px solid #000;border-radius:50px;padding:34px 40px;position:relative;font-size:24px;line-height:1.35}.sp::after{content:"";position:absolute;left:70px;bottom:-46px;width:50px;height:46px;background:#000;clip-path:polygon(0 0,100% 0,0 100%)}
+.p{background:#19b5e8;border:6px solid #000;padding:28px}.p b{font:400 78px/1 "Bangers";display:block}.p a{display:inline-block;background:#000;color:#ffe100;font:400 29px "Bangers";letter-spacing:.03em;text-decoration:none;padding:10px 22px;margin-top:12px}
+@media(max-width:760px){.g{grid-template-columns:1fr 1fr}.x{grid-template-columns:1fr;padding-top:90px;gap:70px}}
+%% html
+<main><section class="w"><div class="g" id="g"></div><svg class="bu" viewBox="0 0 300 260" role="img" aria-label="Pop!"><path d="M150 6l24 56 60-34-14 64 72 6-58 42 48 54-70-10 2 70-56-46-42 50-14-64-72 14 38-58-62-40 74-12-26-68 66 36z" fill="#ee2a24" stroke="#000" stroke-width="8" stroke-linejoin="round"/><text x="148" y="158" text-anchor="middle" font-family="Bangers" font-size="86" fill="#ffe100" stroke="#000" stroke-width="9" paint-order="stroke" transform="rotate(-9 150 130)">POP!</text></svg><h1>Tin of beans</h1></section><section class="x"><div class="sp">I had plans tonight. Then I saw the beans, and I called everyone and cancelled.</div><div class="p"><b>89 cents</b><p>Opens with a ring. Eats with a spoon. Looks good in the bin.</p><a href="#">Give me beans!</a></div></section></main>
+<script>g.innerHTML=[['#ff6fae','#ffe100','#ee2a24'],['#19b5e8','#ee2a24','#ffe100'],['#ffe100','#19b5e8','#ff6fae'],['#ee2a24','#fff','#19b5e8'],['#7b2ff7','#8df05a','#ffe100'],['#fff','#ff6fae','#19b5e8'],['#8df05a','#ee2a24','#fff'],['#19b5e8','#ffe100','#7b2ff7']].map((c,i)=>`<svg viewBox="0 0 200 240" aria-hidden="true"><defs><pattern id="d${i}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="4"/></pattern></defs><rect width="200" height="240" fill="${c[0]}"/><g stroke="#000" stroke-width="6"><path d="M50 62v130c0 26 100 26 100 0V62" fill="${c[1]}"/><path d="M118 74h32v118c0 12-14 18-32 20z" fill="url(#d${i})" stroke="none"/><path d="M50 96c0 22 100 22 100 0v64c0 22-100 22-100 0z" fill="${c[2]}"/><ellipse cx="100" cy="62" rx="50" ry="18" fill="#fff"/><path d="M100 60c10-24 34-24 34-10s-20 14-30 12z" fill="none" stroke-width="5"/></g><text x="100" y="152" text-anchor="middle" font-family="Bangers" font-size="38" fill="#000">BEANS</text></svg>`).join('')</script>
+
+@@ op-art | Op Art | Art and design movements | 1960s | 1965 | https://en.wikipedia.org/wiki/Op_art
+d: Flat black and white that refuses to lie still.
+t: Lines or checks that bulge and bend; Pure black and white; Illusion of depth without shading; Text on calm solid areas
+u: Music, science, fashion, exhibitions
+x: Full-page flicker that causes discomfort; Reading text over patterns; Added colours
+c: Black #000000, White #ffffff
+p: Generate one precise geometric field, such as a checkerboard pushed out by two invisible spheres, and let it fill the hero edge to edge. Only pure black and pure white. The bulge follows the pointer slowly, so the surface seems alive. Every piece of text sits on a solid block cut out of the pattern, large and calm. Never animate quickly and never let the pattern flash, because it can make people feel ill.
+%% css
+body{background:#fff;color:#000;font:500 19px/1.5 "Work Sans",sans-serif}
+.h{position:relative;height:100vh;min-height:560px;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:0;bottom:12vh;background:#fff;padding:.12em .3em .16em .28em;font-weight:900;font-size:clamp(48px,9.4vw,148px);line-height:.88;letter-spacing:-.055em}
+.x{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}.x>div{padding:8vh 6vw 120px}.x>div:first-child{background:#000;color:#fff}.x h2{font-size:clamp(30px,3.6vw,50px);line-height:1;letter-spacing:-.04em;margin-bottom:18px}.x p{max-width:36ch}.x a{display:inline-block;margin-top:22px;border:4px solid;padding:12px 22px;font-weight:800;text-decoration:none}.x a:hover{background:#000;color:#fff}
+@media(max-width:760px){.x{grid-template-columns:1fr}.x>div:first-child{padding-bottom:8vh}}
+%% html
+<main><section class="h"><canvas id="c" aria-label="Checkerboard that bulges toward the pointer"></canvas><h1>This page<br>is flat</h1></section><section class="x"><div><h2>Your brain fills in the rest</h2><p>There are no curves of light here, only squares that get narrower. Forty rooms at the Museum of Seeing show why you believe them anyway.</p></div><div><h2>Look away now and then</h2><p>If a pattern makes you dizzy, look at the grey bench. We put one in every room. Open daily until six.</p><a href="#">Book a morning ticket</a></div></section></main>
+<script>const x=c.getContext('2d');let W,H,mx=.68,my=.36,tx=mx,ty=my,raf;const D=()=>{const r=Math.min(2,devicePixelRatio);W=c.width=c.offsetWidth*r;H=c.height=c.offsetHeight*r;const s=Math.max(34*r,W/34),n=Math.ceil(W/s)+4,m=Math.ceil(H/s)+4;x.fillStyle='#fff';x.fillRect(0,0,W,H);x.fillStyle='#000';const B=[[mx*W,my*H,Math.min(W,H)*.52,.62],[(.95-mx)*W,(1.1-my)*H,Math.min(W,H)*.34,-.5]],f=(px,py)=>{for(const[a,b,R,k]of B){const dx=px-a,dy=py-b,d=Math.hypot(dx,dy)/R;if(d<1){const q=k>0?(d<1e-3?2.5:(1-Math.pow(1-d,2.5))/d):Math.pow(d,.7);px=a+dx*q;py=b+dy*q}}return[px,py]};for(let j=-2;j<m;j++)for(let i=-2;i<n;i++){if((i+j)%2)continue;x.beginPath();const N=4;for(let e=0;e<4;e++)for(let q=0;q<N;q++){const u=q/N,p=e==0?[i+u,j]:e==1?[i+1,j+u]:e==2?[i+1-u,j+1]:[i,j+1-u],z=f(p[0]*s,p[1]*s);e||q?x.lineTo(...z):x.moveTo(...z)}x.fill()}};D();onresize=D;const L=()=>{mx+=(tx-mx)*.06;my+=(ty-my)*.06;D();raf=Math.abs(tx-mx)+Math.abs(ty-my)>.002?requestAnimationFrame(L):0};c.parentNode.onpointermove=e=>{tx=e.clientX/innerWidth;ty=e.clientY/c.offsetHeight;if(!raf&&!matchMedia('(prefers-reduced-motion:reduce)').matches)raf=requestAnimationFrame(L)}</script>
+
+@@ psychedelic | Psychedelic Poster | Art and design movements | 1965 to 1972 | 1967 | https://en.wikipedia.org/wiki/Psychedelic_art
+d: Concert posters where the letters melt and the colours vibrate.
+t: Letters warped to fill a shape; Equal-brightness complementary colours; Concentric flowing outlines; Mirrored, hand-drawn symmetry
+u: Music, festivals, records, drinks
+x: Small text in vibrating pairs; Tie-dye photos; Rainbow gradients
+c: Magenta #e6007e, Orange #ff7a00, Violet #4b1fa8, Acid yellow #ffe600, Teal #00a99d
+p: Draw it like a ballroom concert poster of 1967. The headline swells and bends until it fills a bulb shape completely, with almost no gap between the letters. Contour lines repeat outward from it in magenta, orange, violet and teal, like ripples. Colours have the same strength, so the edges vibrate, but keep practical details on a solid dark field in yellow. Hand-drawn symmetry, no straight edges, no gradients.
+%% css
+body{background:#4b1fa8;color:#ffe600;font:600 20px/1.5 "Rubik",sans-serif;text-align:center}
+.h{overflow:hidden;background:#e6007e}.h svg{display:block;width:max(100%,700px);margin-left:50%;transform:translateX(-50%);max-width:none}
+.i{padding:40px 20px 120px;max-width:900px;margin:auto}
+.i h2{font:400 clamp(34px,6vw,66px)/1.05 "Chicle",serif;color:#ff9a3d}
+.d{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:30px 0}.d div{background:#ffe600;color:#4b1fa8;border-radius:58% 42% 50% 50%/60% 55% 45% 40%;padding:34px 40px;min-width:220px;flex:1}.d div:nth-child(2){background:#ff7a00;color:#2d0f6b;border-radius:42% 58% 45% 55%/50% 60% 40% 50%}.d div:nth-child(3){background:#7be0d8}.d b{font:400 36px/1 "Chicle";display:block}
+a{color:#ffe600;font-size:23px;text-underline-offset:6px}
+%% html
+<main><section class="h"><svg viewBox="0 0 1000 700" role="img" aria-label="The Marmalade Clocks"><g id="r"></g><g id="t"></g></svg></section><section class="i"><h2>with Uncle Tangerine and the Slow Lightning light show</h2><div class="d"><div><b>Friday</b>Doors at eight</div><div><b>Saturday</b>Two sets, one encore</div><div><b>Sunday</b>Quiet show, bring a pillow</div></div><p>The Orpheum Ballroom, three crowns at the door.</p><p><a href="#">Hold two places for me</a></p></section></main>
+<script>const E=(k,n=140)=>{let p='';for(let i=0;i<=n;i++){const a=i/n*Math.PI*2,w=1+.05*Math.sin(a*6)*k*1.4,x=500+(300+k*190)*Math.cos(a)*w,y=330+(250+k*180)*Math.sin(a)*w+Math.cos(a*2)*30*k;p+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}return p+'z'};const C=['#ff7a00','#4b1fa8','#e6007e','#00a99d','#ffe600'];let s='';for(let i=13;i>=0;i--)s+=`<path d="${E(i*.17)}" fill="${C[i%5]}"/>`;r.innerHTML=s+`<path d="${E(0)}" fill="#4b1fa8"/>`;
+document.fonts.load('100px "Chango"').then(()=>{const L=[['THE',130,215,'#ffe600'],['MARMALADE',222,392,'#ff7a00'],['CLOCKS',400,545,'#ffe600']],cv=document.createElement('canvas'),q=cv.getContext('2d');let o='';const hw=y=>300*Math.sqrt(Math.max(0,1-((y-330)/250)**2))*.95;L.forEach(([w,y0,y1,f])=>{q.font='100px Chango';const W=[...w].map(l=>q.measureText(l).width),S=W.reduce((a,b)=>a+b);cv.width=1400;cv.height=300;q.font='100px Chango';q.fillStyle='#000';const sc=1300/S;q.setTransform(sc,0,0,240/74,40,262);q.fillText(w,0,0);const im=q.getImageData(0,0,1400,300).data,on=(x,y)=>im[(y*1400+x)*4+3]>120,st=4;let d='';for(let y=16;y<268;y+=st){let a=-1;for(let x=30;x<=1370;x+=2){const v=x<1370&&on(x,y);if(v&&a<0)a=x;if(!v&&a>=0){const M=(X,Y)=>{const u=(X-690)/660,vv=(Y-20)/244,b=1+.0*u,yy0=y0+(1-u*u)*-18,yy1=y1+(1-u*u)*18*(w=='CLOCKS'?1:.6),YY=yy0+(yy1-yy0)*vv+Math.sin(u*5)*7;return(500+u*hw(YY)*b).toFixed(1)+' '+YY.toFixed(1)};d+=`M${M(a,y)}L${M(x,y)}L${M(x,y+st+.8)}L${M(a,y+st+.8)}z`;a=-1}}}o+=`<path d="${d}" fill="${f}"/>`});t.innerHTML=o})</script>
+
+@@ punk-zine | Punk Zine | Art and design movements | 1976 to 1985 | 1977 | https://en.wikipedia.org/wiki/Punk_zine
+d: Scissors, glue and a photocopier at full contrast.
+t: Ransom-note letters cut from everywhere; High-contrast photocopy texture; Crooked strips of typewriter text; Tape, staples and marker scrawl
+u: Bands, activism, streetwear, zines
+x: Clean ransom-note fonts in straight lines; Swear words as style; Too many colours
+c: Copier white #f1f0ea, Toner #0e0e0e, Hot yellow #f7f500
+p: Make it look like twenty copies left on a bar at midnight. Cut every letter of the headline from a different source: change font, size, angle and background for each one. Paste in strips of typewriter text that do not line up, and cross things out with a marker. Add photocopier grain and black edges. One fluorescent yellow sheet is the only colour. The tone is direct, funny and angry about one specific thing.
+%% css
+body{background:#0e0e0e;color:#0e0e0e;font:400 18px/1.4 "Special Elite",monospace;padding:14px 8px 100px;overflow-x:clip}
+main{max-width:980px;margin:auto;background:#f1f0ea;position:relative;padding:30px clamp(14px,4vw,46px) 60px;rotate:-.7deg}
+main::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 4.1'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1{display:flex;flex-wrap:wrap;gap:4px 6px;line-height:1;font-weight:400;font-size:clamp(48px,11vw,118px)}h1 span{display:flex;gap:3px;margin-right:.22em}h1 i{font-style:normal;padding:.06em .12em 0;display:inline-block}
+.s{background:#0e0e0e;color:#f1f0ea;display:table;padding:6px 12px 3px;margin:7px 0}
+.g{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:40px}
+.y{background:#f7f500;padding:26px;rotate:2.4deg;position:relative;box-shadow:3px 4px 0 #0e0e0e}.y h2{font:400 42px/1 "Permanent Marker"}.y::before{content:"";position:absolute;left:36%;top:-16px;width:110px;height:32px;background:#d8d4bfcc;rotate:-4deg}
+.m{font:400 30px/1.1 "Permanent Marker";rotate:-3deg;margin:26px 0}
+del{text-decoration-thickness:5px}
+@media(max-width:720px){.g{grid-template-columns:1fr}}
+%% html
+<main><h1 id="h" aria-label="Turn the lights back on"></h1><div class="g"><div><p class="s" style="rotate:-1.5deg">The council switched off the street lamps</p><p class="s" style="rotate:1deg;margin-left:22px">on our side of the river.</p><p class="s" style="rotate:-.6deg">They saved £4,100.</p><p class="s" style="rotate:2deg;margin-left:40px">Then they bought a fountain.</p><p class="m">We like fountains.<br>We also like not falling into them.</p><p>Bring a torch. Bring two if your neighbour is <del>lazy</del> busy. We will stand outside the town hall and light it up until somebody finds the switch.</p></div><div><svg viewBox="0 0 360 330" role="img" aria-label="Photocopied street lamp, smashed"><defs><pattern id="p" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="2.5"/></pattern></defs><path d="M6 14 344 4l12 318L14 328z"/><path d="M60 40 330 26l8 276L40 310z" fill="#f1f0ea"/><path d="M60 40 330 26l3 120L50 180z" fill="url(#p)"/><path d="M182 304l6-190h14l8 190z"/><path d="M150 112l18-62h60l20 58z" fill="#f1f0ea" stroke="#0e0e0e" stroke-width="8"/><path d="M160 46h76l-14-20h-48z"/><path d="M178 56l14 24-12 10 22 20" fill="none" stroke="#0e0e0e" stroke-width="6"/><path d="M40 70 330 260M330 60 60 270" stroke="#0e0e0e" stroke-width="13"/></svg><div class="y"><h2>Thursday, when it gets dark</h2><p>Town hall steps. No speeches longer than one song.</p></div></div></div><p style="margin-top:34px">Copy this page. Give it to somebody. <a href="mailto:lamp@example.com">lamp@example.com</a></p></main>
+<script>const F=['Anton','Special Elite','Alfa Slab One','Old Standard TT','Rubik Mono One','UnifrakturCook','Bebas Neue','Abril Fatface'],B=[['#0e0e0e','#f1f0ea'],['#f1f0ea','#0e0e0e'],['#fff','#0e0e0e'],['#f7f500','#0e0e0e'],['#bbb8ad','#0e0e0e'],['#0e0e0e','#fff']];let k=0;h.innerHTML='Turn the lights back on'.split(' ').map(w=>'<span aria-hidden="true">'+[...w].map(c=>{k++;const b=B[(k*5+(k>>2))%6],f=F[(k*3+(k>>1))%8];return`<i style="font-family:'${f}';background:${b[0]};color:${b[1]};rotate:${(k*37%13)-6}deg;font-size:${f=='Rubik Mono One'?.7:.85+(k*7%5)/14}em;${b[0]=='#0e0e0e'?'':'box-shadow:0 0 0 1.5px #0e0e0e'};text-transform:${k%3?'uppercase':'none'}">${c}</i>`}).join('')+'</span>').join('')</script>
+
+@@ memphis | Memphis | Art and design movements | 1981 to 1988, Milan | 1981 | https://en.wikipedia.org/wiki/Memphis_Group
+d: Squiggles, terrazzo and furniture shapes that refuse good taste.
+t: Dense black-and-white squiggle pattern; Pastels against primaries; Stacked shapes like toy totems; Black drop shapes at odd angles
+u: Ice cream, kids, events, fun products
+x: Confetti scattered at random; Muted colours; Mixing in neon grids
+c: Mint #a9e5d3, Bubblegum #ff8fb8, Lemon #ffdf3a, Cobalt #2b46d9, Black #111111
+p: Design a page like a sideboard from Milan in 1981: totems of cylinders, half circles and zigzags stacked in the wrong order, in mint, bubblegum, lemon and cobalt. One surface always carries the dense black squiggle laminate pattern. Blocks lean, legs are different from one another, and proportions are comic. Keep the text in clean blocks of a heavy geometric sans-serif so the fun stays readable.
+%% css
+body{background:#a9e5d3;color:#111;font:500 18px/1.5 "Outfit",sans-serif;overflow-x:clip}
+:root{--q:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Crect width='70' height='70' fill='%23fff'/%3E%3Cg fill='none' stroke='%23111' stroke-width='4.5' stroke-linecap='round'%3E%3Cpath d='M6 14q6-10 12 0t12 0M44 8q-6 8 4 11t2 12M10 40q10-6 10 4t10 6M46 46q6-10 12 0t9 2M22 62q8-6 14 2M60 24q6 4 2 10'/%3E%3C/g%3E%3C/svg%3E")}
+.h{display:grid;grid-template-columns:1.1fr 1fr;min-height:92vh;align-items:center;padding:30px 5vw;gap:30px}
+h1{font-weight:900;font-size:clamp(56px,9vw,136px);line-height:.86;letter-spacing:-.04em}
+.h p{background:#ffdf3a;padding:22px 26px;max-width:380px;margin-top:28px;box-shadow:14px 14px 0 #111}
+.h a{display:inline-block;margin:40px 0 0 60px;background:#2b46d9;color:#fff;font-weight:700;padding:18px 30px;text-decoration:none;border-radius:0 40px 40px 0}.h a:hover{background:#111}
+.h svg{width:100%;max-height:84vh}
+.z{height:46px;background:linear-gradient(135deg,#ff8fb8 25%,#0000 25%) 0 0/46px 46px,linear-gradient(225deg,#ff8fb8 25%,#0000 25%) 0 0/46px 46px,#111}
+.g{background:var(--q);padding:60px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.g div{padding:30px;background:#ff8fb8}.g div:nth-child(2){background:#fff;border:12px solid #2b46d9;translate:0 30px}.g div:nth-child(3){background:#ffdf3a;border-radius:0 90px 0 0}.g h2{font-weight:900;font-size:29px;line-height:1}
+@media(max-width:800px){.h,.g{grid-template-columns:1fr}.g div:nth-child(2){translate:0}}
+%% html
+<main><section class="h"><div><h1>Eat the lamp</h1><p>Gelato in shapes that should not stand up. Seven flavours, all of them on purpose.</p><a href="#g">Build a tower</a></div><svg viewBox="0 0 500 640" role="img" aria-label="Totem of stacked shapes"><defs><pattern id="s" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#fff"/><path d="M5 11q5-9 10 0t10 0M34 6q-6 7 3 9t1 11M8 32q9-5 8 4t9 5M34 38q5-9 10 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></pattern></defs><rect x="70" y="600" width="370" height="26" fill="#111"/><path d="M130 600l40-90h30l-20 90zM310 510h34v90h-34z" fill="#2b46d9"/><circle cx="256" cy="556" r="42" fill="#ff8fb8"/><rect x="96" y="420" width="318" height="92" fill="url(#s)" stroke="#111" stroke-width="5"/><path d="M140 420a115 115 0 0 1 230 0z" fill="#ffdf3a"/><path d="M236 306h40v-60h-40z" fill="#111"/><path d="M120 246l30-50 30 50 30-50 30 50 30-50 30 50 30-50 30 50z" fill="#ff8fb8" stroke="#111" stroke-width="5"/><rect x="160" y="128" width="190" height="68" rx="34" fill="#2b46d9"/><path d="M210 128 256 20l46 108z" fill="#ff5b3a"/><circle cx="256" cy="22" r="18" fill="#ffdf3a" stroke="#111" stroke-width="5"/><path d="M30 120q20-30 40 0t40 0" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round"/><path d="M420 300l50 20-40 36z" fill="#111"/></svg></section><div class="z" aria-hidden="true"></div><section class="g" id="g"><div><h2>Pistachio column</h2><p>Real nuts from Bronte, roasted here.</p></div><div><h2>Lemon half moon</h2><p>So sour that it is served with a warning.</p></div><div><h2>Black sesame</h2><p>Looks like a tyre. Tastes like a hug.</p></div></section></main>
+
+@@ grunge | Grunge | Art and design movements | 1989 to 1999 | 1992 | https://en.wikipedia.org/wiki/Grunge
+d: Eroded type, stains and layers that seem to have been rained on.
+t: Type eaten away at the edges; Overprinted and overlapping text; Rust, bruise and dirty paper colours; Uneven columns that ignore the grid
+u: Bands, skate, film, clothing
+x: One noise filter over a clean layout; Unreadable main information; Bright happy colours
+c: Bone #cfc7b2, Soot #1b1a17, Rust #8a3a1c, Moss #5c6144, Rain #7d8a8c
+p: Lay the page out as if it had been set, torn off a wall and set again. Headlines are corroded with holes and rough edges, sizes jump within one word, and lines overlap where they should not. Stains and scratches build up in layers with dull rust, moss and wet grey. Columns have different widths and slip against one another. Keep one calm column for facts so that readers can still find the date.
+%% css
+body{background:#cfc7b2;color:#1b1a17;font:400 18px/1.45 "Courier Prime",monospace;overflow-x:clip}
+.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+main{position:relative;overflow:hidden;padding:0 4vw 130px}
+h1{position:relative;font:400 clamp(110px,27vw,410px)/.72 "Anton",sans-serif;letter-spacing:-.04em;filter:url(#e);margin:.16em 0 0 -.02em;white-space:nowrap}h1 span{display:inline-block}h1 span:nth-child(2){font-family:"Special Elite";font-size:1.05em;translate:0 .12em;color:#8a3a1c}h1 span:nth-child(4){font-family:"Old Standard TT";font-size:.8em;rotate:7deg}h1 span:nth-child(5){scale:1 1.2;color:#5c6144}
+.o{font:400 clamp(30px,6vw,88px)/.9 "Special Elite";margin:-.2em 0 0 22vw;position:relative;color:#1b1a17}
+.g{display:grid;grid-template-columns:1.7fr 1fr .8fr;gap:22px;margin-top:70px;align-items:start}
+.g>div:nth-child(1){font-size:clamp(22px,2.6vw,34px);line-height:1.2}.g>div:nth-child(2){background:#1b1a17;color:#cfc7b2;padding:26px;margin-top:-50px;rotate:-1.6deg}.g>div:nth-child(3){margin-top:80px;font-size:16px}
+.g a{color:inherit;font-weight:700}
+@media(max-width:760px){.g{grid-template-columns:1fr}.g>div{margin-top:0!important}}
+%% html
+<main><svg class="bg" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="e" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="5" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -11 7.5" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in" result="c"/><feDisplacementMap in="c" in2="n" scale="12"/></filter><filter id="st"><feTurbulence type="fractalNoise" baseFrequency=".004 .008" numOctaves="5" seed="3"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .25 0 0 0 0 .12 0 0 0 5 -2.5"/></filter><filter id="s2"><feTurbulence type="fractalNoise" baseFrequency=".6 .008" numOctaves="3" seed="6"/><feColorMatrix values="0 0 0 0 .1 0 0 0 0 .12 0 0 0 0 .11 0 0 0 7 -4.3"/></filter></defs><rect width="100%" height="100%" filter="url(#st)" opacity=".5"/><rect width="100%" height="100%" filter="url(#s2)" opacity=".6"/></svg><h1 aria-label="Dregs"><span>D</span><span>r</span><span>E</span><span>g</span><span>S</span></h1><p class="o">nobody's favourite band</p><section class="g"><div><p>They recorded it in a car wash in November with the water on. You can hear it. Side B is mostly the water.</p></div><div><p><b>Out 3 February</b></p><p>Tape, 200 copies<br>Record, 500 copies<br>Nothing else</p><br><p><a href="#">Write to order one</a></p></div><div><p>Playing the Legion Hall on the 9th. No support band. They fell out with them.</p></div></section></main>

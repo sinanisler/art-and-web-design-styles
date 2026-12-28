@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liquid Glass web design example</title>
+<meta name="description" content="Glass with thickness: edges bend light, controls merge and morph.">
+<style>
+@font-face{font-family:"Figtree";src:url(../../assets/fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Liquid Glass */
+body{background:#0a6c8f;color:#052c3b;font:500 17px/1.5 "Figtree",sans-serif}
+.s{height:100vh;min-height:620px;position:relative;overflow:hidden}.s>svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:6vw;top:15vh;font-size:clamp(54px,11vw,170px);font-weight:800;line-height:.88;letter-spacing:-.05em;color:#fff}
+.gl{position:absolute;border-radius:99px;backdrop-filter:url(#lens) blur(2px) saturate(1.5) brightness(1.08);-webkit-backdrop-filter:blur(6px) saturate(1.5);background:#ffffff24;box-shadow:inset 1.5px 1.5px 1px #fffd,inset -1.5px -1.5px 1px #fff9,inset 0 0 18px #ffffff66,0 12px 34px #052c3b55}
+.nav{left:50%;bottom:90px;transform:translateX(-50%);display:flex;padding:7px;width:min(480px,92vw)}
+.nav button{flex:1;border:0;background:none;padding:16px 4px;cursor:pointer;color:#052c3b;font-weight:700;position:relative;border-radius:99px}
+.lens{position:absolute;top:7px;bottom:7px;left:7px;width:calc(25% - 3.5px);border-radius:99px;background:#ffffff70;box-shadow:inset 1px 1px 1px #fff,inset -1px -1px 2px #fff,0 4px 12px #052c3b44;transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.ball{width:clamp(150px,20vw,260px);aspect-ratio:1;right:9vw;top:24vh;cursor:grab;touch-action:none}
+.info{background:#dff6f2;padding:90px 6vw 130px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}.info h2{font-size:40px;line-height:1.05;letter-spacing:-.03em}
+@media(max-width:600px){.ball{top:auto;bottom:210px}}
+@media(prefers-reduced-transparency:reduce){.gl{background:#dff6f2;backdrop-filter:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lens" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="1" seed="4"/><feDisplacementMap in="SourceGraphic" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<main><section class="s"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1200" height="800" fill="#0a6c8f"/><path d="M0 0h1200v210Q900 330 600 250T0 330z" fill="#0f86a6"/><path d="M0 470q200-90 420-20t460-40 320 30v360H0z" fill="#38b2b5"/><path d="M0 560q240-80 460-10t420-50 320 40v260H0z" fill="#dff6f2"/><path d="M0 590q240-80 460-10t420-50 320 40v230H0z" fill="#f1d9a7"/><g><circle cx="940" cy="640" r="62" fill="#ff7b54"/><path d="M940 578v124M878 640h124M896 596l88 88M984 596l-88 88" stroke="#fff" stroke-width="12"/></g><g fill="#fff"><rect x="250" y="630" width="120" height="50" rx="8"/></g><path d="M270 630v50M300 630v50M330 630v50" stroke="#ff7b54" stroke-width="10"/><path d="M760 150l70 130H690z" fill="#fff"/><path d="M680 290h170l-30 34H710z" fill="#ff7b54"/></svg><h1>Tide<br>table</h1><div class="gl ball" aria-hidden="true"></div><div class="gl nav"><span class="lens"></span><button>Today</button><button>Waves</button><button>Wind</button><button>Map</button></div></section><section class="info"><h2>High water at 14:20</h2><p>The beach is widest at eight in the morning. By lunch the lower path is under water, so come back over the dunes.</p><p>Move the glass lens around the picture. The bar below bends the scene in the same way, so the view stays the main thing.</p></section></main>
+<script>const l=document.querySelector('.lens');document.querySelectorAll('.nav button').forEach((b,i)=>b.onclick=()=>l.style.transform='translateX('+i*100+'%)');const o=document.querySelector('.ball');o.onpointerdown=e=>{o.setPointerCapture(e.pointerId);const r=o.getBoundingClientRect(),dx=e.clientX-r.left,dy=e.clientY-r.top;o.onpointermove=m=>{o.style.cssText='right:auto;bottom:auto;left:'+(m.clientX-dx)+'px;top:'+(m.clientY-dy+scrollY)+'px'};o.onpointerup=()=>o.onpointermove=null}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

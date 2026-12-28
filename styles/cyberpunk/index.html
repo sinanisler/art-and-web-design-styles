@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyberpunk and Glitch web design example</title>
+<meta name="description" content="High tech, low rent: warning stripes, broken signals and shop signs in the rain.">
+<style>
+@font-face{font-family:"Chakra Petch";src:url(../../assets/fonts/chakra-petch-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Chakra Petch";src:url(../../assets/fonts/chakra-petch-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Big Shoulders Display";src:url(../../assets/fonts/big-shoulders-display-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Cyberpunk and Glitch */
+body{background:#fcee0a;color:#0a0a0c;font:500 16px/1.45 "Chakra Petch",sans-serif}
+.s{padding:20px 3vw 0}
+.top{display:flex;justify-content:space-between;gap:20px;font-size:14px;font-weight:700;border-bottom:3px solid;padding-bottom:10px}
+h1{position:relative;font:700 clamp(80px,21vw,320px)/.78 "Big Shoulders Display",sans-serif;font-weight:900;letter-spacing:-.04em;margin:.12em 0 .1em}
+h1::before,h1::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0}h1::before{color:#ff003c;animation:a 5s steps(1) infinite}h1::after{color:#00a4b8;animation:b 5s steps(1) infinite}
+@keyframes a{0%,90%,100%{opacity:0}91%{opacity:1;clip-path:inset(12% 0 62% 0);translate:-2% 0}94%{opacity:1;clip-path:inset(58% 0 12% 0);translate:2.5% 0}97%{opacity:0}}@keyframes b{0%,90%,100%{opacity:0}91%{opacity:1;clip-path:inset(55% 0 20% 0);translate:2% 0}94%{opacity:1;clip-path:inset(22% 0 60% 0);translate:-2% 0}97%{opacity:0}}
+.g{display:grid;grid-template-columns:1.5fr 1fr;gap:18px}
+.p{background:#0a0a0c;color:#fcee0a;clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px));padding:30px 34px 40px}
+.p svg{width:100%}.p h2{font:900 clamp(34px,4vw,56px)/.95 "Big Shoulders Display"}
+.q{display:grid;gap:18px;align-content:start}.wn{background:repeating-linear-gradient(135deg,#0a0a0c 0 22px,#fcee0a 22px 44px);padding:16px}.wn p{background:#fcee0a;padding:14px;font-weight:700}
+.b{display:block;background:#ff003c;color:#0a0a0c;font:900 32px/1 "Big Shoulders Display";padding:20px 26px;text-decoration:none;clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%)}.b:hover{background:#00e5ff}
+.r{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;padding:50px 0 130px}.r h2{font:900 34px/1 "Big Shoulders Display"}.r div{border-top:8px solid;padding-top:12px}
+@media(max-width:800px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="s"><div class="top"><span>Kiosk 14, lower market</span><span>No receipts</span></div><h1 data-t="NEW EYES">NEW EYES</h1><div class="g"><div class="p"><svg viewBox="0 0 700 300" role="img" aria-label="Mechanical eye diagram"><g fill="none" stroke="#fcee0a" stroke-width="3"><path d="M20 150Q190 10 350 10t330 140Q510 290 350 290T20 150z"/><circle cx="350" cy="150" r="118"/><circle cx="350" cy="150" r="92" stroke-width="20" stroke-dasharray="9 5"/><circle cx="350" cy="150" r="62"/><path d="M350 32V6M350 294v-26M232 150h-60M468 150h60M20 150h60M620 150h60"/></g><circle cx="350" cy="150" r="42" fill="#ff003c"/><path d="M350 118v64M318 150h64" stroke="#0a0a0c" stroke-width="7"/><g fill="#fcee0a" font-family="Chakra Petch" font-size="15"><text x="536" y="40">zoom ring, 40x</text><path d="M440 78 530 36" stroke="#fcee0a" stroke-width="2"/><text x="24" y="284">tear duct kept, you may cry</text><path d="M130 268l66-50" stroke="#fcee0a" stroke-width="2"/></g></svg><h2>See in the dark by Thursday</h2><p>Second-hand, fully cleaned, one careful owner. Fitting takes forty minutes. Bring a friend who can drive.</p></div><div class="q"><div class="wn"><p>Do not look at the sun, at police scanners or at your ex for the first three days.</p></div><a class="b" href="#r">Book the chair</a><svg viewBox="0 0 300 70" aria-hidden="true"><path d="M4 0v60M12 0v60M26 0v60M34 0v60M58 0v60M80 0v60M88 0v60M110 0v60M134 0v60M142 0v60M168 0v60M190 0v60M198 0v60M222 0v60M246 0v60M254 0v60M280 0v60M292 0v60" stroke="#0a0a0c" stroke-width="6"/></svg></div></div><section class="r" id="r"><div><h2>Left eye</h2><p>900 credits, brown or grey</p></div><div><h2>Both eyes</h2><p>1,600 credits, colours will match</p></div><div><h2>Changed your mind?</h2><p>We keep the originals in a labelled jar for one year.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

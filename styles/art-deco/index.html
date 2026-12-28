@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Art Deco web design example</title>
+<meta name="description" content="Sunbursts, stepped towers and brass on lacquer.">
+<style>
+@font-face{font-family:"Josefin Sans";src:url(../../assets/fonts/josefin-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Limelight";src:url(../../assets/fonts/limelight-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Art Deco */
+body{background:#06302b;color:#f6ecd4;font:400 19px/1.6 "Josefin Sans",sans-serif;text-align:center}
+.h{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 20px 60px}
+.h svg{position:absolute;left:50%;top:0;height:78%;transform:translateX(-50%);max-width:none;overflow:visible}
+h1{position:relative;font:400 clamp(62px,13vw,190px)/.9 "Limelight",serif;color:#d9b36c;background:#06302b;padding:.08em .2em 0;box-shadow:0 -3px 0 #d9b36c,0 -9px 0 #06302b,0 -10px 0 #d9b36c}
+.h p{position:relative;font-size:22px;padding:12px 14px 0;background:#06302b}
+.b{position:relative;display:inline-block;margin-top:22px;color:#06302b;background:#d9b36c;text-decoration:none;font-weight:600;padding:17px 44px 13px;clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,16px 100%,0 50%)}.b:hover{background:#f6ecd4}
+.f{height:80px;background:radial-gradient(circle at 50% 100%,#d9b36c 0 9px,#06302b 10px 20px,#d9b36c 21px 23px,#06302b 24px 32px,#d9b36c 33px 36px,#0000 37px) 0 0/72px 40px,radial-gradient(circle at 50% 100%,#d9b36c 0 9px,#06302b 10px 20px,#d9b36c 21px 23px,#06302b 24px 32px,#d9b36c 33px 36px,#0000 37px) 36px 20px/72px 40px}
+.m{max-width:1000px;margin:auto;padding:80px 24px 130px;display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:34px;align-items:end}.m div{border-top:6px solid #d9b36c;padding-top:20px;position:relative}.m div::before{content:"";position:absolute;left:0;right:0;top:0;border-top:1px solid #d9b36c;height:5px;border-bottom:1px solid #d9b36c}.m div:nth-child(2){padding-bottom:44px}.m h2{font:400 33px/1.1 "Limelight";color:#d9b36c;margin-bottom:8px}
+@media(max-width:760px){.m{grid-template-columns:1fr}.m div:nth-child(2){padding-bottom:0}.h svg{height:62%}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="-600 0 1200 760" aria-hidden="true"><g id="s" stroke="#d9b36c"></g><g fill="#06302b" stroke="#d9b36c" stroke-width="4"><path d="M-250 760V520h60V400h50V280h45V170h40V90h110v80h40v110h45v120h50v120h60v240z"/><path d="M-20 90 0 10l20 80z" fill="#d9b36c"/></g><g stroke="#d9b36c" stroke-width="3"><path d="M-30 170v590M-18 170v590M30 170v590M18 170v590M-70 290v470M70 290v470M-115 410v350M115 410v350M-165 530v230M165 530v230"/></g><path d="M0 130v630" stroke="#e0694f" stroke-width="10"/></svg><h1>Astoria</h1><p>One screen, 400 velvet seats and an organ that rises from the floor</p><a class="b" href="#m">See tonight's picture</a></section><div class="f" aria-hidden="true"></div><section class="m" id="m"><div><h2>Half past five</h2><p>The matinee. Bring your aunt.</p></div><div><h2>Eight o'clock</h2><p>The main picture, with ten minutes of organ before the curtain. Evening dress is welcome and never required.</p></div><div><h2>Midnight</h2><p>Something you should not see alone.</p></div></section></main>
+<script>let q='';for(let i=0;i<=72;i++){const a=Math.PI+i*Math.PI/72;q+=`<path stroke-width="${i%6?1.4:5}" d="M${(Math.cos(a)*150).toFixed(1)} ${(560+Math.sin(a)*150).toFixed(1)}L${(Math.cos(a)*1100).toFixed(1)} ${(560+Math.sin(a)*1100).toFixed(1)}"/>`}s.innerHTML=q</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

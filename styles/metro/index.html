@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metro Tiles web design example</title>
+<meta name="description" content="Transit signage as an interface: live tiles, light type, content cropped at the edge.">
+<style>
+@font-face{font-family:"Open Sans";src:url(../../assets/fonts/open-sans-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Metro Tiles */
+body{background:#0c0c0c;color:#fff;font:400 16px/1.4 "Open Sans",sans-serif;padding:32px 0 100px 5vw}
+h1{font-weight:300;font-size:clamp(60px,13vw,190px);line-height:1;letter-spacing:-.04em;white-space:nowrap;margin-bottom:28px;overflow:hidden;padding-bottom:.12em}
+.p{display:flex;gap:56px;overflow-x:auto;padding:0 5vw 20px 0;scrollbar-color:#666 #0c0c0c}
+h2{font-weight:300;font-size:30px;margin-bottom:14px}
+.t{display:grid;grid-template-columns:repeat(4,132px);grid-auto-rows:132px;gap:8px}
+.t>*{position:relative;padding:12px;color:#fff;text-decoration:none;background:#0050ef;display:flex;flex-direction:column;justify-content:flex-end;font-size:14px}.t>a:hover{outline:3px solid #fff8}
+.w{grid-column:span 2}.b{grid-column:span 2;grid-row:span 2}.m{background:#c4006a}.g{background:#007a3d}.a{background:#f0a30a;color:#0c0c0c!important}.k{background:#333}
+.n{font-weight:300;font-size:64px;line-height:1;margin-bottom:auto}.w .n{font-size:52px}.b .n{font-size:120px}
+.f{padding:0!important;background:none!important;perspective:800px}.f div{position:absolute;inset:0;padding:12px;display:flex;align-items:flex-end;backface-visibility:hidden;animation:f 8s infinite}.f div+div{animation-name:g}@keyframes f{0%,45%{transform:rotateX(0)}50%,95%{transform:rotateX(180deg)}100%{transform:rotateX(360deg)}}@keyframes g{0%,45%{transform:rotateX(180deg)}50%,95%{transform:rotateX(360deg)}100%{transform:rotateX(540deg)}}
+@media(max-width:600px){.t{grid-template-columns:repeat(4,76px);grid-auto-rows:76px}.t>*{font-size:11px;padding:8px}.f div{padding:8px}.n{font-size:32px}.w .n{font-size:34px}.b .n{font-size:76px}.p{gap:32px}}
+</style>
+</head>
+<body>
+<h1>north line today</h1><main class="p"><section><h2>departures</h2><div class="t"><a class="b" href="#"><span class="n">4</span>minutes to the harbour train, platform 2</a><a class="w m" href="#"><span class="n">09:42</span>airport express</a><a class="g" href="#"><span class="n">7</span>tram</a><div class="f"><div style="background:#f0a30a;color:#0c0c0c">bus 31</div><div style="background:#f0a30a;color:#0c0c0c">2 min late</div></div><a class="w k" href="#">lifts working at all stations</a><a class="w g" href="#"><span class="n">€2.40</span>day ticket left on your card</a></div></section>
+<section><h2>your trip</h2><div class="t"><a class="w a" href="#"><span class="n">18°</span>clear in the old town</a><a class="b m" href="#"><span class="n">23</span>stops saved this week</a><a class="w" href="#">home by 18:10 if you leave now</a><div class="f"><div style="background:#007a3d">quiet car</div><div style="background:#007a3d">number 5</div></div><a class="k" href="#">lost and found</a><a class="w" href="#">map</a></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

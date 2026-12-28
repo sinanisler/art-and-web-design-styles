@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurora Gradient web design example</title>
+<meta name="description" content="Slow curtains of blurred light carry the mood, not the layout.">
+<style>
+@font-face{font-family:"Manrope";src:url(../../assets/fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Aurora Gradient */
+body{background:#04121f;color:#eaf6f4;font:300 18px/1.65 "Manrope",sans-serif}
+.s{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:32px 6vw 110px}
+.au{position:absolute;inset:-10% -10% 20%;filter:blur(46px);z-index:0;opacity:.72}
+.au i{position:absolute;bottom:10%;width:34%;height:80%;border-radius:50% 50% 10% 10%;mix-blend-mode:screen;transform-origin:50% 100%;animation:d 22s ease-in-out infinite alternate}
+.au i:nth-child(1){left:2%;background:linear-gradient(#6b4bd800,#6b4bd8 40%,#3df5a5 88%,#0000);--r:8deg}.au i:nth-child(2){left:28%;height:95%;background:linear-gradient(#1aa7b800,#1aa7b8 45%,#3df5a5 85%,#0000);--r:-7deg;animation-duration:17s}.au i:nth-child(3){left:58%;height:70%;background:linear-gradient(#6b4bd800,#1aa7b8 50%,#3df5a5 90%,#0000);--r:10deg;animation-duration:26s}
+@keyframes d{from{transform:skewX(calc(var(--r)*-1)) scaleX(.8)}to{transform:skewX(var(--r)) scaleX(1.25) translateX(6%)}}
+.gr{position:absolute;inset:0;width:100%;height:100%;opacity:.22;mix-blend-mode:overlay}
+.mt{position:absolute;left:0;bottom:-1px;width:100%;height:34%}
+.s>*:not(.au,.gr,.mt){position:relative;z-index:1}
+nav{display:flex;justify-content:space-between;font-weight:500}nav a{text-decoration:none}
+h1{font-weight:200;font-size:clamp(46px,8.4vw,128px);line-height:1;letter-spacing:-.045em;max-width:10ch}
+.k{display:grid;grid-template-columns:1fr auto;align-items:end;gap:28px}.k p{max-width:38ch;font-weight:400}.k a{border:1px solid #eaf6f4;border-radius:60px;padding:16px 30px;text-decoration:none;font-weight:500;background:#04121f99}.k a:hover{background:#eaf6f4;color:#04121f}
+.n{padding:14vh 6vw 20vh;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:48px}.n h2{font-weight:300;font-size:34px;line-height:1.2;margin-bottom:12px}
+@media(max-width:700px){.k{grid-template-columns:1fr}.k a{justify-self:start}}
+</style>
+</head>
+<body>
+<main><section class="s"><div class="au" aria-hidden="true"><i></i><i></i><i></i></div><svg class="gr" aria-hidden="true"><filter id="g"><feTurbulence baseFrequency=".9" numOctaves="2"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg><svg class="mt" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 180 130 90l90 60 150-130 120 120 90-50 160 110 130-150 170 140 160-80v190H0z" fill="#071c2c"/><path d="M0 230l180-70 200 60 230-60 220 70 370-60v130H0z" fill="#04121f"/></svg><nav><a href="#">Polarnatt</a><a href="#n">Forecast</a></nav><h1>Tonight the sky is awake</h1><div class="k"><p>We watch the solar wind so you can sleep. When the lights reach your valley, we ring once.</p><a href="#n">Ring me tonight</a></div></section>
+<section class="n" id="n"><div><h2>Strong after 23:00</h2><p>Look north, low above the ridge. The best hour is before one.</p></div><div><h2>Almost no cloud</h2><p>A thin layer passes at midnight and is gone twenty minutes later.</p></div><div><h2>Minus nine</h2><p>Bring the thick gloves. Phones lose power fast in this cold.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

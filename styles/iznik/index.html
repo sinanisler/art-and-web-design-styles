@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iznik Tile web design example</title>
+<meta name="description" content="Tulips, carnations and curling leaves in cobalt, turquoise and a raised tomato red.">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(../../assets/fonts/cormorant-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Marcellus";src:url(../../assets/fonts/marcellus-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Iznik Tile */
+body{background:#17409a;color:#122a63;font:500 19px/1.6 "Cormorant Garamond",serif;font-weight:600}
+.w{position:relative;min-height:100vh;display:grid;place-items:center;padding:70px 20px}
+.w>svg{position:absolute;inset:0;width:100%;height:100%}
+.n{position:relative;width:min(600px,100%);background:#17409a;padding:12px;clip-path:polygon(0 100%,0 26%,8% 21%,18% 18%,28% 12%,38% 9%,45% 4%,50% 0,55% 4%,62% 9%,72% 12%,82% 18%,92% 21%,100% 26%,100% 100%)}
+.n>div{background:#f7faf8;clip-path:inherit;padding:150px clamp(20px,6vw,60px) 50px;text-align:center}
+h1{font:400 clamp(44px,7vw,76px)/.95 "Marcellus",serif;color:#17409a;margin-bottom:14px}.n p{font-size:22px;line-height:1.4}
+.n a{display:inline-block;margin-top:22px;background:#d63a22;color:#fff;text-decoration:none;font-size:21px;padding:13px 32px;border-radius:40px}
+.b{height:74px;background:#1aa3b5;border:solid #17409a;border-width:8px 0}
+.g{background:#f7faf8;padding:70px 6vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:44px;text-align:center}.g svg{height:120px}.g h2{font:400 31px/1.1 "Marcellus";color:#17409a;margin:10px 0 6px}.g p{font-size:21px;line-height:1.45}
+@media(max-width:760px){.g{grid-template-columns:1fr}.n>div{padding-top:120px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="tu"><path d="M0 0C-26-8-30-44-18-74c6 14 10 18 18 22 8-4 12-8 18-22C30-44 26-8 0 0z" fill="#d63a22"/><path d="M0-4C-12-20-10-46 0-84 10-46 12-20 0-4z" fill="#f7faf8"/><path d="M0-10c-4-12-4-30 0-48 4 18 4 36 0 48z" fill="#d63a22"/></g><g id="ca"><path d="M0 0C-14-6-16-20-12-30h24c4 10 2 24-12 30z" fill="#2c8a5f"/><path d="M-12-28l-34-14 8-8-10-10 14-4-4-14 14 2 4-14 12 8 8-12 8 12 12-8 4 14 14-2-4 14 14 4-10 10 8 8-34 14z" fill="#d63a22"/><path d="M0-32v-38M-9-34l-16-28M9-34l16-28" fill="none"/></g><g id="lf"><path d="M0 0C-40-30-60-90-30-160c2 14 10 14 14 20-4 10 4 14 6 22-6 10 4 14 4 24-6 8 2 14 2 24-4 10 0 14 4 70z" fill="#1aa3b5"/><path d="M-2-6C-22-50-30-90-28-140" fill="none"/></g><pattern id="tl" width="320" height="320" patternUnits="userSpaceOnUse"><rect width="320" height="320" fill="#f7faf8"/><g stroke="#17409a" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><g id="hf"><path d="M160 320C150 250 90 250 80 190M160 300C158 200 110 170 100 96M160 320V150" fill="none" stroke="#2c8a5f" stroke-width="6"/><use href="#lf" transform="translate(150 314) rotate(-46) scale(1.05)"/><use href="#tu" transform="translate(80 194) rotate(-28)"/><use href="#ca" transform="translate(100 100) rotate(-12) scale(.86)"/><path d="M118 232q-26 2-34 24 26 2 34-24z" fill="#2c8a5f"/><path d="M0 0h52q-6 46-52 52zM0 320v-52q46 6 52 52z" fill="#17409a"/><path d="M0 0h30q-4 26-30 30zM0 320v-30q26 4 30 30z" fill="#1aa3b5"/></g><use href="#hf" transform="matrix(-1 0 0 1 320 0)"/><use href="#tu" transform="translate(160 156) scale(1.3)"/></g><path d="M0 0h320v320H0z" fill="none" stroke="#17409a" stroke-opacity=".35" stroke-width="2"/></pattern><pattern id="bp" width="100" height="58" patternUnits="userSpaceOnUse"><path d="M0 29Q25-10 50 29T100 29" fill="none" stroke="#f7faf8" stroke-width="5"/><circle cx="25" cy="34" r="10" fill="#d63a22" stroke="#f7faf8" stroke-width="3"/><circle cx="75" cy="24" r="10" fill="#17409a" stroke="#f7faf8" stroke-width="3"/></pattern></defs></svg><main><section class="w"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#tl)"/></svg><div class="n"><div><h1>The Tulip Bath</h1><p>A small hammam from 1584, warm again after ninety years. Marble, steam and a glass of tea afterwards.</p><a href="#g">Choose an hour</a></div></div></section><svg class="b" width="100%" style="display:block" aria-hidden="true"><rect width="100%" height="100%" fill="url(#bp)"/></svg><section class="g" id="g"><div><svg viewBox="-50 -100 100 110" stroke="#17409a" stroke-width="3" aria-hidden="true"><use href="#tu"/></svg><h2>Steam</h2><p>Lie on the warm stone and look up at the stars in the dome.</p></div><div><svg viewBox="-60 -110 120 120" stroke="#17409a" stroke-width="3" aria-hidden="true"><use href="#ca"/></svg><h2>Scrub</h2><p>Ayla has thirty years of practice and no mercy.</p></div><div><svg viewBox="-70 -170 90 180" stroke="#17409a" stroke-width="3" aria-hidden="true"><use href="#lf"/></svg><h2>Rest</h2><p>A towel, a quiet room, and tea until you remember your name.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seventies Retro web design example</title>
+<meta name="description" content="Warm stripes that run around the room and never hit a corner.">
+<style>
+@font-face{font-family:"Outfit";src:url(../../assets/fonts/outfit-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Chango";src:url(../../assets/fonts/chango-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Seventies Retro */
+body{background:#fbe8c4;color:#4a2412;font:500 19px/1.5 "Outfit",sans-serif;overflow-x:clip}
+.h{position:relative;min-height:max(100vh,700px);overflow:hidden}.h>svg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:relative;font:400 clamp(62px,7.6vw,124px)/.86 "Chango",serif;letter-spacing:-.07em;padding:9vh 0 0 5vw;max-width:8.4em}
+.h div{position:absolute;left:5vw;bottom:76px;max-width:330px}.h a{display:inline-block;margin-top:16px;background:#4a2412;color:#fbe8c4;border-radius:40px;padding:14px 28px;text-decoration:none;font-weight:700}
+.g{background:#4a2412;padding:70px 5vw 140px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.g div{border-radius:50px/60px;padding:40px 32px;color:#36190b}.g h2{font:400 27px/1 "Chango";letter-spacing:-.05em;margin-bottom:10px}
+@media(max-width:800px){.g{grid-template-columns:1fr}.h>svg{width:auto;left:auto;right:-40px;max-width:none;top:300px;height:calc(100% - 300px)}h1{font-size:15.5vw}.h div{background:#fbe8c4;border-radius:30px;padding:18px;bottom:80px;left:4vw}}
+</style>
+</head>
+<body>
+<main><section class="h"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke-width="37"><path stroke="#4a2412" d="M-40 410H560A120 120 0 0 0 680 290A250 250 0 0 1 1180 290V840"/><path stroke="#e8641b" d="M-40 446H560A156 156 0 0 0 716 290A214 214 0 0 1 1144 290V840"/><path stroke="#f3a829" d="M-40 482H560A192 192 0 0 0 752 290A178 178 0 0 1 1108 290V840"/><path stroke="#7b8236" d="M-40 518H560A228 228 0 0 0 788 290A142 142 0 0 1 1072 290V840"/></g><g><circle cx="560" cy="800" r="150" fill="#f3a829"/><circle cx="560" cy="800" r="112" fill="#e8641b"/><circle cx="560" cy="800" r="74" fill="#4a2412"/></g></svg><h1>Slow roads, loud radio</h1><div><p>We rent out nine restored camper vans. They are orange inside as well.</p><a href="#g">Pick your van</a></div></section><section class="g" id="g"><div style="background:#f3a829"><h2>Big Marta</h2><p>Sleeps four. Top speed on a hill is a brisk walk.</p></div><div style="background:#e8641b"><h2>Sundance</h2><p>Sleeps two. Comes with a tape deck and five good tapes.</p></div><div style="background:#aab05a"><h2>The Avocado</h2><p>Sleeps three. Everything in it is green, including the kettle.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

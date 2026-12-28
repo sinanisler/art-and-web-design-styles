@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Material Design web design example</title>
+<meta name="description" content="Surfaces that behave like paper: they stack, lift and answer touch.">
+<style>
+@font-face{font-family:"Roboto Flex";src:url(../../assets/fonts/roboto-flex-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-stretch:25% 151%;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Material Design */
+body{background:#f7fbf2;color:#181d18;font:400 16px/1.5 "Roboto Flex",sans-serif;display:grid;grid-template-columns:96px 1fr;min-height:100vh}
+aside{display:flex;flex-direction:column;gap:22px;align-items:center;padding:28px 0;background:#ecf0e6}
+aside a{font-size:12px;font-weight:600;text-decoration:none;text-align:center}aside i{display:grid;place-items:center;width:58px;height:34px;border-radius:18px;margin:0 auto 4px}aside a:hover i{background:#dfe5d8}aside .on i{background:#b9f0b8}aside svg{width:22px}
+main{padding:40px clamp(16px,4vw,56px) 130px;max-width:1200px}
+h1{font-size:clamp(34px,5vw,57px);font-weight:400;line-height:1.12}h1+p{margin:8px 0 24px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+button{border:0;cursor:pointer;position:relative;overflow:hidden}
+.chips button{border:1px solid #717a6e;background:none;border-radius:8px;padding:8px 16px;font-weight:500}.chips .on{background:#b9f0b8;border-color:#b9f0b8}
+.g{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+.c{border-radius:28px;background:#e6eae0;overflow:hidden}.c svg{display:block;width:100%}.c div{padding:24px}.c h2{font-weight:400;font-size:28px;line-height:1.2}
+.pill{background:#37693d;color:#fff;border-radius:40px;padding:14px 26px;font-weight:600;margin-top:18px}
+.l{padding:10px 0}.l li{display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;padding:14px 24px}.l b{font-weight:500;display:block}.l span{font-size:14px;color:#414941}.l i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#bcebee;font-style:normal;font-weight:600}
+.l li:nth-child(2) i{background:#ffdcbe}.l li:nth-child(3) i{border-radius:14px;background:#b9f0b8}
+.fab{position:fixed;right:28px;bottom:88px;background:#b9f0b8;color:#002108;border-radius:20px;padding:20px 24px;font-weight:600;box-shadow:0 4px 8px 3px #0002,0 1px 3px #0004}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.2;transform:translate(-50%,-50%);animation:r .5s forwards;pointer-events:none}@keyframes r{from{width:0;height:0}to{width:400px;height:400px;opacity:0}}
+@media(max-width:760px){body{display:block}aside{position:fixed;z-index:2;bottom:0;left:0;right:0;flex-direction:row;justify-content:space-around;padding:10px 0 60px}.g{grid-template-columns:1fr}main{padding-bottom:230px}.fab{bottom:140px;right:16px}}
+</style>
+</head>
+<body>
+<aside><a href="#" class="on"><i><svg viewBox="0 0 24 24"><path d="M12 2C7 8 5 11 5 15a7 7 0 0 0 14 0c0-4-2-7-7-13z"/></svg></i>Water</a><a href="#"><i><svg viewBox="0 0 24 24"><path d="M4 20C4 9 10 4 21 3c0 11-5 16-13 15l-3 3z"/></svg></i>Plants</a><a href="#"><i><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM7 2h2v4H7zM15 2h2v4h-2z"/></svg></i>Plan</a></aside>
+<main><h1>Three plants are thirsty</h1><p>Monday, warm and dry. Water before ten.</p><div class="chips"><button class="on">Today</button><button>Balcony</button><button>Kitchen</button><button>North window</button></div>
+<div class="g"><article class="c"><svg viewBox="0 0 600 300"><rect width="600" height="300" fill="#9dd49e"/><circle cx="470" cy="90" r="60" fill="#ffdcbe"/><path d="M240 300C240 180 180 120 90 90c0 90 50 150 150 170zM250 300C240 150 300 60 400 40c10 120-50 190-150 230z" fill="#37693d"/><path d="M245 300C250 200 300 120 390 50" stroke="#9dd49e" stroke-width="4" fill="none"/></svg><div><h2>Monstera on the balcony</h2><p>Last watered nine days ago. Give it half a litre.</p><button class="pill">Mark as watered</button></div></article>
+<article class="c"><ul class="l"><li><i>B</i><div><b>Basil</b><span>Kitchen, a small glass</span></div>200 ml</li><li><i>F</i><div><b>Fern</b><span>North window, mist it</span></div>Mist</li><li><i>O</i><div><b>Olive tree</b><span>Balcony, can wait</span></div>Thu</li><li><i>A</i><div><b>Aloe</b><span>Leave it alone</span></div>Jan</li></ul></article></div></main><button class="fab">Add plant</button>
+<script>document.addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(!b)return;const r=b.getBoundingClientRect(),s=document.createElement('span');s.className='rip';s.style.left=e.clientX-r.left+'px';s.style.top=e.clientY-r.top+'px';b.append(s);setTimeout(()=>s.remove(),520)});document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>b.classList.toggle('on'))</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Art and 8-Bit web design example</title>
+<meta name="description" content="Every square is placed by hand on a tiny grid.">
+<style>
+@font-face{font-family:"VT323";src:url(../../assets/fonts/vt323-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Press Start 2P";src:url(../../assets/fonts/press-start-2p-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Pixel Art and 8-Bit */
+body{background:#1d2b53;color:#fff1e8;font:400 20px/1.35 "VT323",monospace;padding-bottom:80px}
+canvas{display:block;width:100%;image-rendering:pixelated;touch-action:manipulation;cursor:pointer}
+h1{position:absolute;top:26px;left:0;right:0;text-align:center;font:400 clamp(22px,5.2vw,60px)/1.35 "Press Start 2P",monospace;color:#ffcc33;text-shadow:.08em .08em 0 #7e2553;padding:0 10px}
+.x{background:#000;margin:0 auto;max-width:900px;padding:24px 26px;box-shadow:0 -8px #fff1e8,0 8px #fff1e8,-8px 0 #fff1e8,8px 0 #fff1e8;font-size:26px;min-height:152px;position:relative;top:-40px;width:calc(100% - 40px)}
+.x button{position:absolute;right:16px;bottom:12px;background:none;border:0;color:#ffcc33;cursor:pointer;font:400 14px "Press Start 2P"}
+.i{max-width:900px;margin:10px auto;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:26px;font-size:24px}.i h2{font:400 15px/1.5 "Press Start 2P";color:#ffcc33;margin-bottom:8px}
+</style>
+</head>
+<body>
+<main style="position:relative"><h1>The Last Kebab</h1><canvas id="c" width="256" height="128" aria-label="Pixel landscape. Press to jump."></canvas><div class="x"><p id="t" aria-live="polite"></p><button id="b">Next</button></div><section class="i"><div><h2>Walk</h2><p>Six streets, all of them longer than they look.</p></div><div><h2>Jump</h2><p>Tap the picture. Cats do not move for anyone.</p></div><div><h2>Eat</h2><p>Only if you get there before the light goes off.</p></div></section></main>
+<script>const x=c.getContext('2d'),R=(k,a,b,w,h)=>{x.fillStyle=k;x.fillRect(a|0,b|0,w,h)},SP=[['..rrrr..','.rrrrrr.','.hssks..','.sssssss','..ssss..','.gggggg.','sggggggs','.gggggg.','..bbbb..','..b..b..','.bb..bb.'],['..rrrr..','.rrrrrr.','.hssks..','.sssssss','..ssss..','.gggggg.','.sgggs..','.gggggg.','..bbbb..','.b...b..','bb...bb.']],P={r:'#ff4d6d',h:'#5f3a25',s:'#ffccaa',k:'#000',g:'#ffcc33',b:'#29adff'},CAT=['k...k...','kkkkk..k','kykyk..k','kkkkkkk.','.kkkkkk.','.k.k.k..'],Q={k:'#0b0f22',y:'#00e436'};const D=(m,p,a,b)=>m.forEach((r,j)=>[...r].forEach((v,i)=>p[v]&&R(p[v],a+i,b+j,1,1)));let t=0,j=0,v=0;const still=matchMedia('(prefers-reduced-motion:reduce)').matches;const F=()=>{R('#1d2b53',0,0,256,128);for(let i=0;i<40;i++)R(i%5?'#83769c':'#fff1e8',i*i*37%256,(i*31+i*i*3)%70,1,1);[[207,30,8,22],[203,32,16,18],[200,35,22,12]].forEach(q=>R('#fff1e8',...q));for(let i=0;i<9;i++){const a=((i*34-t*.3)%306+306)%306-34,h=22+i*17%26;R('#141c3a',a,100-h,28,h);for(let q=0;q<h-8;q+=7)for(let w=0;w<3;w++)if((i*7+q+w*5)%4)R('#ffa300',a+4+w*8,104-h+q,3,3)}const s=((300-t)%420+420)%420-80;R('#7e2553',s,72,44,28);R('#ff4d6d',s-2,68,48,5);for(let i=0;i<6;i++)R('#fff1e8',s-2+i*8,73,4,4);R('#ffcc33',s+6,80,16,12);R('#5f3a25',s+28,80,10,20);R('#00a35a',0,100,256,28);R('#008751',0,103,256,25);for(let i=0;i<20;i++)R('#00c46a',((i*23-t)%256+256)%256,106+i*7%18,4,1);D(CAT,Q,((180-t*1)%330+330)%330-20,94);if(j||v){j+=v;v-=.5;if(j<=0)j=v=0}D(SP[j?1:(t>>3)%2],P,60,89-j);t++};const S=['Hero: It is 02:51. The light is still on.','Cat: You will not make it.','Hero: I have made it every Friday since school.','Cat: They are out of garlic sauce.','Hero: ...then I will run.'];let n=0,ti;const say=()=>{clearInterval(ti);const m=S[n++%S.length];if(still){document.getElementById('t').textContent=m;return}let i=0;ti=setInterval(()=>{document.getElementById('t').textContent=m.slice(0,++i);if(i>=m.length)clearInterval(ti)},28)};b.onclick=say;c.onpointerdown=()=>{if(!j)v=5};say();if(still){t=170;F()}else{t=150;setInterval(F,50)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

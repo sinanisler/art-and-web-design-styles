@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acid Graphics web design example</title>
+<meta name="description" content="Rave flyers from a warped scanner: liquid metal, spikes and sour colour.">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(../../assets/fonts/space-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url(../../assets/fonts/unifrakturcook-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Acid Graphics */
+body{background:#c8ff00;color:#050505;font:500 14px/1.35 "Space Grotesk",sans-serif}
+.s{position:relative;height:max(100vh,680px);overflow:hidden}
+.s svg.bg{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:0;right:0;top:50%;text-align:center;font:400 clamp(100px,25vw,380px)/.7 "UnifrakturCook",serif;transform:translateY(-54%) scaleY(1.9);color:#6a00ff;-webkit-text-stroke:.045em #c8ff00;paint-order:stroke fill}
+.c{position:absolute;width:210px;background:#c8ff00;padding:4px 6px}.c1{left:20px;top:20px}.c2{right:20px;top:20px;text-align:right}.c3{left:20px;bottom:80px}.c4{right:20px;bottom:80px;text-align:right}
+.e{background:#050505;color:#d5d8dc;padding:40px 20px 120px}.e li{display:grid;grid-template-columns:90px 1fr auto;gap:16px;align-items:baseline;border-bottom:1px solid #555;padding:10px 0;font-size:16px}.e b{font:400 clamp(38px,8vw,110px)/.95 "UnifrakturCook";color:#c8ff00}
+.e a{display:inline-block;margin-top:30px;background:#6a00ff;color:#fff;font-size:20px;padding:16px 28px;text-decoration:none;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+@media(max-width:600px){.c{width:42vw}.e li{grid-template-columns:56px 1fr}.e li span:last-child{grid-column:2}}
+</style>
+</head>
+<body>
+<main><section class="s"><svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><filter id="lq" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".0045 .007" numOctaves="2" seed="11" result="n"/><feGaussianBlur in="SourceAlpha" stdDeviation="40" result="b"/><feComposite in="n" in2="b" operator="arithmetic" k1="1.5" k2="0" k3=".35" result="m"/><feColorMatrix in="n" values=".9 .5 0 0 -.1 .9 .5 0 0 -.1 .9 .5 0 0 -.1 0 0 0 0 1" result="g"/><feGaussianBlur in="SourceGraphic" stdDeviation="46" result="q"/><feBlend in="g" in2="q" mode="difference" result="z"/><feComponentTransfer in="z"><feFuncR type="table" tableValues="0 1 .1 .9 .05 .75 1 .2 0 .95 .4 1 .1 .8 1"/><feFuncG type="table" tableValues="0 1 .1 .9 .06 .78 1 .2 0 .96 .42 1 .1 .82 1"/><feFuncB type="table" tableValues="0 1 .14 .95 .1 .82 1 .28 .05 1 .5 1 .16 .9 1"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/></filter></defs><g id="wf" fill="none" stroke="#050505" stroke-width="1.6"></g><path filter="url(#lq)" fill="#888" d="M600 150c120-60 230 10 250 120 14 80 130 90 120 190-10 90-130 70-190 130-70 70-120 100-200 70-80-28-90-110-180-130-100-22-190-60-170-150 20-84 120-60 180-110 60-52 90-80 190-120z"/><g fill="#050505"><path d="M170 210l9 61 61 9-61 9-9 61-9-61-61-9 61-9zM1040 600l7 46 46 7-46 7-7 46-7-46-46-7 46-7z"/></g></svg><p class="c c1">Contents: four rooms, two floors, one exit. Keep away from daylight.</p><p class="c c2">Active from 23:00<br>Expires at 07:00</p><h1>Sour</h1><p class="c c3">In case of contact with eyes, keep dancing.</p><p class="c c4">Store upright in the old dye works, Canal Road</p></section><section class="e"><ul><li><span>Room 1</span><b>Vera Halogen</b><span>fast</span></li><li><span>Room 2</span><b>Low Tide Unit</b><span>slow</span></li><li><span>Room 3</span><b>Mother of Static</b><span>live</span></li><li><span>Room 4</span><b>Nobody</b><span>silence, chairs</span></li></ul><a href="#">Get on the list</a></section></main>
+<script>let p='';for(let i=1;i<18;i++){const t=i/18*Math.PI,y=400-370*Math.cos(t),r=560*Math.sin(t);p+=`<ellipse cx="600" cy="${y}" rx="${r}" ry="${r*.2}"/>`}for(let i=0;i<16;i++){const a=i/16*Math.PI;p+=`<ellipse cx="600" cy="400" rx="${Math.abs(560*Math.cos(a))}" ry="370"/>`}wf.innerHTML=p</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

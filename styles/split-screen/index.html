@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Split Screen web design example</title>
+<meta name="description" content="Two equal worlds side by side, and the visitor picks one.">
+<style>
+@font-face{font-family:"Jost";src:url(../../assets/fonts/jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Split Screen */
+body{background:#15193b;font:500 18px/1.5 "Jost",sans-serif}
+.s{position:relative;height:100vh;min-height:620px;overflow:hidden;--x:50%}
+.h{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:34px 5vw 100px}
+.d{background:#ffd23f;color:#3a2500;clip-path:inset(0 calc(100% - var(--x)) 0 0)}.n{background:#15193b;color:#c9d1ff;clip-path:inset(0 0 0 var(--x));align-items:flex-end;text-align:right}
+.h svg{position:absolute;left:0;top:0;width:100%;height:100%}.h>*:not(svg){position:relative}
+h1,h2{font-weight:600;font-size:clamp(44px,7.4vw,116px);line-height:.92;letter-spacing:-.035em;max-width:5.2em}
+.h p{max-width:27ch;margin-bottom:18px}.h a{display:inline-block;padding:14px 26px;text-decoration:none;font-weight:600;border:2px solid}
+.g{position:absolute;top:0;bottom:0;left:var(--x);width:44px;margin-left:-22px;cursor:ew-resize;touch-action:none;border:0;background:linear-gradient(90deg,#0000 20px,#fff 20px 24px,#0000 24px)}.g::after{content:"";position:absolute;left:0;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;background:#fff}
+@media(max-width:700px){.s{height:auto;min-height:0;overflow:visible}.h{position:relative;clip-path:none;height:78vh;min-height:520px;padding-bottom:34px}.n{padding-bottom:100px}.g{display:none}.h svg circle{transform:scale(.66);transform-origin:600px 300px}}
+</style>
+</head>
+<body>
+<main class="s"><section class="h d"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="600" cy="400" r="210" fill="#fff3bf"/><path d="M0 610q300-90 600-20t600-30v240H0z" fill="#f2a900"/><path d="M0 690q300-60 600 0t600-30v140H0z" fill="#d98a00"/></svg><h1>Wide awake</h1><div><p>Light roast from Huila. Tastes like orange peel and good news.</p><a href="#">Buy the morning bag</a></div></section><section class="h n"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#fff"><circle cx="820" cy="120" r="3"/><circle cx="960" cy="220" r="4"/><circle cx="1090" cy="90" r="3"/><circle cx="740" cy="250" r="2"/><circle cx="1040" cy="340" r="3"/><circle cx="880" cy="330" r="2"/></g><circle cx="600" cy="400" r="210" fill="#e6e9ff"/><circle cx="690" cy="350" r="34" fill="#c3c9ee"/><circle cx="650" cy="470" r="50" fill="#c3c9ee"/><circle cx="740" cy="430" r="18" fill="#c3c9ee"/><path d="M0 610q300-90 600-20t600-30v240H0z" fill="#262c60"/><path d="M0 690q300-60 600 0t600-30v140H0z" fill="#0c0f29"/></svg><h2>Half asleep</h2><div><p>The same farm, without the caffeine. Tastes like cocoa and closing time.</p><a href="#">Buy the evening bag</a></div></section><button class="g" aria-label="Drag to compare. Use the arrow keys."></button></main>
+<script>const s=document.querySelector('.s'),g=document.querySelector('.g');let x=50;const set=v=>{x=Math.max(8,Math.min(92,v));s.style.setProperty('--x',x+'%')};g.onpointerdown=e=>{g.setPointerCapture(e.pointerId);g.onpointermove=m=>set(m.clientX/innerWidth*100);g.onpointerup=()=>g.onpointermove=null};g.onkeydown=e=>{if(e.key=='ArrowLeft')set(x-4);if(e.key=='ArrowRight')set(x+4)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

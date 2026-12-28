@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Web 2.0 Gloss web design example</title>
+<meta name="description" content="Glossy buttons, mirror reflections and a starburst that says beta.">
+<style>
+@font-face{font-family:"Open Sans";src:url(../../assets/fonts/open-sans-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Web 2.0 Gloss */
+body{font:400 16px/1.55 "Open Sans",sans-serif;color:#44525c;background:#fff}
+header{background:linear-gradient(#0f5e9c,#2a8fd8 60%,#7cc4f2);color:#fff;padding:26px 20px 70px;position:relative}
+.w{max-width:960px;margin:auto;position:relative}
+.lg{font-size:64px;font-weight:800;letter-spacing:-.05em;line-height:1;-webkit-box-reflect:below -14px linear-gradient(#0000 40%,#fff5);display:inline-block;text-shadow:0 2px 2px #0b466f88;font-family:"Nunito"}
+h1{font-size:clamp(30px,5vw,46px);font-weight:300;line-height:1.15;margin:66px 0 26px;max-width:14em;text-shadow:0 1px 2px #0b466f}
+.b{display:inline-block;color:#fff;font-weight:700;font-size:25px;text-decoration:none;padding:17px 42px;border-radius:16px;border:1px solid #4d8507;background:linear-gradient(#b5e36a,#8fcf33 49%,#6db009 51%,#8ed22b);box-shadow:inset 0 1px 0 #fff9,0 3px 8px #0005;text-shadow:0 -1px 1px #3e6d00}.b:hover{filter:brightness(1.08)}
+.st{position:absolute;right:0;top:4px;width:170px;filter:drop-shadow(0 4px 5px #0005)}
+.m{margin-top:-34px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:0 20px}.m>div{border:1px solid #c5d5df;border-radius:14px;background:linear-gradient(#fff 30%,#e7f1f7);padding:22px;box-shadow:0 2px 6px #0002}.m h2{font-size:21px;color:#1b73b3;margin:8px 0}
+.i{width:60px;height:60px;border-radius:15px;display:grid;place-items:center;color:#fff;font:800 34px "Nunito";background:linear-gradient(#ffc36b,#ff9d1e 49%,#f07c00 51%,#ffa733);border:1px solid #c96500;box-shadow:inset 0 1px 0 #fff9,0 2px 4px #0004}
+.x{padding:40px 20px 110px;display:grid;grid-template-columns:2fr 1fr;gap:30px}.x h2{color:#1b73b3;font-size:22px;margin-bottom:8px}.tg a{display:inline-block;color:#1b73b3;margin-right:8px;text-decoration:none}.tg a:hover{background:#1b73b3;color:#fff}
+@media(max-width:760px){.m,.x{grid-template-columns:1fr}.st{width:110px}.lg{font-size:52px}}
+</style>
+</head>
+<body>
+<header><div class="w"><span class="lg">nibblr</span><svg class="st" viewBox="0 0 200 200" role="img" aria-label="Now in beta"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffd27a"/><stop offset=".5" stop-color="#ff9d1e"/><stop offset=".51" stop-color="#f07c00"/><stop offset="1" stop-color="#ffab40"/></linearGradient></defs><path id="sb" fill="url(#g)" stroke="#fff" stroke-width="5"/><text x="100" y="94" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="24" fill="#fff" transform="rotate(12 100 100)">Now in</text><text x="100" y="130" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="40" fill="#fff" transform="rotate(12 100 100)">BETA!</text></svg><h1>Share what you had for lunch with everyone you know.</h1><a class="b" href="#t">Sign up, it's free!</a></div></header><main><div class="w m"><div><span class="i">+</span><h2>Upload</h2><p>Send a photo from your camera with the cable that came in the box.</p></div><div><span class="i">#</span><h2>Tag it</h2><p>Add words like soup or sad desk salad. Other people can add words too!</p></div><div><span class="i">★</span><h2>Mash it up</h2><p>Put your lunch on a map, in a feed or on your blog.</p></div></div><div class="w x"><div><h2>From the blog</h2><p>We just passed 10,000 sandwiches! The servers got very warm, so we bought a second one and named it Pickle. Thank you for being part of the conversation.</p></div><div class="tg" id="t"><h2>Popular tags</h2><a href="#" style="font-size:30px">soup</a><a href="#">bread</a><a href="#" style="font-size:23px">leftovers</a><a href="#" style="font-size:14px">tofu</a><a href="#" style="font-size:27px">cheese</a><a href="#">office</a><a href="#" style="font-size:20px">regret</a></div></div></main>
+<script>let p='';for(let i=0;i<48;i++){const a=i*Math.PI/24,r=i%2?92:78;p+=(i?'L':'M')+(100+r*Math.cos(a)).toFixed(1)+' '+(100+r*Math.sin(a)).toFixed(1)}sb.setAttribute('d',p+'z')</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

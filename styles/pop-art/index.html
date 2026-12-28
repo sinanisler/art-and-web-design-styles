@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pop Art web design example</title>
+<meta name="description" content="Supermarket goods and comic panels blown up to museum size.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Bangers";src:url(../../assets/fonts/bangers-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Pop Art */
+body{background:#ffe100;color:#000;font:600 19px/1.45 "Work Sans",sans-serif}
+.g{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:8px solid #000}.g svg{display:block;width:100%;border:solid #000;border-width:0 4px 4px 0}
+.w{position:relative}
+h1{position:absolute;left:3vw;bottom:-.24em;font:400 clamp(66px,16vw,250px)/.8 "Bangers",sans-serif;color:#fff;-webkit-text-stroke:.055em #000;paint-order:stroke fill;transform:rotate(-5deg);filter:drop-shadow(.05em .05em 0 #000)}
+.bu{position:absolute;right:3vw;top:4vw;width:min(270px,36vw)}
+.x{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding:130px 5vw 130px;background:radial-gradient(#ee2a24 32%,#0000 34%) 0 0/22px 22px,radial-gradient(#ee2a24 32%,#0000 34%) 11px 11px/22px 22px}
+.sp{background:#fff;border:6px solid #000;border-radius:50px;padding:34px 40px;position:relative;font-size:24px;line-height:1.35}.sp::after{content:"";position:absolute;left:70px;bottom:-46px;width:50px;height:46px;background:#000;clip-path:polygon(0 0,100% 0,0 100%)}
+.p{background:#19b5e8;border:6px solid #000;padding:28px}.p b{font:400 78px/1 "Bangers";display:block}.p a{display:inline-block;background:#000;color:#ffe100;font:400 29px "Bangers";letter-spacing:.03em;text-decoration:none;padding:10px 22px;margin-top:12px}
+@media(max-width:760px){.g{grid-template-columns:1fr 1fr}.x{grid-template-columns:1fr;padding-top:90px;gap:70px}}
+</style>
+</head>
+<body>
+<main><section class="w"><div class="g" id="g"></div><svg class="bu" viewBox="0 0 300 260" role="img" aria-label="Pop!"><path d="M150 6l24 56 60-34-14 64 72 6-58 42 48 54-70-10 2 70-56-46-42 50-14-64-72 14 38-58-62-40 74-12-26-68 66 36z" fill="#ee2a24" stroke="#000" stroke-width="8" stroke-linejoin="round"/><text x="148" y="158" text-anchor="middle" font-family="Bangers" font-size="86" fill="#ffe100" stroke="#000" stroke-width="9" paint-order="stroke" transform="rotate(-9 150 130)">POP!</text></svg><h1>Tin of beans</h1></section><section class="x"><div class="sp">I had plans tonight. Then I saw the beans, and I called everyone and cancelled.</div><div class="p"><b>89 cents</b><p>Opens with a ring. Eats with a spoon. Looks good in the bin.</p><a href="#">Give me beans!</a></div></section></main>
+<script>g.innerHTML=[['#ff6fae','#ffe100','#ee2a24'],['#19b5e8','#ee2a24','#ffe100'],['#ffe100','#19b5e8','#ff6fae'],['#ee2a24','#fff','#19b5e8'],['#7b2ff7','#8df05a','#ffe100'],['#fff','#ff6fae','#19b5e8'],['#8df05a','#ee2a24','#fff'],['#19b5e8','#ffe100','#7b2ff7']].map((c,i)=>`<svg viewBox="0 0 200 240" aria-hidden="true"><defs><pattern id="d${i}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="4"/></pattern></defs><rect width="200" height="240" fill="${c[0]}"/><g stroke="#000" stroke-width="6"><path d="M50 62v130c0 26 100 26 100 0V62" fill="${c[1]}"/><path d="M118 74h32v118c0 12-14 18-32 20z" fill="url(#d${i})" stroke="none"/><path d="M50 96c0 22 100 22 100 0v64c0 22-100 22-100 0z" fill="${c[2]}"/><ellipse cx="100" cy="62" rx="50" ry="18" fill="#fff"/><path d="M100 60c10-24 34-24 34-10s-20 14-30 12z" fill="none" stroke-width="5"/></g><text x="100" y="152" text-anchor="middle" font-family="Bangers" font-size="38" fill="#000">BEANS</text></svg>`).join('')</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

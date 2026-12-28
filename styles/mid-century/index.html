@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mid-Century Modern web design example</title>
+<meta name="description" content="Atomic stars, tapered legs and cheerful, slightly off-register shapes.">
+<style>
+@font-face{font-family:"Jost";src:url(../../assets/fonts/jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Righteous";src:url(../../assets/fonts/righteous-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Mid-Century Modern */
+body{background:#f3ead7;color:#2c2a28;font:400 18px/1.55 "Jost",sans-serif}
+nav{display:flex;justify-content:space-between;padding:26px 5vw;font-weight:600}nav a{text-decoration:none}
+.h{position:relative}.h svg{display:block;width:100%;min-height:420px}.h path,.h ellipse{mix-blend-mode:multiply}
+h1{position:absolute;left:5vw;top:4%;font:400 clamp(44px,7.6vw,118px)/.92 "Righteous",sans-serif}
+.g{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:5vw;padding:50px 5vw 130px;align-items:start}.g p:first-child{font-size:25px;line-height:1.35}.g h2{font:400 25px "Righteous"}.g div{position:relative;padding:28px 0 0 26px}.g div::before{content:"";position:absolute;left:0;top:0;width:90px;height:90px;border-radius:60% 40% 55% 45%;background:var(--c);z-index:-1}
+@media(max-width:760px){.g{grid-template-columns:1fr}.h svg{width:175%;margin-left:-75%;max-width:none;min-height:0}h1{position:static;padding:10px 5vw 30px}}
+</style>
+</head>
+<body>
+<nav><span>Palmgren furniture</span><a href="#g">Catalogue</a></nav><main><section class="h"><h1>Sit low, think high</h1><svg viewBox="0 0 1200 560" role="img" aria-label="Lounge chair, table, lamp and starburst clock"><path d="M560 120C700 10 900 60 860 200S600 330 540 270 480 180 560 120z" fill="#e0a526"/><path d="M700 300c120-90 330-40 330 90s-200 120-330 90-90-120 0-180z" fill="#1f7a7a" opacity=".85"/><path d="M130 330c60-60 240-60 260 20s-110 130-200 100-120-60-60-120z" fill="#d4572a"/><ellipse cx="1090" cy="210" rx="80" ry="110" fill="#e0a526"/><g fill="none" stroke="#2c2a28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M690 200c-20 60 20 170 60 190h190c30 0 30-40 0-40H790c-20-40-40-110-50-156-8-30-42-26-50 6z"/><path d="M760 392l-36 128M930 392l36 128M750 440h196"/><path d="M160 360h230M180 362l-24 158M372 362l22 158"/><path d="M228 358c0-50 16-60 16-90h26c0 30 16 40 16 90"/><path d="M252 268c-6-50-40-60-50-90M258 268c0-60 10-80 30-110M262 268c14-40 40-40 60-50"/><path d="M1090 130v390M1050 520h80M1040 130h100l-20-70h-60z"/></g><g id="ck" stroke="#2c2a28" stroke-width="4"></g></svg></section><section class="g" id="g"><p>Our lounge chair has not changed since 1956, apart from the screws, which are now better.</p><div style="--c:#e0a526"><h2>Oak and wool</h2><p>Eleven colours of wool, one colour of oak.</p></div><div style="--c:#7fb5ae"><h2>Four legs</h2><p>They come off with one key, so it fits in a small car.</p></div></section></main>
+<script>let r='';for(let i=0;i<12;i++){const a=i*Math.PI/6,l=i%3?64:86;r+=`<path style="mix-blend-mode:normal" d="M${560+22*Math.cos(a)} ${400+22*Math.sin(a)}L${560+l*Math.cos(a)} ${400+l*Math.sin(a)}"/><circle cx="${560+l*Math.cos(a)}" cy="${400+l*Math.sin(a)}" r="${i%3?6:10}" fill="${i%3?'#d4572a':'#2c2a28'}" stroke="none"/>`}ck.innerHTML=r+'<circle cx="560" cy="400" r="26" fill="#f3ead7"/><path d="M560 400v-16M560 400l12 6"/>'</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

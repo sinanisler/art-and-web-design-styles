@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victorian Ornament web design example</title>
+<meta name="description" content="The printed bill: every line in a new typeface, every corner decorated.">
+<style>
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Rye";src:url(../../assets/fonts/rye-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"League Gothic";src:url(../../assets/fonts/league-gothic-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Sancreek";src:url(../../assets/fonts/sancreek-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Ultra";src:url(../../assets/fonts/ultra-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alfa Slab One";src:url(../../assets/fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Victorian Ornament */
+body{background:#27443a;color:#231a12;font:400 18px/1.5 "Old Standard TT",serif;padding:3vh 12px 100px}
+main{max-width:760px;margin:auto;background:#ead9b0;padding:14px;box-shadow:0 0 0 2px #231a12,0 0 0 9px #ead9b0,0 0 0 12px #231a12}
+.f{border:3px double #231a12;padding:26px clamp(14px,4vw,44px);position:relative;text-align:center}
+.co{position:absolute;width:74px;height:74px;color:#a62b1f}.co:nth-of-type(1){left:4px;top:4px}.co:nth-of-type(2){right:4px;top:4px;transform:scaleX(-1)}
+.l{display:block;width:100%;overflow:visible;margin:7px 0}.r text{fill:#a62b1f}
+.d{display:flex;align-items:center;gap:12px;margin:14px 0;font-weight:700}.d::before,.d::after{content:"";flex:1;border-top:4px solid;border-bottom:1px solid;height:8px}
+.c{display:grid;grid-template-columns:1fr 1fr 1fr;border:solid;border-width:3px 0;text-align:center}.c div{padding:14px}.c div+div{border-left:1px solid}.c b{font:400 27px/1.1 "Rye",serif;display:block;color:#a62b1f}
+.b{display:inline-block;margin:22px 0 6px;background:#231a12;color:#ead9b0;font:400 23px "Rye";text-decoration:none;padding:12px 26px}.b:hover{background:#a62b1f}
+@media(max-width:560px){.c{grid-template-columns:1fr}.c div+div{border-left:0;border-top:1px solid}.co{width:44px;height:44px}}
+</style>
+</head>
+<body>
+<main><div class="f"><svg class="co" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M4 78C4 30 30 4 78 4M14 78c0-30 6-44 22-46 12 0 14 16 3 17-7 0-8-8-2-9M78 14c-30 0-44 6-46 22"/></g><circle cx="16" cy="16" r="6" fill="currentColor"/></svg><svg class="co" viewBox="0 0 80 80" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M4 78C4 30 30 4 78 4M14 78c0-30 6-44 22-46 12 0 14 16 3 17-7 0-8-8-2-9M78 14c-30 0-44 6-46 22"/></g><circle cx="16" cy="16" r="6" fill="currentColor"/></svg>
+<p><i>By popular demand, and against medical advice</i></p><h1 aria-label="Professor Quill's Astonishing Pickles"><svg class="l" viewBox="0 0 600 62"><text x="70" y="54" textLength="460" font-family="League Gothic" font-size="66">PROFESSOR QUILL'S</text></svg><svg class="l r" viewBox="0 0 600 78"><text y="68" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Sancreek" font-size="84">ASTONISHING</text></svg><svg class="l" viewBox="0 0 600 142"><text y="136" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Ultra" font-size="150">PICKLES</text></svg></h1><div class="d">☞ in brine, not in vinegar ☜</div>
+<svg viewBox="0 0 500 210" role="img" aria-label="Engraved pickle jar with banner"><defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0v5" stroke="#231a12" stroke-width="2"/></pattern></defs><g stroke="#231a12" stroke-width="3" fill="#ead9b0"><path d="M196 46h108v18c18 8 22 18 22 34v84q0 18-18 18H192q-18 0-18-18V98c0-16 4-26 22-34z"/><rect x="190" y="22" width="120" height="26" rx="4" fill="url(#h)"/><path d="M200 104q14-20 26 4l6 60q-14 24-28 0zM240 92q16-18 26 6l-2 76q-14 20-26-2zM280 106q16-18 26 6l-8 62q-16 18-24-4z" fill="url(#h)"/><path d="M40 120q100-34 210-8t210-14l-22 26 22 30q-100 30-210 8T40 176l24-28z" fill="#a62b1f"/></g><path id="bp" d="M70 158q90-24 180-2t180-12" fill="none"/><text font-family="Rye" font-size="27" fill="#ead9b0"><textPath href="#bp" startOffset="50%" text-anchor="middle">They snap like a whip!</textPath></text></svg>
+<svg class="l" viewBox="0 0 600 50"><text y="42" textLength="600" lengthAdjust="spacingAndGlyphs" font-family="Alfa Slab One" font-size="48">EVERY JAR SHOUTED AT BY HAND</text></svg><p>The cucumbers are picked at dawn, insulted until crisp, and laid down in oak for one and forty days with dill, garlic and a single oak leaf.</p><a class="b" href="#c">Order by return of post</a><div class="d">Prices</div><div class="c" id="c"><div><b>One jar</b>Six shillings, for the cautious</div><div><b>Three</b>Fifteen shillings, for a family</div><div><b>A barrel</b>Enquire within, bring a cart</div></div><p style="margin-top:16px"><i>Not sold to persons of a nervous disposition.</i></p></div></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

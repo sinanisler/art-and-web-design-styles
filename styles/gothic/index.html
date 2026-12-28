@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gothic web design example</title>
+<meta name="description" content="Pointed arches, blackletter and coloured light in a very dark room.">
+<style>
+@font-face{font-family:"EB Garamond";src:url(../../assets/fonts/eb-garamond-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url(../../assets/fonts/unifrakturcook-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Pirata One";src:url(../../assets/fonts/pirata-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Gothic */
+body{background:#17101c;color:#e6d9e0;font:400 20px/1.6 "EB Garamond",serif}
+.h{min-height:100vh;display:grid;grid-template-columns:1fr minmax(260px,400px) 1fr;align-items:center;gap:4vw;padding:40px 5vw;background:radial-gradient(ellipse at 50% 40%,#5b2350,#2a1430 45%,#17101c 72%)}
+.h>svg{width:100%;filter:drop-shadow(0 0 50px #b0183566)}
+h1{font:400 clamp(56px,6.6vw,104px)/.9 "UnifrakturCook",serif;color:#f0c56a;text-align:right}
+.h p{max-width:26ch;font-size:22px}.h a{display:inline-block;margin-top:24px;color:#f0c56a;font:400 28px "Pirata One";text-underline-offset:8px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1160px;margin:0 auto;padding:40px 5vw 140px}
+.g div{background:#2a1430;clip-path:polygon(0 100%,0 33%,3% 24%,10% 15%,22% 8%,36% 3%,50% 0,64% 3%,78% 8%,90% 15%,97% 24%,100% 33%,100% 100%);padding:120px 30px 44px;text-align:center}.g div:nth-child(2){background:#4a1838}.g h2{font:400 35px/1 "Pirata One";color:#f0c56a;margin-bottom:10px}
+@media(max-width:860px){.h,.g{grid-template-columns:1fr}h1{text-align:center}.h>svg{max-width:300px;margin:auto}.h div{text-align:center}.h p{margin:auto}}
+</style>
+</head>
+<body>
+<main><section class="h"><h1>The Night Library</h1><svg viewBox="0 0 400 640" role="img" aria-label="Stained glass window with moon, owl and book"><defs><clipPath id="a"><path d="M20 620V260C20 130 110 50 200 12c90 38 180 118 180 248v360z"/></clipPath></defs><g clip-path="url(#a)" stroke="#120a16" stroke-width="7" stroke-linejoin="round"><path d="M0 0h400v640H0z" fill="#2346a8"/><path d="M0 0h200v120L60 220 0 200z" fill="#3a2a8c"/><path d="M400 0H200v120l140 100 60-20z" fill="#2346a8"/><path d="M0 200l60 20 20 110-80 40zM400 200l-60 20-20 110 80 40z" fill="#5f2a86"/><circle cx="200" cy="190" r="84" fill="#f0c56a"/><path d="M200 106a84 84 0 0 1 0 168 100 100 0 0 0 0-168z" fill="#ffe3a0"/><path d="M0 370l80-40 40 90-120 60zM400 370l-80-40-40 90 120 60z" fill="#1d7a5c"/><path d="M0 480l120-60 20 100-140 60zM400 480l-120-60-20 100 140 60z" fill="#b01835"/><path d="M0 580l140-60h120l140 60v60H0z" fill="#e08a2c"/><path d="M150 300q50-40 100 0l20 90-30 80h-80l-30-80z" fill="#8a4a2a"/><path d="M150 300l-6-40 36 20h40l36-20-6 40-50 30z" fill="#b0683c"/><path d="M200 330l-40 50 40 80 40-80z" fill="#f0c56a"/><path d="M100 490q50-24 100 6 50-30 100-6v60q-50-24-100 6-50-30-100-6z" fill="#fff3d0"/><path d="M200 496v60"/></g><circle cx="178" cy="304" r="14" fill="#ffe3a0" stroke="#120a16" stroke-width="5"/><circle cx="222" cy="304" r="14" fill="#ffe3a0" stroke="#120a16" stroke-width="5"/><circle cx="178" cy="304" r="5"/><circle cx="222" cy="304" r="5"/><path d="M194 318h12l-6 14z" fill="#120a16"/><path d="M20 620V260C20 130 110 50 200 12c90 38 180 118 180 248v360z" fill="none" stroke="#6b5a66" stroke-width="16"/></svg><div><p>We open when the others close. Take a candle, not a photograph. Whisper, or better, do not.</p><a href="#g">Ask for a key</a></div></section><section class="g" id="g"><div><h2>Borrow</h2><p>Three books for thirty nights. After that the owl comes to your house.</p></div><div><h2>Read</h2><p>Forty desks under the north windows. Desk nine creaks, and nobody knows why.</p></div><div><h2>Stay</h2><p>Soup at midnight, for those who have reached the last chapter.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

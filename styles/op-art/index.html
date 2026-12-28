@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Op Art web design example</title>
+<meta name="description" content="Flat black and white that refuses to lie still.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Op Art */
+body{background:#fff;color:#000;font:500 19px/1.5 "Work Sans",sans-serif}
+.h{position:relative;height:100vh;min-height:560px;overflow:hidden}canvas{position:absolute;inset:0;width:100%;height:100%}
+h1{position:absolute;left:0;bottom:12vh;background:#fff;padding:.12em .3em .16em .28em;font-weight:900;font-size:clamp(48px,9.4vw,148px);line-height:.88;letter-spacing:-.055em}
+.x{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}.x>div{padding:8vh 6vw 120px}.x>div:first-child{background:#000;color:#fff}.x h2{font-size:clamp(30px,3.6vw,50px);line-height:1;letter-spacing:-.04em;margin-bottom:18px}.x p{max-width:36ch}.x a{display:inline-block;margin-top:22px;border:4px solid;padding:12px 22px;font-weight:800;text-decoration:none}.x a:hover{background:#000;color:#fff}
+@media(max-width:760px){.x{grid-template-columns:1fr}.x>div:first-child{padding-bottom:8vh}}
+</style>
+</head>
+<body>
+<main><section class="h"><canvas id="c" aria-label="Checkerboard that bulges toward the pointer"></canvas><h1>This page<br>is flat</h1></section><section class="x"><div><h2>Your brain fills in the rest</h2><p>There are no curves of light here, only squares that get narrower. Forty rooms at the Museum of Seeing show why you believe them anyway.</p></div><div><h2>Look away now and then</h2><p>If a pattern makes you dizzy, look at the grey bench. We put one in every room. Open daily until six.</p><a href="#">Book a morning ticket</a></div></section></main>
+<script>const x=c.getContext('2d');let W,H,mx=.68,my=.36,tx=mx,ty=my,raf;const D=()=>{const r=Math.min(2,devicePixelRatio);W=c.width=c.offsetWidth*r;H=c.height=c.offsetHeight*r;const s=Math.max(34*r,W/34),n=Math.ceil(W/s)+4,m=Math.ceil(H/s)+4;x.fillStyle='#fff';x.fillRect(0,0,W,H);x.fillStyle='#000';const B=[[mx*W,my*H,Math.min(W,H)*.52,.62],[(.95-mx)*W,(1.1-my)*H,Math.min(W,H)*.34,-.5]],f=(px,py)=>{for(const[a,b,R,k]of B){const dx=px-a,dy=py-b,d=Math.hypot(dx,dy)/R;if(d<1){const q=k>0?(d<1e-3?2.5:(1-Math.pow(1-d,2.5))/d):Math.pow(d,.7);px=a+dx*q;py=b+dy*q}}return[px,py]};for(let j=-2;j<m;j++)for(let i=-2;i<n;i++){if((i+j)%2)continue;x.beginPath();const N=4;for(let e=0;e<4;e++)for(let q=0;q<N;q++){const u=q/N,p=e==0?[i+u,j]:e==1?[i+1,j+u]:e==2?[i+1-u,j+1]:[i,j+1-u],z=f(p[0]*s,p[1]*s);e||q?x.lineTo(...z):x.moveTo(...z)}x.fill()}};D();onresize=D;const L=()=>{mx+=(tx-mx)*.06;my+=(ty-my)*.06;D();raf=Math.abs(tx-mx)+Math.abs(ty-my)>.002?requestAnimationFrame(L):0};c.parentNode.onpointermove=e=>{tx=e.clientX/innerWidth;ty=e.clientY/c.offsetHeight;if(!raf&&!matchMedia('(prefers-reduced-motion:reduce)').matches)raf=requestAnimationFrame(L)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

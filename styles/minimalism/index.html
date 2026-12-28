@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minimalism web design example</title>
+<meta name="description" content="One object, one sentence, one action. Everything else is space.">
+<style>
+@font-face{font-family:"Hanken Grotesk";src:url(../../assets/fonts/hanken-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Minimalism */
+body{background:#f7f7f5;color:#161616;font:400 17px/1.6 "Hanken Grotesk",sans-serif}
+nav{display:flex;justify-content:space-between;padding:32px 6vw}nav a{text-decoration:none}
+.h{min-height:82vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 6vw}
+h1{font-size:clamp(34px,4.4vw,64px);font-weight:400;line-height:1.1;letter-spacing:-.03em;max-width:11ch}
+.h p{color:#6b6b66;margin:28px 0;max-width:30ch}
+.lamp{justify-self:center;width:min(260px,60vw)}
+.s{padding:22vh 6vw;display:grid;grid-template-columns:1fr 1fr;row-gap:16vh}.s p{max-width:34ch}.s p:nth-child(odd){color:#6b6b66}
+footer{padding:0 6vw 90px}
+@media(max-width:700px){.h,.s{grid-template-columns:1fr}.lamp{order:-1;margin:6vh 0}.s{row-gap:20px;padding:14vh 6vw}.s p:nth-child(even){margin-bottom:8vh}}
+</style>
+</head>
+<body>
+<nav><a href="#">Halm</a><a href="#buy">Order</a></nav>
+<main><section class="h"><div><h1>A lamp that does one thing well.</h1><p>Halm 01. Folded steel, one bulb, no app.</p><a href="#buy">Order for €140</a></div>
+<svg class="lamp" viewBox="0 0 200 420" role="img" aria-label="A thin steel lamp with a warm bulb"><path d="M100 90V400M50 402h100" stroke="#161616" stroke-width="3" fill="none"/><path d="M100 12 40 100h120z" fill="#161616"/><circle cx="100" cy="108" r="15" fill="#ffb000"/></svg></section>
+<section class="s"><p>Material</p><p>One sheet of 2 mm steel, cut and folded in Aarhus. There are no screws to lose.</p><p>Light</p><p>2,700 kelvin. Turn the shade to dim it.</p><p>Repair</p><p>The bulb is a standard E27. The cable unplugs. Everything else is steel.</p></section></main>
+<footer id="buy"><a href="mailto:order@example.com">order@example.com</a></footer>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

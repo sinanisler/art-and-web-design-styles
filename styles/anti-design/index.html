@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Broken Grid and Anti-Design web design example</title>
+<meta name="description" content="Everything design school warns against, arranged with great care.">
+<style>
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(../../assets/fonts/work-sans-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(../../assets/fonts/instrument-serif-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(../../assets/fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Broken Grid and Anti-Design */
+body{background:#9be7ff;color:#000;font:500 17px/1.35 "Work Sans",sans-serif}
+main{position:relative;min-height:1500px;overflow:hidden;padding-bottom:120px}
+main>*{position:absolute}
+.a{left:-2vw;top:-10px;width:104vw;height:250px}
+.b{left:7vw;top:180px;width:min(380px,60vw);aspect-ratio:.8;background:#ff3b1f;border-radius:50% 50% 0 50%}
+.b svg{width:100%;height:100%}
+.c{right:4vw;top:270px;width:min(420px,50vw);font:400 clamp(26px,3.4vw,44px)/1 "Instrument Serif",serif;rotate:-7deg}
+.d{left:0;top:600px;width:100vw;height:170px;background:#d9f200;transform:skewY(5deg)}
+.e{left:36vw;top:560px;font:900 clamp(60px,12vw,180px)/.75 "Work Sans";letter-spacing:-.12em;transform:scaleY(1.9);transform-origin:0 0;color:#ff3b1f;mix-blend-mode:multiply}
+.f{left:9vw;top:860px;width:min(300px,42vw)}
+.g{right:9vw;top:900px;width:min(330px,40vw);background:#ffc9b8;padding:18px;rotate:3deg;border:1px solid}
+.h{left:50vw;top:1140px;writing-mode:vertical-rl;background:#000;color:#fff;font-size:22px;padding:26px 14px;text-decoration:none}.h:hover{background:#ff3b1f;color:#000}
+.i{left:-4vw;top:1180px;font:italic 400 clamp(90px,18vw,260px)/.8 "Instrument Serif";letter-spacing:-.06em}
+.k{right:3vw;top:1240px;text-align:right}
+@media(max-width:600px){.g{right:3vw;width:44vw;top:940px}.f{left:4vw;width:46vw}.c{top:500px;left:6vw;right:auto;width:80vw}.d{top:660px}.e{top:640px}.f,.g{top:980px}.h{left:66vw;top:1270px}.i{top:1330px}.k{top:1560px}main{min-height:1720px}}
+</style>
+</head>
+<body>
+<main><svg class="a" viewBox="0 0 1000 240" preserveAspectRatio="none" role="img" aria-label="Ugly chairs"><text x="0" y="232" textLength="1000" lengthAdjust="spacingAndGlyphs" font-family="Work Sans" font-weight="900" font-size="310" letter-spacing="-6">UGLY</text></svg><div class="b"><svg viewBox="0 0 200 250" role="img" aria-label="A lopsided chair"><path d="M50 20 70 130 160 120 150 60z" fill="#d9f200" stroke="#000" stroke-width="5"/><path d="M70 130l-30 100M160 120l24 118M80 150l12 74M146 140l-8 60M70 130l90-10 10 26-94 10z" fill="#9be7ff" stroke="#000" stroke-width="7"/></svg></div><p class="c">A show of chairs that nobody asked for, made by people who should know better</p><div class="d"></div><div class="e" aria-hidden="true">CHAIRS</div><p class="f">Thirty-one chairs. Four fall over. One is comfortable, and we will not tell you which. You may sit on all of them, at your own risk and with your own back.</p><div class="g"><p><b>When</b><br>14 February to 2 March, daily from two</p><br><p><b>Where</b><br>The old shoe shop on Mill Lane</p></div><a class="h" href="#">Come and sit down</a><h1 class="i">Sit!</h1><p class="k">Free entry.<br>Free plasters.</p></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

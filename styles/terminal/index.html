@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terminal and ASCII web design example</title>
+<meta name="description" content="One typeface, one cell size, and pictures built from characters.">
+<style>
+@font-face{font-family:"IBM Plex Mono";src:url(../../assets/fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(../../assets/fonts/ibm-plex-mono-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Terminal and ASCII */
+body{background:#1a1300;color:#ffb52e;font:400 16px/1.35 "IBM Plex Mono",monospace;padding:2.7em 2ch 6em;text-shadow:0 0 8px #ffb52e55}
+main{max-width:96ch;margin:auto}pre{font:inherit;overflow:hidden}
+#o{font-size:clamp(7.4px,1.55vw,15px);line-height:1.05;text-align:center;color:#ffc95e}
+h1{font-size:1em;font-weight:700;background:#ffb52e;color:#1a1300;display:inline-block;padding:0 1ch;text-shadow:none}
+.x{border:1px solid #b67f1c;padding:1.35em 2ch;margin-top:1.35em;min-height:12em}.x p{margin-bottom:.4em}
+form{display:flex;gap:1ch;margin-top:1em}input{flex:1;min-width:0;background:none;border:0;outline:0;caret-color:#ffe2a3;color:#ffe2a3}form:focus-within{outline:1px solid #ffe2a3}
+.b{display:flex;gap:2ch;flex-wrap:wrap;margin-top:1.35em}button{background:none;border:0;padding:.2em 0;cursor:pointer;text-shadow:none}button:hover,button:focus-visible{background:#ffb52e;color:#1a1300;outline:0}
+</style>
+</head>
+<body>
+<main><pre id="o" aria-label="A rotating ring made of characters"></pre><h1>orbit: watch your cron jobs go round</h1><div class="x"><div id="l" aria-live="polite"><p>One binary. It tells you which job did not run, and why.</p><p>Type help, or press a command below.</p></div><form><label for="i">you@server:~$</label><input id="i" autocomplete="off" spellcheck="false"></form></div><div class="b"><button>[install]</button><button>[status]</button><button>[why]</button><button>[clear]</button></div></main>
+<script>const T={help:['install   get the binary','status    see a sample report','why       the reason this exists','clear     start again'],install:['curl -L orbit.example/get | sh','4 MB, no dependencies.'],status:['backup-db     ok      02:00   41s','rotate-logs   ok      03:00    2s','send-report   MISSED  06:00   server was asleep'],why:['Cron is silent when it fails.','We once lost nine days of backups to a full disk.']};const say=c=>{if(!c)return;if(c=='clear'){l.innerHTML='';return}const p=document.createElement('pre');p.style.whiteSpace='pre-wrap';p.textContent='$ '+c+'\n'+(T[c]||['unknown command: '+c+'. Try help.']).join('\n')+'\n ';l.append(p)};document.querySelector('form').onsubmit=e=>{e.preventDefault();say(i.value.trim().toLowerCase());i.value=''};document.querySelectorAll('.b button').forEach(b=>b.onclick=()=>say(b.textContent.slice(1,-1)));
+let A=1,B=.4;const W=80,H=26,draw=()=>{const z=Array(W*H).fill(0),o=Array(W*H).fill(' ');for(let j=0;j<6.28;j+=.07)for(let k=0;k<6.28;k+=.02){const c=Math.sin(k),d=Math.cos(j),e=Math.sin(A),f=Math.sin(j),g=Math.cos(A),h=d+2,D=1/(c*h*e+f*g+5),m=Math.cos(k),n=Math.cos(B),s=Math.sin(B),t=c*h*g-f*e,x=0|W/2+34*D*(m*h*n-t*s),y=0|H/2+15*D*(m*h*s+t*n),q=x+W*y,N=0|8*((f*e-c*d*g)*n-c*d*e-f*g-m*d*s);if(y<H&&y>=0&&x>=0&&x<W&&D>z[q]){z[q]=D;o[q]='.,-~:;=!*#$@'[N>0?N:0]}}document.getElementById('o').textContent=o.map((c,q)=>q%W==W-1?'\n':c).join('')};draw();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{A+=.05;B+=.025;draw()},60)</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

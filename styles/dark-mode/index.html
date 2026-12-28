@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Product UI web design example</title>
+<meta name="description" content="The quiet, precise dark look of modern developer and pro tools.">
+<style>
+@font-face{font-family:"Inter";src:url(../../assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Dark Product UI */
+body{background:#101214;color:#e9ebee;font:400 15px/1.55 "Inter",sans-serif}
+nav{display:flex;gap:28px;align-items:center;padding:16px 4vw;border-bottom:1px solid #2c3138}nav b{margin-right:auto;font-weight:600}nav a{text-decoration:none;color:#a0a8b3}nav a:hover{color:#fff}
+.h{padding:9vh 4vw 5vh;display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:end;max-width:1300px;margin:auto}
+h1{font-weight:560;font-size:clamp(36px,5vw,66px);line-height:1.04;letter-spacing:-.04em}.h p{color:#a0a8b3;font-size:17px}.h a{display:inline-block;margin-top:18px;background:#e9ebee;color:#101214;border-radius:7px;padding:9px 16px;font-weight:550;text-decoration:none}
+kbd{font:500 12px "Inter";border:1px solid #3a4049;border-bottom-width:2px;border-radius:5px;padding:1px 6px;background:#22262b;color:#cfd4da}
+.a{max-width:1220px;margin:0 auto;width:92vw;border:1px solid #2c3138;border-top-color:#4a515b;border-radius:12px;background:#14171a;display:grid;grid-template-columns:210px 1fr 270px;overflow:hidden}
+.a>*{padding:16px}.a>*+*{border-left:1px solid #2c3138}.sd li{padding:6px 9px;border-radius:6px;color:#a0a8b3;display:flex;justify-content:space-between}.sd .on{background:#22262b;color:#fff}
+.tl{padding:0!important}.tl header{display:flex;justify-content:space-between;padding:14px 18px;border-bottom:1px solid #2c3138}
+.tr{position:relative;height:50px;border-bottom:1px solid #1f2328;display:flex;align-items:center;padding-left:14px;color:#a0a8b3;font-size:13px}.tr i{position:absolute;top:9px;height:31px;border-radius:6px;background:#2a3038;border-top:1px solid #56606c;font-style:normal;color:#dfe3e8;padding:5px 9px;white-space:nowrap;overflow:hidden}.tr .y{background:#5c4b14;border-color:#f2c94c;color:#ffe9a8}
+.ph{position:absolute;top:0;bottom:0;left:52%;width:1px;background:#f2c94c}
+.in dt{color:#a0a8b3;font-size:13px}.in dd{margin-bottom:14px}
+.k{max-width:1220px;width:92vw;margin:90px auto 130px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:36px}.k p{color:#a0a8b3;margin-top:10px}
+@media(max-width:860px){.h{grid-template-columns:1fr}.a{grid-template-columns:1fr}.sd,.in{display:none}}
+</style>
+</head>
+<body>
+<nav><b>Splice</b><a href="#k">Shortcuts</a><a href="#k">Changelog</a></nav><main><section class="h"><h1>Cut a rough edit before the coffee is ready</h1><div><p>Splice turns your keyboard into an editing desk. Your hands never go to the mouse.</p><a href="#k">Learn the ten keys</a></div></section>
+<section class="a" aria-label="Splice editor"><ul class="sd"><li class="on">Interview <span>14</span></li><li>Harbour <span>22</span></li><li>Night drive <span>9</span></li><li>Sound <span>31</span></li><li>Unused <span>6</span></li></ul><div class="tl"><header><b>Interview, cut 3</b><span>00:42:17</span></header><div style="position:relative"><span class="ph"></span><div class="tr">V2<i style="left:44%;width:22%">harbour_04</i></div><div class="tr">V1<i style="left:9%;width:32%">anna_wide</i><i class="y" style="left:42%;width:30%">anna_close, trimming</i><i style="left:73%;width:24%">anna_wide</i></div><div class="tr">A1<i style="left:9%;width:63%">voice</i><i style="left:73%;width:24%">voice</i></div><div class="tr">A2<i style="left:30%;width:67%">room tone</i></div><div class="tr">M<i style="left:9%;width:40%">piano, fades out</i></div></div></div><dl class="in"><dt>Clip</dt><dd>anna_close</dd><dt>In and out</dt><dd>00:41:02 to 00:44:10</dd><dt>Trim</dt><dd><kbd>[</kbd> back one frame<br><kbd>]</kbd> forward one frame</dd><dt>Status</dt><dd style="color:#f2c94c">Unsaved trim</dd></dl></section>
+<section class="k" id="k"><div><kbd>S</kbd><p>Split at the playhead. The clip to the right stays selected.</p></div><div><kbd>Shift</kbd> <kbd>D</kbd><p>Delete and close the gap. Sound stays in sync.</p></div><div><kbd>Space</kbd><p>Play. Press again and you are back where you started.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

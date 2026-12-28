@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kawaii web design example</title>
+<meta name="description" content="Everything has a face, and everyone is trying their best.">
+<style>
+@font-face{font-family:"Nunito";src:url(../../assets/fonts/nunito-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fredoka";src:url(../../assets/fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Kawaii */
+body{background:#fff8f3 radial-gradient(#ffe1d8 18%,#0000 20%) 0 0/46px 46px;color:#6b4438;font:600 18px/1.55 "Nunito",sans-serif}
+main{max-width:1080px;margin:auto;padding:26px 20px 120px}
+.h{background:#bdeedd;border:6px solid #6b4438;border-radius:60px;display:grid;grid-template-columns:1fr 1.1fr;align-items:center;padding:20px 20px 0 clamp(24px,5vw,60px);overflow:hidden}
+h1{font:700 clamp(44px,6.4vw,82px)/.98 "Fredoka",sans-serif;letter-spacing:-.02em;margin-bottom:14px}
+.h a{display:inline-block;background:#ffe9a3;border:5px solid #6b4438;border-radius:50px;padding:12px 28px;font:600 21px "Fredoka";text-decoration:none;margin:20px 0 30px;box-shadow:0 7px 0 #6b4438}.h a:active{translate:0 6px;box-shadow:0 1px 0 #6b4438}
+svg{overflow:visible}.h svg{width:100%;display:block}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}.g button{border:6px solid #6b4438;border-radius:44px;background:var(--c);padding:22px 22px 26px;text-align:center;cursor:pointer}.g svg{height:140px;display:block;margin:0 auto 12px}.g b{font:600 27px/1 "Fredoka";display:block}
+.g button:hover svg,.g button:focus svg{animation:w .5s 2}@keyframes w{25%{transform:rotate(-8deg) scale(1.06)}75%{transform:rotate(8deg)}}
+.bk{animation:k 4.6s infinite;transform-box:fill-box;transform-origin:50% 50%}@keyframes k{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@media(max-width:760px){.h,.g{grid-template-columns:1fr}.h{border-radius:44px}}
+</style>
+</head>
+<body>
+<main><section class="h"><div><h1>You did one thing today!</h1><p>Mochimo is a to-do list that is happy with you. Write down small things. Tick them off. Somebody will clap.</p><a href="#g">Meet your helpers</a></div><svg viewBox="0 0 460 390" role="img" aria-label="A rice cake character holding a tiny flag"><g stroke="#6b4438" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"><path d="M340 180V60" /><path d="M340 62q40-20 80 4-30 14-26 40-30-12-54 4z" fill="#ffc7b8"/><path d="M60 392C40 250 100 150 220 150s190 90 170 242z" fill="#fff8f3"/><path d="M320 260q34-20 24-70" fill="none"/><path d="M96 300q-40-10-46-44" fill="none"/><path d="M196 150q-16-40 14-56 30 10 20 56" fill="#8fd6ae"/></g><g class="bk" fill="#6b4438"><circle cx="156" cy="270" r="12"/><circle cx="288" cy="270" r="12"/></g><path d="M208 280q14 18 28 0" fill="none" stroke="#6b4438" stroke-width="7" stroke-linecap="round"/><ellipse cx="128" cy="300" rx="22" ry="13" fill="#ffc7b8"/><ellipse cx="316" cy="300" rx="22" ry="13" fill="#ffc7b8"/><g fill="#fff"><path d="M50 90l8 22 22 8-22 8-8 22-8-22-22-8 22-8zM430 200l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/></g></svg></section><section class="g" id="g"><button style="--c:#ffe9a3"><svg viewBox="0 0 180 160" aria-hidden="true"><path d="M30 60h110v50q0 40-40 40H70q-40 0-40-40zM140 72q34 0 30 28t-34 24" fill="#fff" stroke="#6b4438" stroke-width="7" stroke-linejoin="round"/><path d="M66 42q-10-14 0-26M100 42q-10-14 0-26" stroke="#6b4438" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="62" cy="102" r="6" fill="#6b4438"/><circle cx="110" cy="102" r="6" fill="#6b4438"/><path d="M80 106q6 8 12 0" fill="none" stroke="#6b4438" stroke-width="5" stroke-linecap="round"/><ellipse cx="50" cy="115" rx="9" ry="5" fill="#ffc7b8"/><ellipse cx="122" cy="115" rx="9" ry="5" fill="#ffc7b8"/></svg><b>Mug</b><span>Reminds you to drink. Forgets to drink.</span></button><button style="--c:#ffc7b8"><svg viewBox="0 0 180 160" aria-hidden="true"><path d="M44 130q-34 0-32-32t34-28q6-40 48-40t48 38q32-2 32 30t-34 32z" fill="#fff" stroke="#6b4438" stroke-width="7"/><path d="M58 96q8 8 16 0M108 96q8 8 16 0" fill="none" stroke="#6b4438" stroke-width="6" stroke-linecap="round"/><circle cx="91" cy="108" r="5" fill="#6b4438"/><text x="142" y="34" font-family="Fredoka" font-weight="600" font-size="30" fill="#6b4438">z z</text></svg><b>Cloud</b><span>In charge of breaks. Always on one.</span></button><button style="--c:#d9d2ff"><svg viewBox="0 0 180 160" aria-hidden="true"><path d="M50 10h80v108q0 30-40 34-40-4-40-34z" fill="#ffe9a3" stroke="#6b4438" stroke-width="7" stroke-linejoin="round"/><path d="M50 40h80" stroke="#6b4438" stroke-width="7"/><path d="M50 14h80v24H50z" fill="#ffc7b8"/><path d="M50 10h80v30H50z" fill="none" stroke="#6b4438" stroke-width="7"/><circle cx="72" cy="88" r="6" fill="#6b4438"/><circle cx="108" cy="88" r="6" fill="#6b4438"/><ellipse cx="90" cy="100" rx="6" ry="8" fill="#6b4438"/><ellipse cx="62" cy="101" rx="7" ry="4" fill="#ffc7b8"/><ellipse cx="118" cy="101" rx="7" ry="4" fill="#ffc7b8"/></svg><b>Pencil</b><span>Nervous about the blank page too.</span></button></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bento Grid web design example</title>
+<meta name="description" content="One tray, many compartments, each with its own small dish.">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(../../assets/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Bento Grid */
+body{background:#fffdf7;color:#16241c;font:500 16px/1.45 "Bricolage Grotesque",sans-serif;padding:3vh 16px 100px}
+.b{max-width:1240px;margin:auto;background:#16241c;border-radius:38px;padding:14px;display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(150px,1fr);gap:14px}
+.b>*{border-radius:26px;padding:24px;overflow:hidden;position:relative;background:#fffdf7;display:flex;flex-direction:column;justify-content:space-between}
+.x1{grid-column:span 3;grid-row:span 2;background:#ff8a6b!important}h1{font-size:clamp(40px,5.4vw,78px);line-height:.93;letter-spacing:-.04em;font-weight:800}
+.x2{grid-column:span 2;grid-row:span 2;padding:0!important;background:#7fbf6a!important}.x2 svg{width:100%;height:100%}
+.x3{background:#ffd84d!important}.x4{align-items:center;justify-content:center!important}
+.x5{grid-column:span 2}.x6{grid-column:span 2;background:#ffd84d!important}.x7{grid-column:span 2;background:#24402f!important;color:#fffdf7}
+.big{font-size:54px;font-weight:800;line-height:1;letter-spacing:-.04em}
+.bar{display:flex;align-items:flex-end;gap:7px;height:80px}.bar i{flex:1;background:#7fbf6a;border-radius:7px}.bar i:nth-child(4){background:#ff8a6b}
+.sw{border:0;width:84px;height:46px;border-radius:40px;background:#c9cdc2;position:relative;cursor:pointer}.sw::after{content:"";position:absolute;left:5px;top:5px;width:36px;height:36px;border-radius:50%;background:#fffdf7;transition:.25s}.sw[aria-checked=true]{background:#2d7a3e}.sw[aria-checked=true]::after{left:43px}
+@media(max-width:820px){.b{grid-template-columns:1fr 1fr}.x1,.x2,.x5,.x6,.x7{grid-column:span 2}.x1 p{margin-top:24px}}
+</style>
+</head>
+<body>
+<main class="b"><section class="x1"><h1>Lunch, sorted by eleven</h1><p>Okazu packs five small dishes and brings them to your desk. The menu changes with the market.</p></section><section class="x2"><svg viewBox="0 0 300 330" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rice ball, egg and salmon in a box"><g transform="translate(20 20)"><path d="M60 20q18-24 36 0l50 90q8 26-18 28H28q-26-2-18-28z" fill="#fffdf7"/><rect x="50" y="86" width="56" height="54" fill="#16241c"/></g><circle cx="230" cy="90" r="52" fill="#fffdf7"/><circle cx="230" cy="90" r="25" fill="#ffd84d"/><g transform="rotate(-8 150 250)"><rect x="50" y="200" width="200" height="78" rx="39" fill="#ff8a6b"/><path d="M90 205q24 34 0 70M130 203q24 36 0 74M170 203q24 36 0 74M210 206q20 34 0 68" stroke="#fff" stroke-width="6" fill="none"/></g></svg></section><section class="x3"><span>Your time</span><span class="big" id="ck">11:00</span></section><section class="x4"><button class="sw" role="switch" aria-checked="true" aria-label="No onions"></button><p style="margin-top:10px">No onions</p></section><section class="x5"><div class="bar"><i style="height:40%"></i><i style="height:62%"></i><i style="height:55%"></i><i style="height:98%"></i><i style="height:70%"></i></div><p>Thursday is dumpling day. Order early.</p></section><section class="x6"><span class="big">€8.50</span><p>Every box, every day. Bring the box back and pay €7.90.</p></section><section class="x7"><p style="font-size:22px;line-height:1.25">“I stopped eating crackers over my keyboard.”</p><p>Mina, third floor</p></section></main>
+<script>const c=()=>ck.textContent=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',hour12:false});c();setInterval(c,9e3);document.querySelector('.sw').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-checked',b.getAttribute('aria-checked')!='true')}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

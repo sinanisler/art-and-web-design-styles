@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memphis web design example</title>
+<meta name="description" content="Squiggles, terrazzo and furniture shapes that refuse good taste.">
+<style>
+@font-face{font-family:"Outfit";src:url(../../assets/fonts/outfit-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Memphis */
+body{background:#a9e5d3;color:#111;font:500 18px/1.5 "Outfit",sans-serif;overflow-x:clip}
+:root{--q:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Crect width='70' height='70' fill='%23fff'/%3E%3Cg fill='none' stroke='%23111' stroke-width='4.5' stroke-linecap='round'%3E%3Cpath d='M6 14q6-10 12 0t12 0M44 8q-6 8 4 11t2 12M10 40q10-6 10 4t10 6M46 46q6-10 12 0t9 2M22 62q8-6 14 2M60 24q6 4 2 10'/%3E%3C/g%3E%3C/svg%3E")}
+.h{display:grid;grid-template-columns:1.1fr 1fr;min-height:92vh;align-items:center;padding:30px 5vw;gap:30px}
+h1{font-weight:900;font-size:clamp(56px,9vw,136px);line-height:.86;letter-spacing:-.04em}
+.h p{background:#ffdf3a;padding:22px 26px;max-width:380px;margin-top:28px;box-shadow:14px 14px 0 #111}
+.h a{display:inline-block;margin:40px 0 0 60px;background:#2b46d9;color:#fff;font-weight:700;padding:18px 30px;text-decoration:none;border-radius:0 40px 40px 0}.h a:hover{background:#111}
+.h svg{width:100%;max-height:84vh}
+.z{height:46px;background:linear-gradient(135deg,#ff8fb8 25%,#0000 25%) 0 0/46px 46px,linear-gradient(225deg,#ff8fb8 25%,#0000 25%) 0 0/46px 46px,#111}
+.g{background:var(--q);padding:60px 5vw 130px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.g div{padding:30px;background:#ff8fb8}.g div:nth-child(2){background:#fff;border:12px solid #2b46d9;translate:0 30px}.g div:nth-child(3){background:#ffdf3a;border-radius:0 90px 0 0}.g h2{font-weight:900;font-size:29px;line-height:1}
+@media(max-width:800px){.h,.g{grid-template-columns:1fr}.g div:nth-child(2){translate:0}}
+</style>
+</head>
+<body>
+<main><section class="h"><div><h1>Eat the lamp</h1><p>Gelato in shapes that should not stand up. Seven flavours, all of them on purpose.</p><a href="#g">Build a tower</a></div><svg viewBox="0 0 500 640" role="img" aria-label="Totem of stacked shapes"><defs><pattern id="s" width="50" height="50" patternUnits="userSpaceOnUse"><rect width="50" height="50" fill="#fff"/><path d="M5 11q5-9 10 0t10 0M34 6q-6 7 3 9t1 11M8 32q9-5 8 4t9 5M34 38q5-9 10 0" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/></pattern></defs><rect x="70" y="600" width="370" height="26" fill="#111"/><path d="M130 600l40-90h30l-20 90zM310 510h34v90h-34z" fill="#2b46d9"/><circle cx="256" cy="556" r="42" fill="#ff8fb8"/><rect x="96" y="420" width="318" height="92" fill="url(#s)" stroke="#111" stroke-width="5"/><path d="M140 420a115 115 0 0 1 230 0z" fill="#ffdf3a"/><path d="M236 306h40v-60h-40z" fill="#111"/><path d="M120 246l30-50 30 50 30-50 30 50 30-50 30 50 30-50 30 50z" fill="#ff8fb8" stroke="#111" stroke-width="5"/><rect x="160" y="128" width="190" height="68" rx="34" fill="#2b46d9"/><path d="M210 128 256 20l46 108z" fill="#ff5b3a"/><circle cx="256" cy="22" r="18" fill="#ffdf3a" stroke="#111" stroke-width="5"/><path d="M30 120q20-30 40 0t40 0" fill="none" stroke="#111" stroke-width="12" stroke-linecap="round"/><path d="M420 300l50 20-40 36z" fill="#111"/></svg></section><div class="z" aria-hidden="true"></div><section class="g" id="g"><div><h2>Pistachio column</h2><p>Real nuts from Bronte, roasted here.</p></div><div><h2>Lemon half moon</h2><p>So sour that it is served with a warning.</p></div><div><h2>Black sesame</h2><p>Looks like a tyre. Tastes like a hug.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

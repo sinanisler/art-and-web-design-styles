@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bauhaus web design example</title>
+<meta name="description" content="Circle, square and triangle, put to work.">
+<style>
+@font-face{font-family:"Jost";src:url(../../assets/fonts/jost-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Bauhaus */
+body{background:#e3ded3;color:#1c1a19;font:500 18px/1.5 "Jost",sans-serif;text-transform:lowercase}
+.t{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.l{padding:36px 4vw;display:flex;flex-direction:column;justify-content:space-between;border-right:22px solid #1c1a19}
+h1{font-weight:700;font-size:clamp(54px,8.4vw,136px);line-height:.84;letter-spacing:-.05em}
+.l p{max-width:32ch}.br{height:22px;background:#cf3a24;width:62%;margin:24px 0}
+.m{display:grid;grid-template-columns:repeat(4,1fr);align-content:center;padding:4vw}
+.m button{all:unset;cursor:pointer;aspect-ratio:1;display:block}.m button:focus-visible{outline:4px solid #1c1a19}.m svg{display:block;width:100%;height:100%;transition:transform .4s cubic-bezier(.6,0,.2,1)}
+.u{display:grid;grid-template-columns:repeat(3,1fr);border-top:22px solid #1c1a19}.u div{padding:36px 4vw 120px}.u div:nth-child(1){background:#eeb422}.u div:nth-child(2){background:#cf3a24;color:#fff}.u div:nth-child(3){background:#1f4e8c;color:#fff}.u h2{font-size:34px;line-height:1;margin-bottom:10px}
+@media(max-width:800px){.t,.u{grid-template-columns:1fr}.l{border-right:0;border-bottom:22px solid #1c1a19;gap:30px}.u div{padding:30px 4vw}.u div:last-child{padding-bottom:110px}}
+</style>
+</head>
+<body>
+<main><section class="t"><div class="l"><p>evening school for making things, dessau street 4</p><div><h1>learn<br>by<br>hand</h1><div class="br"></div><p>twelve weeks in wood, metal and type. you start with a square and end with a chair. turn the tiles: that is lesson one.</p></div></div><div class="m" id="m" aria-label="Turnable tiles"></div></section><section class="u"><div><h2>wood</h2><p>mondays. one joint, repeated until it holds without glue.</p></div><div><h2>metal</h2><p>wednesdays. bend a tube, then find out why it should be a leg.</p></div><div><h2>type</h2><p>fridays. set one sentence. set it again with half of the lead.</p></div></section></main>
+<script>const C={r:'#cf3a24',b:'#1f4e8c',y:'#eeb422',k:'#1c1a19',g:'#d0c9ba'},S={q:c=>`<path d="M0 0H100A100 100 0 0 1 0 100z" fill="${c}"/>`,c:c=>`<circle cx="50" cy="50" r="50" fill="${c}"/>`,t:c=>`<path d="M0 100 100 0V100z" fill="${c}"/>`,s:c=>`<path d="M0 0h100v100H0z" fill="${c}"/>`,l:c=>`<path d="M0 0h100v18H0zM0 41h100v18H0zM0 82h100v18H0z" fill="${c}"/>`,h:c=>`<path d="M0 50a50 50 0 0 1 100 0z" fill="${c}"/>`,o:c=>`<circle cx="50" cy="50" r="50" fill="${c}"/><circle cx="50" cy="50" r="24" fill="#e3ded3"/>`};const G=['qr2 qr1 lk0 cy0','qr3 qk0 tb0 ts','sy0 hb0 or0 lk1','tk1 qb0 qy1 sr0','ck0 lr0 qb3 qk2'];m.innerHTML=G.join(' ').split(' ').map(a=>{const f=a=='ts'?'tb':a.slice(0,2),n=+(a[2]||1);return`<button aria-label="Turn tile"><svg viewBox="0 0 100 100" style="transform:rotate(${n*90}deg)">${S[f[0]](C[f[1]])}</svg></button>`}).join('');m.onclick=e=>{const b=e.target.closest('button');if(!b)return;const s=b.firstChild,r=+s.style.transform.match(/-?\d+/)[0];s.style.transform=`rotate(${r+90}deg)`}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

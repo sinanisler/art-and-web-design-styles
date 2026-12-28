@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glassmorphism web design example</title>
+<meta name="description" content="Frosted panels floating over something colourful.">
+<style>
+@font-face{font-family:"Outfit";src:url(../../assets/fonts/outfit-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Glassmorphism */
+body{color:#fff;font:400 17px/1.5 "Outfit",sans-serif;min-height:100vh;background:#2b1b5a}
+.bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{min-height:100vh;padding:5vh 5vw 110px;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-content:center;max-width:1300px;margin:auto}
+.g{background:linear-gradient(135deg,#1d0f4a70,#1d0f4a40);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid #ffffff55;border-radius:30px;padding:32px;box-shadow:0 20px 50px #1008}
+.a{grid-column:1/8;min-height:400px;display:flex;flex-direction:column;justify-content:space-between}
+.t{font-size:clamp(100px,15vw,200px);font-weight:200;line-height:.85;letter-spacing:-.05em}h1{font-size:28px;font-weight:500}
+.b{grid-column:7/13;margin-top:60px;margin-bottom:-90px;z-index:1;align-self:start}.b li{display:grid;grid-template-columns:60px 1fr 40px;align-items:center;gap:14px;padding:9px 0}.b i{height:8px;border-radius:8px;background:linear-gradient(90deg,#ffc27a,#ff6f91)}
+.c{grid-column:3/9;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.c a{background:#fff;color:#2b1b5a;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:40px}
+@media(max-width:800px){.a,.b,.c{grid-column:1/-1;margin:0}.a{min-height:300px}}
+</style>
+</head>
+<body>
+<svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#2b1b5a"/><stop offset=".45" stop-color="#b03a8c"/><stop offset=".75" stop-color="#ff6f91"/><stop offset="1" stop-color="#ffc27a"/></linearGradient></defs><rect width="1200" height="800" fill="url(#s)"/><circle cx="820" cy="430" r="120" fill="#ffe0a3"/><path d="M0 560 200 400l160 120 210-190 220 220 180-140 230 180v300H0z" fill="#7a2f86"/><path d="M0 660l240-110 220 90 260-130 220 110 260-80v300H0z" fill="#4a2175"/><path d="M0 740q300-90 600-20t600-30v110H0z" fill="#1f1147"/></svg>
+<main><section class="g a"><h1>Cappadocia</h1><div><div class="t">17°</div><p>Clear, light wind from the west. Balloons fly at dawn.</p></div></section><section class="g b"><ul><li>Mon<i style="margin:0 30% 0 10%"></i>17°</li><li>Tue<i style="margin:0 15% 0 25%"></i>19°</li><li>Wed<i style="margin:0 5% 0 40%"></i>22°</li><li>Thu<i style="margin:0 45% 0 0"></i>13°</li><li>Fri<i style="margin:0 35% 0 15%"></i>16°</li></ul></section><section class="g c" id="d"><p>Sunrise 06:12. Best view from the east ridge.</p><a href="#d">Wake me for it</a></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

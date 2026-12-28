@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claymorphism web design example</title>
+<meta name="description" content="Everything looks squeezed out of soft modelling clay.">
+<style>
+@font-face{font-family:"Fredoka";src:url(../../assets/fonts/fredoka-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Claymorphism */
+body{background:#bfe3ff;color:#4b2a63;font:600 18px/1.5 "Fredoka",sans-serif;padding:4vh 20px 110px}
+.c{border-radius:46px;box-shadow:0 22px 34px #5a8fc055,inset 0 -12px 18px #0000001c,inset 0 12px 16px #ffffffa0}
+main{max-width:1100px;margin:auto}
+.h{background:#ffd76e;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:center}
+h1{font-size:clamp(44px,7vw,86px);font-weight:700;line-height:.95;margin-bottom:18px}
+button{border:0;cursor:pointer;background:#ff8fa3;font-weight:700;font-size:21px;padding:20px 36px;border-radius:40px;margin-top:26px;box-shadow:0 12px 18px #c4872c66,inset 0 -8px 10px #b2355044,inset 0 8px 10px #ffffff90;transition:transform .15s}button:active{transform:scale(1.05,.86)}
+.h svg{width:100%;overflow:visible}
+.r{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;margin-top:32px}.r div{padding:32px}.r h2{font-size:30px;line-height:1.1;margin-bottom:6px}.r b{font-size:62px;line-height:1;display:block}
+@media(max-width:760px){.h{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><section class="c h"><div><h1>Dough you want to count?</h1><p>Pip the bun teaches adding and taking away with things you can squash.</p><button id="q">Squash Pip</button></div>
+<svg viewBox="0 0 400 380" role="img" aria-label="Pip, a round clay bun with small arms"><defs><filter id="cl" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b"/><feOffset in="b" dy="-16" result="o"/><feComposite in="SourceAlpha" in2="o" operator="out" result="in"/><feFlood flood-color="#7a2745" flood-opacity=".45"/><feComposite in2="in" operator="in" result="sh"/><feOffset in="b" dy="16" result="o2"/><feComposite in="SourceAlpha" in2="o2" operator="out" result="i2"/><feFlood flood-color="#fff" flood-opacity=".7"/><feComposite in2="i2" operator="in" result="hi"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="hi"/></feMerge></filter></defs><ellipse cx="200" cy="350" rx="130" ry="18" fill="#c98f2c" opacity=".4"/><g id="pip" style="transform-origin:200px 340px;transition:transform .35s cubic-bezier(.3,2.2,.5,1)"><g filter="url(#cl)"><rect x="110" y="290" width="70" height="56" rx="28" fill="#8fe0b0"/><rect x="220" y="290" width="70" height="56" rx="28" fill="#8fe0b0"/></g><g filter="url(#cl)"><rect x="20" y="180" width="90" height="50" rx="25" transform="rotate(-24 65 205)" fill="#ff8fa3"/><rect x="290" y="180" width="90" height="50" rx="25" transform="rotate(24 335 205)" fill="#ff8fa3"/></g><path filter="url(#cl)" d="M200 60c100 0 140 70 140 140s-50 116-140 116S60 270 60 200 100 60 200 60z" fill="#ff8fa3"/><path filter="url(#cl)" d="M190 70c-14-40 20-60 40-50s4 36-12 52z" fill="#8fe0b0"/><g fill="#4b2a63"><ellipse cx="160" cy="180" rx="13" ry="18"/><ellipse cx="240" cy="180" rx="13" ry="18"/></g><path d="M170 226q30 34 60 0" fill="none" stroke="#4b2a63" stroke-width="10" stroke-linecap="round"/><circle cx="166" cy="173" r="5" fill="#fff"/><circle cx="246" cy="173" r="5" fill="#fff"/></g></svg></section>
+<section class="r"><div class="c" style="background:#8fe0b0"><b>5+</b><h2>Ages five and up</h2><p>No reading needed.</p></div><div class="c" style="background:#ffb3a7"><b>10</b><h2>Minutes a day</h2><p>Then Pip takes a nap.</p></div><div class="c" style="background:#d9c5ff"><b>0</b><h2>Adverts, ever</h2><p>Grown-ups pay once.</p></div></section></main>
+<script>q.onclick=()=>{pip.style.transform='scale(1.25,.55)';setTimeout(()=>pip.style.transform='',190)}</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

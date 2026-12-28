@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frutiger Aero web design example</title>
+<meta name="description" content="Technology and nature on good terms: glass, water, grass and blue sky.">
+<style>
+@font-face{font-family:"Open Sans";src:url(../../assets/fonts/open-sans-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Frutiger Aero */
+body{font:400 17px/1.55 "Open Sans",sans-serif;color:#063a5c;background:#d9f6ff}
+.s{position:relative;min-height:100vh;overflow:hidden;background:radial-gradient(circle at 78% 18%,#fff 0,#fff8 7%,#fff0 26%),linear-gradient(#0a78cf,#1e9be8 30%,#8fdcfb 62%,#f2fdff 76%)}
+.hl{position:absolute;bottom:0;left:0;width:100%;height:44%}
+nav{position:relative;margin:18px auto;width:min(900px,92vw);display:flex;gap:4px;padding:6px;border-radius:40px;background:linear-gradient(#ffffffb0,#ffffff40 49%,#ffffff18 51%,#ffffff60);border:1px solid #fffc;box-shadow:0 6px 18px #0457}
+nav a{flex:1;text-align:center;padding:11px 6px;border-radius:30px;text-decoration:none;font-weight:600;color:#04385c}nav a:hover,nav a:first-child{background:linear-gradient(#fff,#d6f3ff 49%,#a9e2fb 51%,#e8faff);box-shadow:0 1px 4px #0465}
+.c{position:relative;width:min(1080px,90vw);margin:7vh auto 0;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:20px}
+h1{color:#fff;font-weight:300;font-size:clamp(40px,6vw,78px);line-height:1.05;letter-spacing:-.02em;text-shadow:0 2px 14px #03508c}.c p{color:#fff;font-weight:600;font-size:19px;max-width:32ch;margin-top:18px;text-shadow:0 1px 6px #02518f,0 0 2px #02518f}
+.o{justify-self:center;width:min(300px,64vw);aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;position:relative;color:#fff;font-weight:700;font-size:25px;line-height:1.15;text-shadow:0 1px 5px #0b4a06;background:radial-gradient(circle at 50% 108%,#e9ff9a 0,#9be63a 22%,#4bb020 50%,#1f7a1c 78%,#0f5513);box-shadow:0 0 0 7px #ffffff66,0 0 0 8px #fff,0 24px 40px #06385577,inset 0 -8px 26px #eaffb0aa;transition:.2s}.o:hover{filter:brightness(1.1);transform:translateY(-4px)}.o::before{content:"";position:absolute;left:12%;right:12%;top:3%;height:46%;border-radius:50%;background:linear-gradient(#fffd,#fff1)}
+.b{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff 0 5%,#fff0 13%),radial-gradient(circle at 68% 78%,#ffffffb0 0 3%,#fff0 16%),radial-gradient(circle,#fff0 58%,#ffffff70 74%,#c4f3ff);animation:u var(--t) linear infinite}@keyframes u{from{transform:translateY(20vh)}to{transform:translateY(-110vh)}}
+.f{max-width:1080px;margin:auto;padding:56px 5vw 120px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}.f div{border-radius:18px;padding:24px;background:linear-gradient(#fff,#eefaff 49%,#d4f1fd 51%,#f1fcff);border:1px solid #fff;box-shadow:0 4px 16px #0a78cf40}.f h2{font-weight:600;font-size:22px;color:#0a68b4}
+@media(max-width:760px){.c{grid-template-columns:1fr}.s{padding-bottom:110px}nav a:nth-child(4){display:none}}
+</style>
+</head>
+<body>
+<main><section class="s"><svg class="hl" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#c8f27a"/><stop offset=".35" stop-color="#5ec22a"/><stop offset="1" stop-color="#1f7a1c"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e4ff9e"/><stop offset=".25" stop-color="#7fd635"/><stop offset="1" stop-color="#22851c"/></linearGradient></defs><path d="M0 170Q300 40 640 150t560-60v310H0z" fill="url(#a)"/><path d="M0 290Q340 110 700 240t500-20v180H0z" fill="url(#b)"/><path d="M0 290Q340 110 700 240t500-20" fill="none" stroke="#f7ffd9" stroke-width="5" opacity=".7"/></svg><span class="b" style="left:8%;bottom:0;width:70px;height:70px;--t:16s"></span><span class="b" style="left:46%;bottom:20%;width:34px;height:34px;--t:12s"></span><span class="b" style="left:88%;bottom:30%;width:110px;height:110px;--t:22s"></span><span class="b" style="left:62%;bottom:55%;width:26px;height:26px;--t:14s"></span><nav><a href="#">Home</a><a href="#f">Weather</a><a href="#f">Energy</a><a href="#f">Help</a></nav><div class="c"><div><h1>Your house, breathing with the day</h1><p>Clearview opens the blinds, stores the sun and waters the garden while you are out.</p></div><button class="o">Start your<br>morning</button></div></section><section class="f" id="f"><div><h2>Sun today</h2><p>Seven hours. The battery will be full by two in the afternoon.</p></div><div><h2>Garden</h2><p>Rain is on the way, so the sprinkler has the day off.</p></div><div><h2>Air</h2><p>Fresh. The kitchen window has been open since breakfast.</p></div></section></main>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

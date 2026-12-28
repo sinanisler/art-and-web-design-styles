@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Punk Zine web design example</title>
+<meta name="description" content="Scissors, glue and a photocopier at full contrast.">
+<style>
+@font-face{font-family:"Special Elite";src:url(../../assets/fonts/special-elite-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Permanent Marker";src:url(../../assets/fonts/permanent-marker-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Anton";src:url(../../assets/fonts/anton-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Alfa Slab One";src:url(../../assets/fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Old Standard TT";src:url(../../assets/fonts/old-standard-tt-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Rubik Mono One";src:url(../../assets/fonts/rubik-mono-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"UnifrakturCook";src:url(../../assets/fonts/unifrakturcook-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Bebas Neue";src:url(../../assets/fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Abril Fatface";src:url(../../assets/fonts/abril-fatface-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote,pre{margin:0;padding:0}
+ul,ol{list-style:none} img,svg{max-width:100%} a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Punk Zine */
+body{background:#0e0e0e;color:#0e0e0e;font:400 18px/1.4 "Special Elite",monospace;padding:14px 8px 100px;overflow-x:clip}
+main{max-width:980px;margin:auto;background:#f1f0ea;position:relative;padding:30px clamp(14px,4vw,46px) 60px;rotate:-.7deg}
+main::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 4.1'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1{display:flex;flex-wrap:wrap;gap:4px 6px;line-height:1;font-weight:400;font-size:clamp(48px,11vw,118px)}h1 span{display:flex;gap:3px;margin-right:.22em}h1 i{font-style:normal;padding:.06em .12em 0;display:inline-block}
+.s{background:#0e0e0e;color:#f1f0ea;display:table;padding:6px 12px 3px;margin:7px 0}
+.g{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:40px}
+.y{background:#f7f500;padding:26px;rotate:2.4deg;position:relative;box-shadow:3px 4px 0 #0e0e0e}.y h2{font:400 42px/1 "Permanent Marker"}.y::before{content:"";position:absolute;left:36%;top:-16px;width:110px;height:32px;background:#d8d4bfcc;rotate:-4deg}
+.m{font:400 30px/1.1 "Permanent Marker";rotate:-3deg;margin:26px 0}
+del{text-decoration-thickness:5px}
+@media(max-width:720px){.g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main><h1 id="h" aria-label="Turn the lights back on"></h1><div class="g"><div><p class="s" style="rotate:-1.5deg">The council switched off the street lamps</p><p class="s" style="rotate:1deg;margin-left:22px">on our side of the river.</p><p class="s" style="rotate:-.6deg">They saved £4,100.</p><p class="s" style="rotate:2deg;margin-left:40px">Then they bought a fountain.</p><p class="m">We like fountains.<br>We also like not falling into them.</p><p>Bring a torch. Bring two if your neighbour is <del>lazy</del> busy. We will stand outside the town hall and light it up until somebody finds the switch.</p></div><div><svg viewBox="0 0 360 330" role="img" aria-label="Photocopied street lamp, smashed"><defs><pattern id="p" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="2.5"/></pattern></defs><path d="M6 14 344 4l12 318L14 328z"/><path d="M60 40 330 26l8 276L40 310z" fill="#f1f0ea"/><path d="M60 40 330 26l3 120L50 180z" fill="url(#p)"/><path d="M182 304l6-190h14l8 190z"/><path d="M150 112l18-62h60l20 58z" fill="#f1f0ea" stroke="#0e0e0e" stroke-width="8"/><path d="M160 46h76l-14-20h-48z"/><path d="M178 56l14 24-12 10 22 20" fill="none" stroke="#0e0e0e" stroke-width="6"/><path d="M40 70 330 260M330 60 60 270" stroke="#0e0e0e" stroke-width="13"/></svg><div class="y"><h2>Thursday, when it gets dark</h2><p>Town hall steps. No speeches longer than one song.</p></div></div></div><p style="margin-top:34px">Copy this page. Give it to somebody. <a href="mailto:lamp@example.com">lamp@example.com</a></p></main>
+<script>const F=['Anton','Special Elite','Alfa Slab One','Old Standard TT','Rubik Mono One','UnifrakturCook','Bebas Neue','Abril Fatface'],B=[['#0e0e0e','#f1f0ea'],['#f1f0ea','#0e0e0e'],['#fff','#0e0e0e'],['#f7f500','#0e0e0e'],['#bbb8ad','#0e0e0e'],['#0e0e0e','#fff']];let k=0;h.innerHTML='Turn the lights back on'.split(' ').map(w=>'<span aria-hidden="true">'+[...w].map(c=>{k++;const b=B[(k*5+(k>>2))%6],f=F[(k*3+(k>>1))%8];return`<i style="font-family:'${f}';background:${b[0]};color:${b[1]};rotate:${(k*37%13)-6}deg;font-size:${f=='Rubik Mono One'?.7:.85+(k*7%5)/14}em;${b[0]=='#0e0e0e'?'':'box-shadow:0 0 0 1.5px #0e0e0e'};text-transform:${k%3?'uppercase':'none'}">${c}</i>`}).join('')+'</span>').join('')</script>
+<script src="../../assets/styles.js" defer></script>
+<script src="../../assets/bar.js" defer></script>
+</body>
+</html>

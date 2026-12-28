@@ -1,0 +1,996 @@
+{
+"Archivo": [
+[
+"archivo-latin-wdth-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"archivo-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Big Shoulders Display": [
+[
+"big-shoulders-display-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Bodoni Moda": [
+[
+"bodoni-moda-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"bodoni-moda-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Bricolage Grotesque": [
+[
+"bricolage-grotesque-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Caveat": [
+[
+"caveat-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Cinzel": [
+[
+"cinzel-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Cormorant Garamond": [
+[
+"cormorant-garamond-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"cormorant-garamond-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Dm Sans": [
+[
+"dm-sans-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"dm-sans-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Eb Garamond": [
+[
+"eb-garamond-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"eb-garamond-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Exo 2": [
+[
+"exo-2-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"exo-2-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Figtree": [
+[
+"figtree-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"figtree-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Fraunces": [
+[
+"fraunces-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"fraunces-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Fredoka": [
+[
+"fredoka-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Grenze Gotisch": [
+[
+"grenze-gotisch-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Hanken Grotesk": [
+[
+"hanken-grotesk-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"hanken-grotesk-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Instrument Sans": [
+[
+"instrument-sans-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"instrument-sans-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Inter": [
+[
+"inter-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"inter-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Jetbrains Mono": [
+[
+"jetbrains-mono-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"jetbrains-mono-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Josefin Sans": [
+[
+"josefin-sans-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"josefin-sans-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Jost": [
+[
+"jost-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"jost-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Libre Franklin": [
+[
+"libre-franklin-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"libre-franklin-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Manrope": [
+[
+"manrope-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Newsreader": [
+[
+"newsreader-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"newsreader-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Nunito": [
+[
+"nunito-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"nunito-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Open Sans": [
+[
+"open-sans-latin-wdth-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"open-sans-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Orbitron": [
+[
+"orbitron-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Oswald": [
+[
+"oswald-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Outfit": [
+[
+"outfit-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Pixelify Sans": [
+[
+"pixelify-sans-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Playfair Display": [
+[
+"playfair-display-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"playfair-display-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Roboto Flex": [
+[
+"roboto-flex-latin-wdth-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Rubik": [
+[
+"rubik-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"rubik-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Space Grotesk": [
+[
+"space-grotesk-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Syne": [
+[
+"syne-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Unbounded": [
+[
+"unbounded-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+]
+],
+"Work Sans": [
+[
+"work-sans-latin-wght-normal.woff2",
+"100 900",
+"normal",
+""
+],
+[
+"work-sans-latin-wght-italic.woff2",
+"100 900",
+"italic",
+""
+]
+],
+"Abril Fatface": [
+[
+"abril-fatface-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Alfa Slab One": [
+[
+"alfa-slab-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Anton": [
+[
+"anton-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Bagel Fat One": [
+[
+"bagel-fat-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Bangers": [
+[
+"bangers-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Barlow Condensed": [
+[
+"barlow-condensed-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"barlow-condensed-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Bebas Neue": [
+[
+"bebas-neue-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Berkshire Swash": [
+[
+"berkshire-swash-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Black Ops One": [
+[
+"black-ops-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Bungee": [
+[
+"bungee-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Bungee Shade": [
+[
+"bungee-shade-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Chakra Petch": [
+[
+"chakra-petch-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"chakra-petch-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Chango": [
+[
+"chango-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Chicle": [
+[
+"chicle-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Courier Prime": [
+[
+"courier-prime-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"courier-prime-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Cutive Mono": [
+[
+"cutive-mono-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Dela Gothic One": [
+[
+"dela-gothic-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Emilys Candy": [
+[
+"emilys-candy-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Federo": [
+[
+"federo-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Gloock": [
+[
+"gloock-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Gochi Hand": [
+[
+"gochi-hand-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Homemade Apple": [
+[
+"homemade-apple-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Ibm Plex Mono": [
+[
+"ibm-plex-mono-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"ibm-plex-mono-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Ibm Plex Sans Condensed": [
+[
+"ibm-plex-sans-condensed-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"ibm-plex-sans-condensed-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Im Fell English": [
+[
+"im-fell-english-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"im-fell-english-latin-400-italic.woff2",
+"400",
+"italic",
+""
+]
+],
+"Im Fell English Sc": [
+[
+"im-fell-english-sc-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Instrument Serif": [
+[
+"instrument-serif-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"instrument-serif-latin-400-italic.woff2",
+"400",
+"italic",
+""
+]
+],
+"Kalam": [
+[
+"kalam-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"kalam-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"League Gothic": [
+[
+"league-gothic-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Limelight": [
+[
+"limelight-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Marcellus": [
+[
+"marcellus-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Metamorphous": [
+[
+"metamorphous-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Michroma": [
+[
+"michroma-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Monoton": [
+[
+"monoton-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Mystery Quest": [
+[
+"mystery-quest-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Old Standard Tt": [
+[
+"old-standard-tt-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"old-standard-tt-latin-400-italic.woff2",
+"400",
+"italic",
+""
+],
+[
+"old-standard-tt-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Pacifico": [
+[
+"pacifico-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Patrick Hand": [
+[
+"patrick-hand-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Permanent Marker": [
+[
+"permanent-marker-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Pirata One": [
+[
+"pirata-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Poiret One": [
+[
+"poiret-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Press Start 2P": [
+[
+"press-start-2p-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Righteous": [
+[
+"righteous-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Rubik Glitch": [
+[
+"rubik-glitch-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Rubik Mono One": [
+[
+"rubik-mono-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Rye": [
+[
+"rye-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Sancreek": [
+[
+"sancreek-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Share Tech Mono": [
+[
+"share-tech-mono-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Shippori Mincho": [
+[
+"shippori-mincho-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"shippori-mincho-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Shrikhand": [
+[
+"shrikhand-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Silkscreen": [
+[
+"silkscreen-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"silkscreen-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Space Mono": [
+[
+"space-mono-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"space-mono-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Special Elite": [
+[
+"special-elite-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Spicy Rice": [
+[
+"spicy-rice-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Stardos Stencil": [
+[
+"stardos-stencil-latin-400-normal.woff2",
+"400",
+"normal",
+""
+],
+[
+"stardos-stencil-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Tilt Neon": [
+[
+"tilt-neon-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Titan One": [
+[
+"titan-one-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Ultra": [
+[
+"ultra-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Uncial Antiqua": [
+[
+"uncial-antiqua-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Unifrakturcook": [
+[
+"unifrakturcook-latin-700-normal.woff2",
+"700",
+"normal",
+""
+]
+],
+"Vt323": [
+[
+"vt323-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+],
+"Zen Antique": [
+[
+"zen-antique-latin-400-normal.woff2",
+"400",
+"normal",
+""
+]
+]
+}
